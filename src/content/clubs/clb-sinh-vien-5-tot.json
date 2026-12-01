@@ -1,0 +1,45 @@
+{
+  "slug": "clb-sinh-vien-5-tot",
+  "name": "CLB Sinh viên 5 Tốt",
+  "tagline": "Đồng hành rèn luyện đạo đức, học tập, thể lực, tình nguyện và hội nhập.",
+  "about": "CLB quy tụ các sinh viên quan tâm đến phong trào Sinh viên 5 Tốt các cấp. Thành viên cùng chia sẻ kinh nghiệm xây dựng kế hoạch học tập, hoàn thiện hồ sơ tiêu chí và hỗ trợ nhau phát triển toàn diện suốt bậc đại học.",
+  "category": ["ky-nang", "hoc-thuat"],
+  "tags": ["hoc-hoi", "luyen-ky-nang", "phat-trien-chuyen-mon", "cong-hien", "nhom"],
+  "color": "#0F766E",
+  "beginnerFriendly": true,
+  "timeCommitment": "it",
+  "schedule": "Theo lịch thông báo trên Fanpage",
+  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "fee": "Xác nhận trực tiếp khi đăng ký",
+  "requirements": "Chưa từng đạt danh hiệu Sinh viên 5 Tốt vẫn tham gia được.",
+  "suitableFor": [
+    "Bạn muốn đặt mục tiêu rõ ràng cho năm học từ năm nhất",
+    "Bạn muốn hiểu các tiêu chí Sinh viên 5 Tốt và cách chuẩn bị hồ sơ"
+  ],
+  "toPrepare": [
+    "Mục tiêu học tập và rèn luyện của bản thân trong học kỳ",
+    "Tinh thần kỷ luật và hỗ trợ đồng đội cùng tiến bộ"
+  ],
+  "activities": [
+    { "title": "Chia sẻ kinh nghiệm đạt 5 tiêu chí Sinh viên 5 Tốt" },
+    { "title": "Tọa đàm học tập, nghiên cứu khoa học và hội nhập" },
+    { "title": "Phối hợp hoạt động tình nguyện, rèn luyện thể lực cùng Hội Sinh viên" }
+  ],
+  "faq": [
+    {
+      "q": "Phải đạt danh hiệu Sinh viên 5 Tốt rồi mới được vào CLB đúng không?",
+      "a": "Không. CLB đón nhận cả những bạn đang bắt đầu tìm hiểu và muốn phấn đấu đạt danh hiệu trong các năm học tới."
+    },
+    {
+      "q": "CLB có hướng dẫn làm hồ sơ xét chọn không?",
+      "a": "Có. Các buổi chia sẻ thường hướng dẫn cách lưu minh chứng và rà soát tiêu chí từ sớm."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/profile.php?id=100063713072226",
+    "note": "Theo dõi Fanpage CLB Sinh viên 5 Tốt UED để xem lịch sinh hoạt và đợt tuyển thành viên."
+  },
+  "related": ["clb-ky-nang-fsc", "clb-nghiep-vu-su-pham", "clb-tuyen-truyen-phap-luat-ued"],
+  "updatedAt": "2026-03-18"
+}

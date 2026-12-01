@@ -1,0 +1,45 @@
+{
+  "slug": "doi-tu-quan-ky-tuc-xa",
+  "name": "Đội Tự quản Ký túc xá",
+  "tagline": "Hỗ trợ đời sống nội trú, giữ nếp sống văn minh và kết nối sinh viên KTX.",
+  "about": "Đội Tự quản Ký túc xá là lực lượng sinh viên hỗ trợ ban quản lý ký túc xá trong công tác tuyên truyền nội quy, hướng dẫn tân sinh viên nhập phòng, hỗ trợ giữ gìn trật tự và tổ chức hoạt động gắn kết cộng đồng nội trú.",
+  "category": ["ky-nang", "tinh-nguyen"],
+  "tags": ["cong-dong", "luyen-ky-nang", "cong-hien", "mo-rong-quan-he", "nhom"],
+  "color": "#2B507E",
+  "beginnerFriendly": true,
+  "timeCommitment": "vua",
+  "schedule": "Theo phân công ca trực và lịch sinh hoạt trên Fanpage",
+  "location": "Khu Ký túc xá ĐH Sư phạm Đà Nẵng",
+  "fee": "Miễn phí",
+  "requirements": "Ưu tiên sinh viên ở nội trú, có tinh thần trách nhiệm.",
+  "suitableFor": [
+    "Bạn đang ở ký túc xá và muốn đóng góp cho môi trường sống chung",
+    "Bạn muốn rèn kỹ năng phối hợp, xử lý tình huống và giao tiếp cộng đồng"
+  ],
+  "toPrepare": [
+    "Tinh thần trách nhiệm và tuân thủ nội quy khu nội trú",
+    "Sắp xếp thời gian cân đối giữa việc học và lịch hỗ trợ"
+  ],
+  "activities": [
+    { "title": "Đón tiếp và hướng dẫn tân sinh viên làm thủ tục vào ký túc xá" },
+    { "title": "Hỗ trợ giữ gìn vệ sinh, an ninh và nếp sống văn minh" },
+    { "title": "Phối hợp tổ chức hoạt động giao lưu cho sinh viên nội trú" }
+  ],
+  "faq": [
+    {
+      "q": "Không ở ký túc xá có đăng ký vào Đội được không?",
+      "a": "Thông thường Đội ưu tiên sinh viên đang ở nội trú để thuận tiện hỗ trợ; bạn hãy nhắn tin Fanpage để hỏi quy định đợt tuyển hiện tại."
+    },
+    {
+      "q": "Lịch trực có ảnh hưởng giờ học trên lớp không?",
+      "a": "Lịch được sắp xếp linh hoạt theo thời khóa biểu của từng thành viên."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/profile.php?id=100087727762375",
+    "note": "Nhắn tin Fanpage Đội Tự quản Ký túc xá để hỏi lịch tuyển cộng tác viên đầu năm học."
+  },
+  "related": ["doi-cong-tac-xa-hoi", "clb-tuyen-truyen-phap-luat-ued", "clb-dks"],
+  "updatedAt": "2026-03-18"
+}

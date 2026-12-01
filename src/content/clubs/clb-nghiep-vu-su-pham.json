@@ -1,0 +1,45 @@
+{
+  "slug": "clb-nghiep-vu-su-pham",
+  "name": "CLB Nghiệp vụ sư phạm",
+  "tagline": "Rèn kỹ năng đứng lớp, xử lý tình huống và thiết kế bài giảng.",
+  "about": "CLB giúp sinh viên làm quen sớm với các kỹ năng cốt lõi của nghề giáo: nói trước lớp, viết bảng, soạn hoạt động tương tác và xử lý tình huống sư phạm. Môi trường thực hành an toàn giúp bạn tự tin hơn trước các kỳ thực tập.",
+  "category": ["hoc-thuat", "ky-nang"],
+  "tags": ["hoc-hoi", "giao-tiep", "luyen-ky-nang", "phat-trien-chuyen-mon", "nhom"],
+  "color": "#1D4ED8",
+  "beginnerFriendly": true,
+  "timeCommitment": "vua",
+  "schedule": "Theo lịch thông báo trên Fanpage",
+  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "fee": "Xác nhận trực tiếp khi đăng ký",
+  "requirements": "Sinh viên năm nhất chưa từng đứng lớp vẫn tham gia được.",
+  "suitableFor": [
+    "Bạn theo học các ngành sư phạm và muốn luyện tay nghề từ sớm",
+    "Bạn muốn cải thiện khả năng trình bày, giải thích mạch lạc"
+  ],
+  "toPrepare": [
+    "Sổ tay và bút ghi chú nhận xét sau mỗi phần tập giảng",
+    "Sự sẵn sàng nhận góp ý xây dựng từ anh chị và bạn bè"
+  ],
+  "activities": [
+    { "title": "Thực hành giảng thử và nhận góp ý trực tiếp" },
+    { "title": "Thảo luận xử lý tình huống lớp học thực tế" },
+    { "title": "Chuẩn bị và đồng hành các hội thi nghiệp vụ sư phạm" }
+  ],
+  "faq": [
+    {
+      "q": "Năm nhất chưa học môn phương pháp giảng dạy có vào được không?",
+      "a": "Được. Bạn sẽ bắt đầu từ kỹ năng nói, trình bày bảng và quan sát anh chị khóa trên thực hành."
+    },
+    {
+      "q": "Học ngành ngoài sư phạm có tham gia rèn kỹ năng thuyết trình được không?",
+      "a": "Bạn có thể nhắn tin hỏi Fanpage CLB để xác nhận điều kiện của từng đợt tuyển."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/profile.php?id=100067034421597",
+    "note": "Liên hệ trực tiếp Fanpage CLB để hỏi lịch sinh hoạt và thời điểm mở đơn tuyển."
+  },
+  "related": ["clb-viet-chu-dep", "clb-ky-nang-fsc", "clb-sinh-vien-5-tot"],
+  "updatedAt": "2026-03-18"
+}

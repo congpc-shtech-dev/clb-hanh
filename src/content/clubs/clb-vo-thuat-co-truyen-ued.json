@@ -1,0 +1,45 @@
+{
+  "slug": "clb-vo-thuat-co-truyen-ued",
+  "name": "CLB Võ thuật cổ truyền UED",
+  "tagline": "Tập luyện võ cổ truyền Việt Nam, nâng cao sức khỏe và sự dẻo dai.",
+  "about": "CLB lưu giữ và lan tỏa tinh thần võ thuật cổ truyền dân tộc trong sinh viên UED. Thành viên được hướng dẫn bài bản từ tấn pháp, quyền cước cơ bản đến rèn luyện sức bền, sự bình tĩnh và kỹ năng tự vệ.",
+  "category": ["the-thao"],
+  "tags": ["van-dong", "ren-the-luc", "ca-nhan", "nhom"],
+  "color": "#7C2D12",
+  "beginnerFriendly": true,
+  "timeCommitment": "vua",
+  "schedule": "Theo lịch tập thông báo trên Fanpage",
+  "location": "Sân tập khuôn viên ĐH Sư phạm Đà Nẵng",
+  "fee": "Xác nhận trực tiếp khi đăng ký",
+  "requirements": "Không yêu cầu nền tảng võ thuật trước đó.",
+  "suitableFor": [
+    "Bạn yêu thích võ cổ truyền và muốn rèn thể lực đều đặn mỗi tuần",
+    "Bạn muốn học cách giữ thăng bằng, tập trung và rèn tính kiên trì"
+  ],
+  "toPrepare": [
+    "Trang phục thể thao gọn nhẹ, dễ cử động",
+    "Nước uống và khăn cá nhân sau buổi tập"
+  ],
+  "activities": [
+    { "title": "Rèn tấn pháp, quyền cơ bản và bài tập thể lực bổ trợ" },
+    { "title": "Tập luyện các bài quyền cổ truyền theo trình độ" },
+    { "title": "Biểu diễn và giao lưu võ thuật trong các sự kiện sinh viên" }
+  ],
+  "faq": [
+    {
+      "q": "Nữ sinh viên mới bắt đầu có phù hợp tập võ cổ truyền không?",
+      "a": "Rất phù hợp. Các bài tập chú trọng sự linh hoạt, khéo léo và tự vệ phù hợp với cả nam lẫn nữ."
+    },
+    {
+      "q": "Làm sao để biết giờ tập mới nhất của CLB?",
+      "a": "Bạn mở Fanpage chính thức của CLB hoặc nhắn tin trực tiếp để nhận lịch tập học kỳ hiện tại."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/VOTHUATDAIHOCSUPHAMDAIHOCDANANG",
+    "note": "Theo dõi thông báo chiêu sinh và lịch tập trên Fanpage CLB Võ thuật cổ truyền UED."
+  },
+  "related": ["clb-vovinam-ued", "clb-karate-do", "clb-bong-chuyen-ued"],
+  "updatedAt": "2026-03-18"
+}

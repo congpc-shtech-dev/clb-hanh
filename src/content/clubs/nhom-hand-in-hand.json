@@ -1,0 +1,46 @@
+{
+  "slug": "nhom-hand-in-hand",
+  "name": "Nhóm Hand In Hand",
+  "tagline": "Gần hai thập kỷ hoạt động thiện nguyện trực thuộc Hội Sinh viên UED.",
+  "about": "Nhóm Hand In Hand trực thuộc Hội Sinh viên Trường, nổi bật với hành trình gần hai thập kỷ bền bỉ thực hiện các chương trình sẻ chia vì cộng đồng theo tinh thần cống hiến chân thành. Thành viên cùng gây quỹ minh bạch và triển khai các hoạt động hướng về địa bàn còn nhiều khó khăn.",
+  "category": ["tinh-nguyen"],
+  "tags": ["cong-dong", "cong-hien", "mo-rong-quan-he", "nhom"],
+  "color": "#9D174D",
+  "beginnerFriendly": true,
+  "timeCommitment": "vua",
+  "schedule": "Theo lịch sinh hoạt và chương trình trên Fanpage",
+  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng & các điểm tình nguyện",
+  "fee": "Không thu phí thành viên; đóng góp hoạt động theo khả năng",
+  "requirements": "Nhiệt tình, có trách nhiệm và tôn trọng nguyên tắc nhóm.",
+  "suitableFor": [
+    "Bạn tìm một tập thể tình nguyện gắn bó, hoạt động lâu năm và bài bản",
+    "Bạn muốn học cách tổ chức chương trình cộng đồng từ khâu chuẩn bị đến thực hiện"
+  ],
+  "toPrepare": [
+    "Tinh thần sẻ chia bền bỉ, không ngại việc nhỏ",
+    "Khả năng sắp xếp lịch cuối tuần khi có chương trình thiện nguyện"
+  ],
+  "activities": [
+    { "title": "Chương trình thiện nguyện định kỳ hỗ trợ học sinh và hộ khó khăn" },
+    { "title": "Hoạt động gây quỹ cộng đồng trong khuôn viên trường" },
+    { "title": "Sinh hoạt gắn kết và tập huấn kỹ năng tình nguyện viên" }
+  ],
+  "faq": [
+    {
+      "q": "Nhóm Hand In Hand có thuộc tổ chức của trường không?",
+      "a": "Có. Nhóm trực thuộc Hội Sinh viên Trường Đại học Sư phạm – Đại học Đà Nẵng."
+    },
+    {
+      "q": "Sinh viên năm nhất đăng ký tham gia bằng cách nào?",
+      "a": "Bạn mở Fanpage chính thức Nhóm Hand In Hand để theo dõi đợt tuyển thành viên hoặc nhắn tin hỏi trực tiếp."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/NhomHandInHand3T",
+    "note": "Theo dõi thông báo tuyển thành viên trên Fanpage Nhóm Hand In Hand."
+  },
+  "related": ["doi-cong-tac-xa-hoi", "doi-sinh-vien-tinh-nguyen-quoc-te-ued", "clb-dia-ly-moi-truong"],
+  "sourceNote": "Nhóm trực thuộc Hội Sinh viên Trường với gần hai thập kỷ hoạt động thiện nguyện (theo UEDNews).",
+  "updatedAt": "2026-03-18"
+}

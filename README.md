@@ -1,61 +1,90 @@
-# CLB và Đội nhóm UED
+# CLB & đội nhóm ĐH Sư phạm – ĐH Đà Nẵng (Next.js)
 
-Ứng dụng ReactJS (Vite) hiển thị danh sách các câu lạc bộ, đội, nhóm sinh viên tại Trường Đại học Sư phạm – Đại học Đà Nẵng (UED), hỗ trợ tìm kiếm không dấu, lọc theo lĩnh vực và lưu CLB quan tâm vào `localStorage`.
+Website giới thiệu **31 câu lạc bộ, đội, nhóm sinh viên** tại Trường Đại học Sư phạm – Đại học Đà Nẵng (UED), xây dựng bằng **Next.js (App Router, TypeScript)** và CSS thuần dùng CSS variables theo đặc tả trong `DESC_SPEC.md`.
+
+## Điểm nổi bật
+
+- **Trang riêng & URL riêng cho từng CLB:** `/clb/<slug>` kèm đường dẫn rút gọn `/c/<slug>` (redirect 301).
+- **31 ảnh động SVG thuần + CSS `@keyframes` riêng cho từng CLB:** chỉ chạy khi nằm trong khung nhìn (`IntersectionObserver`), tự tắt khi bật `prefers-reduced-motion: reduce`, và hiển thị frame tĩnh trên trang danh sách.
+- **Không thu thập dữ liệu cá nhân:** không đăng nhập, không cookie theo dõi, không form thu thập họ tên/MSSV. Nút đăng ký mở thẳng kênh chính thức của từng CLB.
+- **Tìm kiếm không dấu & lọc chia sẻ được:** đồng bộ bộ lọc lên URL (`?q=...&loai=...&moi=1`), kèm bài gợi ý 1 phút (`/goi-y`) chạy hoàn toàn trên trình duyệt.
+- **Mã QR & ảnh OpenGraph 1200×630 sinh tự động lúc build:** hỗ trợ đầy đủ dấu tiếng Việt với font **Be Vietnam Pro** self-host.
+- **Kiểm tra độ tương phản WCAG 2.2 AA lúc build:** màu riêng của mỗi CLB bắt buộc đạt tỉ lệ tương phản `>= 4.5:1` với chữ trắng.
 
 ## Cấu trúc thư mục
 
 ```text
-├── index.html                  # HTML entry cho Vite
-├── package.json                # Dependencies & scripts (dev, build, preview)
-├── vite.config.js              # Cấu hình Vite + React plugin
-├── vercel.json                 # Cấu hình deploy lên Vercel
+├── next.config.ts                  # Redirect /c/:slug -> /clb/:slug & security headers
+├── vercel.json                     # Cấu hình deploy Next.js lên Vercel
+├── scripts/
+│   └── verify-clubs.mjs            # Kiểm tra schema, độ tương phản WCAG AA & registry
+├── public/
+│   └── favicon.svg
 └── src/
-    ├── main.jsx                # Điểm khởi chạy React
-    ├── App.jsx                 # Component gốc & logic lọc/tìm kiếm
+    ├── assets/fonts/               # BeVietnamPro-*.ttf dùng cho sinh ảnh OG (Satori)
+    ├── content/clubs/<slug>.json   # 31 file dữ liệu CLB chuẩn Zod
+    ├── lib/
+    │   ├── club-schema.ts          # Zod schema + kiểm tra WCAG AA >= 4.5:1
+    │   ├── clubs.ts                # Đọc & kiểm tra toàn bộ CLB lúc build
+    │   ├── contrast.ts             # Tính độ tương phản màu
+    │   ├── og-fonts.ts             # Nạp font tiếng Việt cho ImageResponse
+    │   ├── qr.ts                   # Sinh mã QR SVG inline
+    │   ├── site.ts                 # Thông tin site, Đoàn – Hội & CTSV UED
+    │   └── text.ts                 # Hàm fold() bỏ dấu tiếng Việt
     ├── styles/
-    │   ├── tokens.css          # CSS variables (Light/Dark theme, font)
-    │   └── global.css          # Toàn bộ style giao diện & responsive
-    ├── data/
-    │   ├── categories.js       # Danh mục lĩnh vực & chip lọc
-    │   ├── clubs.js            # Dữ liệu 31 CLB, đội, nhóm UED
-    │   └── siteContent.js      # Nội dung hướng dẫn tham gia & liên hệ
-    ├── hooks/
-    │   └── useSavedClubs.js    # Custom hook lưu trạng thái "Quan tâm"
-    ├── utils/
-    │   └── normalizeText.js    # Chuẩn hóa tiếng Việt không dấu
-    └── components/
-        ├── Header.jsx          # Tiêu đề, mô tả & thanh công cụ lọc
-        ├── SearchBar.jsx       # Ô tìm kiếm theo tên
-        ├── CategoryChips.jsx   # Bộ lọc theo lĩnh vực & số lượng
-        ├── ResultBar.jsx       # Thanh đếm kết quả hiển thị
-        ├── ClubList.jsx        # Danh sách CLB & trạng thái rỗng
-        ├── ClubRow.jsx         # Thẻ thông tin từng CLB
-        ├── HowToJoinSection.jsx# Mục "Cách tham gia"
-        ├── ContactSection.jsx  # Mục "Liên hệ"
-        └── SourceSection.jsx   # Mục "Nguồn và lưu ý"
+    │   ├── tokens.css              # Design tokens
+    │   ├── base.css                # Reset, typography, skip link, focus ring
+    │   ├── components.css          # Layout, ClubRow, ClubFacts, Quiz, FAQ
+    │   └── motion.css              # Keyframes 4–8s & prefers-reduced-motion
+    ├── components/
+    │   ├── motion/                 # 31 component SVG riêng + MotionStage + index.tsx
+    │   ├── Header.tsx
+    │   ├── Footer.tsx
+    │   ├── SearchFilter.tsx
+    │   ├── ClubRow.tsx
+    │   ├── ClubFacts.tsx
+    │   ├── RegisterSteps.tsx
+    │   ├── ShareBar.tsx
+    │   └── Quiz.tsx
+    └── app/
+        ├── layout.tsx              # Font Be Vietnam Pro (next/font) & khung chung
+        ├── page.tsx                # /
+        ├── opengraph-image.tsx     # Ảnh OG mặc định 1200×630
+        ├── clb/page.tsx            # /clb
+        ├── clb/[slug]/page.tsx     # /clb/<slug> (SSG generateStaticParams)
+        ├── clb/[slug]/opengraph-image.tsx
+        ├── cach-dang-ky/page.tsx   # /cach-dang-ky
+        ├── goi-y/page.tsx          # /goi-y
+        ├── not-found.tsx
+        ├── robots.ts
+        └── sitemap.ts
 ```
 
-## Chạy ở máy cá nhân (Local)
+## Chạy ở máy cá nhân
 
 ```bash
 npm install
 npm run dev
 ```
 
-Build bản production:
+Kiểm tra dữ liệu CLB, TypeScript và build production:
 
 ```bash
+npm run verify:clubs
+npm run typecheck
 npm run build
-npm run preview
+npm run start
 ```
 
-## Deploy lên Vercel
+## Cách thêm một CLB mới
 
-Dự án đã có sẵn file `vercel.json` cấu hình chuẩn cho Vite + ReactJS (`buildCommand: "npm run build"`, `outputDirectory: "dist"`, SPA rewrite & cache headers).
+1. Tạo file `src/content/clubs/<slug>.json` theo đúng cấu trúc trong `src/lib/club-schema.ts` (lưu ý `color` phải đạt độ tương phản `>= 4.5:1` với chữ trắng, `tagline` tối đa 80 ký tự).
+2. Tạo một component SVG animation mới `src/components/motion/Motion<TenClb>.tsx` (`viewBox="0 0 480 360"`, dùng `var(--club)`, `var(--club-soft)`, `var(--ink)`, `strokeWidth="2"`).
+3. Đăng ký `<slug>` vào `motionRegistry` trong `src/components/motion/index.tsx`.
+4. Chạy `npm run verify:clubs` và `npm run build` để kiểm tra.
 
-- **Cách 1 (GitHub -> Vercel Dashboard):** Push code lên GitHub, vào [vercel.com](https://vercel.com) -> **Add New Project** -> Import repo -> bấm **Deploy** (Vercel tự nhận `vercel.json`).
-- **Cách 2 (Vercel CLI):**
-  ```bash
-  npm i -g vercel
-  vercel --prod
-  ```
+## Đổi tên miền & cập nhật dữ liệu
+
+- **Tên miền production:** đặt biến môi trường `NEXT_PUBLIC_SITE_URL=https://ten-mien-cua-ban.vn` trên Vercel (hoặc sửa giá trị mặc định trong `src/lib/site.ts`).
+- **Cập nhật ngày rà soát:** sửa trường `updatedAt` (`YYYY-MM-DD`) trong từng file `src/content/clubs/<slug>.json`.
+- **Lưu ý dữ liệu:** Danh sách 31 CLB và đường dẫn Fanpage/Quyết định thành lập lấy từ nguồn công khai của ĐH Sư phạm Đà Nẵng; lịch sinh hoạt cụ thể, địa điểm phòng và lệ phí (nếu có) được ghi rõ để sinh viên xác nhận trực tiếp với từng CLB.

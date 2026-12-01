@@ -1,40 +1,43 @@
 :root {
-  --bg: #f2f6f7;
-  --surface: #ffffff;
-  --ink: #10262e;
-  --muted: #4f6670;
-  --line: #d3dfe3;
-  --accent: #0a6c86;
-  --accent-ink: #ffffff;
-  --accent-soft: #dceef3;
-  --warm: #8a5a0b;
-  --warm-soft: #f8ebcf;
-  --c-hoc: #2f6fd0;
-  --c-ky: #7a55c9;
-  --c-tn: #1f8f5f;
-  --c-nt: #c2467a;
-  --c-tt: #c26a1b;
-  --font-display: "Bricolage Grotesque", "Be Vietnam Pro", system-ui, sans-serif;
-  --font-body: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
-}
+  /* màu nền / chữ */
+  --paper: #FBFCFD;
+  --surface: #FFFFFF;
+  --ink: #14181F;
+  --ink-soft: #4B5563;
+  --line: #E7EAEF;
+  --wash: #F3F5F8;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0c181e;
-    --surface: #13242c;
-    --ink: #e6f0f3;
-    --muted: #9db4bc;
-    --line: #28404a;
-    --accent: #5cc3dd;
-    --accent-ink: #06222a;
-    --accent-soft: #17353f;
-    --warm: #e9b949;
-    --warm-soft: #3a2f12;
-    --c-hoc: #7ba7f0;
-    --c-ky: #b79cf0;
-    --c-tn: #5fcb98;
-    --c-nt: #ee8db5;
-    --c-tt: #f0a862;
-    color-scheme: dark;
-  }
+  /* màu thương hiệu của site */
+  --brand: #2540D9;
+  --brand-ink: #FFFFFF;
+
+  /* màu riêng mỗi CLB: ghi đè ở trang CLB hoặc từng hàng bằng inline style */
+  --club: var(--brand);
+  --club-soft: color-mix(in srgb, var(--club) 10%, white);
+
+  /* typography */
+  --font: var(--font-be-vietnam), "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --fs-0: clamp(0.9375rem, 0.92rem + 0.1vw, 1rem);
+  --fs-1: clamp(1.125rem, 1.08rem + 0.2vw, 1.25rem);
+  --fs-2: clamp(1.5rem, 1.3rem + 0.9vw, 2rem);
+  --fs-3: clamp(2.25rem, 1.7rem + 2.6vw, 3.75rem);
+  --lh-body: 1.65;
+  --lh-head: 1.2;
+
+  /* spacing 4px base */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-6: 1.5rem;
+  --s-8: 2rem;
+  --s-12: 3rem;
+  --s-16: 4rem;
+  --s-24: 6rem;
+
+  /* shape */
+  --r-sm: 8px;
+  --r-md: 14px;
+  --measure: 62ch;
+  --page: 1120px;
 }

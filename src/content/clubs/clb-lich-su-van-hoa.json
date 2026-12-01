@@ -1,0 +1,45 @@
+{
+  "slug": "clb-lich-su-van-hoa",
+  "name": "CLB Lịch sử – Văn hóa",
+  "tagline": "Gặp gỡ người thích lịch sử, di sản và văn hóa truyền thống.",
+  "about": "CLB tạo không gian trao đổi cởi mở về lịch sử Việt Nam, di sản miền Trung và các giá trị văn hóa đương đại. Thành viên cùng tổ chức tọa đàm, đố vui kiến thức và tìm hiểu thực tế tại bảo tàng, di tích trên địa bàn.",
+  "category": ["hoc-thuat"],
+  "tags": ["hoc-hoi", "phat-trien-chuyen-mon", "nhom", "ca-nhan"],
+  "color": "#9A4D08",
+  "beginnerFriendly": true,
+  "timeCommitment": "it",
+  "schedule": "Theo lịch thông báo trên Fanpage",
+  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "fee": "Xác nhận trực tiếp khi đăng ký",
+  "requirements": "Không cần thuộc nhiều mốc sử, chỉ cần có hứng thú tìm hiểu.",
+  "suitableFor": [
+    "Bạn thích đọc, thảo luận về lịch sử, di tích và văn hóa địa phương",
+    "Bạn muốn có nhóm bạn cùng trao đổi góc nhìn học thuật nhẹ nhàng"
+  ],
+  "toPrepare": [
+    "Một chủ đề lịch sử hoặc văn hóa bạn tò mò muốn chia sẻ",
+    "Sổ tay hoặc thiết bị ghi chú nếu cần"
+  ],
+  "activities": [
+    { "title": "Sinh hoạt chuyên đề lịch sử và văn hóa vùng miền" },
+    { "title": "Tham quan bảo tàng, di tích lịch sử tại Đà Nẵng" },
+    { "title": "Cuộc thi tìm hiểu kiến thức lịch sử dành cho sinh viên" }
+  ],
+  "faq": [
+    {
+      "q": "Sinh viên năm nhất ngành khác có tham gia được không?",
+      "a": "Được. CLB mở cửa cho sinh viên quan tâm đến lịch sử và văn hóa, không giới hạn khoa."
+    },
+    {
+      "q": "Cách theo dõi đợt tuyển thành viên của CLB?",
+      "a": "Bạn mở Fanpage CLB để xem bài ghim đầu trang hoặc nhắn tin hỏi lịch sinh hoạt học kỳ hiện tại."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/CLBLichsuvanhoa2018",
+    "note": "Nhắn tin cho Fanpage để biết lịch buổi sinh hoạt mở gần nhất."
+  },
+  "related": ["clb-van-hoc-ued", "clb-du-lich", "clb-sach-va-tuoi-tre-ued"],
+  "updatedAt": "2026-03-18"
+}

@@ -1,9 +1,11 @@
 # Dependencies
 node_modules/
 
-# Build output
-dist/
-dist-ssr/
+# Next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
 
 # Vercel
 .vercel
@@ -17,3 +19,7 @@ dist-ssr/
 # Editor / OS
 .DS_Store
 Thumbs.db
+
+# Markdown docs (chỉ giữ lại README.md gốc)
+*.md
+!/README.md

@@ -1,0 +1,45 @@
+{
+  "slug": "clb-guitar-su-pham-da-nang",
+  "name": "CLB Guitar Sư phạm Đà Nẵng",
+  "tagline": "Cùng tập đàn, đệm hát và biểu diễn acoustic trong sân trường.",
+  "about": "CLB Guitar Sư phạm Đà Nẵng là điểm hẹn quen thuộc của sinh viên yêu âm nhạc acoustic. Thành viên cùng nhau luyện hợp âm, chia sẻ kinh nghiệm đệm hát, phối bè và tổ chức các đêm nhạc giao lưu mộc mạc dành cho sinh viên toàn trường.",
+  "category": ["nghe-thuat"],
+  "tags": ["nghe-thuat", "sang-tao", "giai-tri", "nhom", "ca-nhan"],
+  "color": "#9A3412",
+  "beginnerFriendly": true,
+  "timeCommitment": "vua",
+  "schedule": "Theo lịch thông báo trên Fanpage",
+  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "fee": "Xác nhận trực tiếp khi đăng ký",
+  "requirements": "Mới tập cầm đàn hoặc thích hát acoustic đều có thể tìm hiểu đợt tuyển.",
+  "suitableFor": [
+    "Bạn yêu tiếng đàn guitar, thích hát acoustic và muốn tìm bạn chơi nhạc cùng",
+    "Bạn muốn rèn kỹ thuật đệm hát hoặc tự tin hơn khi biểu diễn trước đám đông"
+  ],
+  "toPrepare": [
+    "Đàn guitar cá nhân nếu có (hoặc hỏi trước CLB nếu bạn chưa có đàn)",
+    "Sự kiên trì luyện ngón và lắng nghe nhịp điệu cùng nhóm"
+  ],
+  "activities": [
+    { "title": "Sinh hoạt tập đàn, ghép nhạc và chia sẻ kỹ thuật cơ bản" },
+    { "title": "Tổ chức đêm nhạc acoustic giao lưu cho sinh viên UED" },
+    { "title": "Biểu diễn góp mặt tại các chương trình văn nghệ của trường" }
+  ],
+  "faq": [
+    {
+      "q": "Mình mới biết vài hợp âm cơ bản hoặc chỉ thích hát có vào được không?",
+      "a": "Tùy đợt tuyển CLB thường mở cả mảng nhạc cụ, hát và truyền thông. Hãy xem chi tiết trên Fanpage CLB Guitar."
+    },
+    {
+      "q": "Chưa có đàn riêng có thể tham gia sinh hoạt thử không?",
+      "a": "Bạn nên nhắn tin hỏi trước Fanpage để được ban chủ nhiệm hỗ trợ thông tin mượn đàn trong buổi làm quen."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/clbguitarued",
+    "note": "Mở Fanpage CLB Guitar Sư phạm Đà Nẵng để xem thông báo tuyển thành viên mới."
+  },
+  "related": ["clb-diw", "clb-van-hoc-ued", "clb-aerobic-shine-your-life"],
+  "updatedAt": "2026-03-18"
+}

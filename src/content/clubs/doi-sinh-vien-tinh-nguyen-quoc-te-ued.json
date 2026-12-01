@@ -1,0 +1,45 @@
+{
+  "slug": "doi-sinh-vien-tinh-nguyen-quoc-te-ued",
+  "name": "Đội Sinh viên Tình nguyện Quốc tế UED",
+  "tagline": "Kết nối tình nguyện cộng đồng và giao lưu văn hóa quốc tế.",
+  "about": "Đội kết hợp tinh thần tình nguyện với hoạt động giao lưu đa văn hóa, hỗ trợ sinh viên quốc tế tại trường và các sự kiện đối ngoại sinh viên. Đây là môi trường phù hợp cho những bạn vừa thích cống hiến vừa muốn rèn ngoại ngữ thực tế.",
+  "category": ["tinh-nguyen", "ky-nang"],
+  "tags": ["cong-dong", "giao-tiep", "cong-hien", "mo-rong-quan-he", "nhom"],
+  "color": "#115E59",
+  "beginnerFriendly": true,
+  "timeCommitment": "vua",
+  "schedule": "Theo lịch sự kiện và sinh hoạt trên Fanpage",
+  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng & các điểm giao lưu",
+  "fee": "Xác nhận trực tiếp khi đăng ký",
+  "requirements": "Không bắt buộc nói ngoại ngữ lưu loát ngay từ đầu, ưu tiên sự chủ động.",
+  "suitableFor": [
+    "Bạn thích giao lưu văn hóa, hỗ trợ bạn bè quốc tế và tham gia sự kiện",
+    "Bạn muốn kết hợp hoạt động tình nguyện với thực hành ngoại ngữ"
+  ],
+  "toPrepare": [
+    "Thái độ thân thiện, tôn trọng sự khác biệt văn hóa",
+    "Sẵn sàng học hỏi kỹ năng giao tiếp cơ bản bằng ngoại ngữ"
+  ],
+  "activities": [
+    { "title": "Hỗ trợ đón tiếp và đồng hành cùng sinh viên quốc tế tại UED" },
+    { "title": "Tham gia các chương trình giao lưu văn hóa và tình nguyện cộng đồng" },
+    { "title": "Tập huấn kỹ năng lễ tân, phiên dịch cơ bản và tổ chức sự kiện" }
+  ],
+  "faq": [
+    {
+      "q": "Ngoại ngữ của mình mới ở mức cơ bản có ứng tuyển được không?",
+      "a": "Bạn vẫn có thể tìm hiểu và ứng tuyển ở các mảng hậu cần, tổ chức hoặc truyền thông; hãy nhắn tin Fanpage để hỏi yêu cầu từng ban."
+    },
+    {
+      "q": "Đội thường tuyển thành viên vào dịp nào?",
+      "a": "Thông tin đợt tuyển và cách đăng ký được đăng công khai trên Fanpage chính thức của Đội."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/profile.php?id=61569758108416",
+    "note": "Nhắn tin hoặc theo dõi bài tuyển thành viên trên Fanpage của Đội."
+  },
+  "related": ["clb-tieng-anh-ecec", "doi-cong-tac-xa-hoi", "nhom-hand-in-hand"],
+  "updatedAt": "2026-03-18"
+}

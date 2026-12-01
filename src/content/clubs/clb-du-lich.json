@@ -1,0 +1,45 @@
+{
+  "slug": "clb-du-lich",
+  "name": "CLB Du lịch",
+  "tagline": "Khám phá điểm đến, rèn kỹ năng dẫn đoàn và tổ chức hành trình.",
+  "about": "CLB dành cho sinh viên yêu thích khám phá văn hóa địa phương, lập kế hoạch chuyến đi và thực hành nghiệp vụ hướng dẫn viên. Các buổi sinh hoạt kết hợp chia sẻ kỹ năng thuyết minh, hoạt náo và trải nghiệm thực địa tại Đà Nẵng cùng khu vực lân cận.",
+  "category": ["hoc-thuat", "ky-nang"],
+  "tags": ["hoc-hoi", "giao-tiep", "luyen-ky-nang", "mo-rong-quan-he", "nhom"],
+  "color": "#0F6B66",
+  "beginnerFriendly": true,
+  "timeCommitment": "vua",
+  "schedule": "Theo lịch thông báo trên Fanpage",
+  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng & thực địa",
+  "fee": "Xác nhận trực tiếp khi đăng ký",
+  "requirements": "Không bắt buộc học chuyên ngành Du lịch.",
+  "suitableFor": [
+    "Bạn thích đi trải nghiệm, tìm hiểu văn hóa và ẩm thực địa phương",
+    "Bạn muốn luyện nói trước đám đông, hoạt náo và tổ chức sự kiện"
+  ],
+  "toPrepare": [
+    "Sự cởi mở khi làm việc cùng nhiều thành viên mới",
+    "Sổ tay ghi chép cho các buổi chia sẻ kỹ năng dẫn đoàn"
+  ],
+  "activities": [
+    { "title": "Thực hành thuyết minh và kỹ năng hoạt náo", "note": "Theo chủ đề tuyến điểm" },
+    { "title": "Lên kế hoạch và khảo sát điểm đến quanh Đà Nẵng" },
+    { "title": "Kết nối sinh viên yêu thích ngành dịch vụ – du lịch" }
+  ],
+  "faq": [
+    {
+      "q": "Mình hay ngại nói trước đám đông có vào được không?",
+      "a": "Được. CLB có các buổi tập nói theo nhóm nhỏ trước khi thực hành dẫn chương trình lớn."
+    },
+    {
+      "q": "Đi thực địa có bắt buộc tham gia mọi chuyến không?",
+      "a": "Không bắt buộc. Bạn có thể hỏi rõ lịch và chi phí từng chuyến trên Fanpage trước khi đăng ký."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/CLBTCUED",
+    "note": "Xem bài tuyển thành viên gần nhất hoặc nhắn tin Fanpage CLB Du lịch UED để nhận hướng dẫn."
+  },
+  "related": ["clb-dia-ly-moi-truong", "clb-lich-su-van-hoa", "clb-tieng-anh-ecec"],
+  "updatedAt": "2026-03-18"
+}

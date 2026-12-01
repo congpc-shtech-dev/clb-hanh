@@ -1,0 +1,45 @@
+{
+  "slug": "clb-co-vua-ued",
+  "name": "CLB Cờ vua – UED Chess Club",
+  "tagline": "Luyện tư duy chiến lược qua những ván cờ vua cùng bạn bè.",
+  "about": "CLB Cờ vua – UED Chess Club là không gian yên tĩnh và thân thiện cho sinh viên yêu thích cờ vua, từ người mới học luật đi quân đến kỳ thủ thích phân tích khai cuộc, tàn cuộc và đấu giải sinh viên.",
+  "category": ["the-thao", "hoc-thuat"],
+  "tags": ["hoc-hoi", "giai-tri", "ca-nhan", "nhom"],
+  "color": "#374151",
+  "beginnerFriendly": true,
+  "timeCommitment": "it",
+  "schedule": "Theo lịch sinh hoạt thông báo trên Fanpage",
+  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "fee": "Xác nhận trực tiếp khi đăng ký",
+  "requirements": "Biết sơ luật đi quân hoặc muốn học từ đầu đều được chào đón.",
+  "suitableFor": [
+    "Bạn thích trò chơi trí tuệ, rèn sự tập trung và kiên nhẫn",
+    "Bạn muốn giao lưu đấu cờ trực tiếp thay vì chỉ chơi một mình trên máy"
+  ],
+  "toPrepare": [
+    "Sự tập trung và tinh thần học hỏi qua từng ván cờ",
+    "Không bắt buộc phải mang sẵn bộ cờ ở buổi tham gia đầu tiên"
+  ],
+  "activities": [
+    { "title": "Đấu cờ giao hữu trực tiếp và phân tích nước đi sau ván" },
+    { "title": "Chia sẻ kiến thức khai cuộc, chiến thuật và tàn cuộc cơ bản" },
+    { "title": "Tổ chức và tham dự các giải cờ vua sinh viên" }
+  ],
+  "faq": [
+    {
+      "q": "Mình mới biết luật chơi sơ sơ, elo còn thấp có vào CLB được không?",
+      "a": "Hoàn toàn được. CLB có nhiều bạn ở các mức khác nhau để bạn dễ ghép cặp luyện tập."
+    },
+    {
+      "q": "CLB có sinh hoạt online bên cạnh gặp trực tiếp không?",
+      "a": "Tùy đợt lịch học kỳ; bạn hãy theo dõi Fanpage UED Chess Club để cập nhật cả lịch trực tiếp lẫn giải đấu online."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/covuadhspdn",
+    "note": "Mở Fanpage UED Chess Club để xem lịch sinh hoạt định kỳ và đợt tuyển thành viên."
+  },
+  "related": ["clb-the-thao-dien-tu-ued", "clb-khoa-hoc-tu-nhien", "clb-cau-long-ued"],
+  "updatedAt": "2026-03-18"
+}

@@ -1,0 +1,48 @@
+import { Suspense } from "react";
+import type { Metadata } from "next";
+import Link from "next/link";
+import { RegisterSteps } from "@/components/RegisterSteps";
+import { SearchFilter } from "@/components/SearchFilter";
+import { getAllClubs } from "@/lib/clubs";
+import { SITE } from "@/lib/site";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    url: `${SITE.baseUrl}/`,
+  },
+};
+
+export default function HomePage() {
+  const clubs = getAllClubs();
+
+  return (
+    <main id="main-content">
+      <section className="hero">
+        <div className="container">
+          <h1 className="hero__title">Tìm câu lạc bộ hợp với bạn.</h1>
+          <p className="hero__lead">
+            Xem thông tin, điều kiện và kênh đăng ký chính thức của {clubs.length} CLB, đội,
+            nhóm tại Trường Đại học Sư phạm – Đại học Đà Nẵng ở một nơi.
+          </p>
+
+          <Suspense fallback={<p>Đang tải danh sách câu lạc bộ...</p>}>
+            <SearchFilter clubs={clubs} showHeroActions />
+          </Suspense>
+        </div>
+      </section>
+
+      <section className="section" aria-labelledby="register-heading">
+        <div className="container">
+          <div className="section__header">
+            <h2 id="register-heading">Đăng ký tham gia</h2>
+            <Link href="/cach-dang-ky">Xem hướng dẫn chi tiết và lưu ý an toàn</Link>
+          </div>
+          <RegisterSteps />
+        </div>
+      </section>
+    </main>
+  );
+}

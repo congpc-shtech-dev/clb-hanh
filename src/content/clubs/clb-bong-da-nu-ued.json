@@ -1,0 +1,45 @@
+{
+  "slug": "clb-bong-da-nu-ued",
+  "name": "CLB Bóng đá Nữ UED",
+  "tagline": "Sân chơi bóng đá năng động, gắn kết dành cho nữ sinh viên UED.",
+  "about": "CLB Bóng đá Nữ UED quy tụ các nữ sinh viên yêu thích trái bóng tròn, từ những bạn mới làm quen sân cỏ đến các thành viên thi đấu giải sinh viên. Không khí tập luyện thân thiện, đề cao tinh thần đồng đội và rèn thể lực lành mạnh.",
+  "category": ["the-thao"],
+  "tags": ["van-dong", "ren-the-luc", "giai-tri", "nhom"],
+  "color": "#15803D",
+  "beginnerFriendly": true,
+  "timeCommitment": "vua",
+  "schedule": "Theo lịch sân thông báo trên Fanpage",
+  "location": "Sân bóng đá khu vực ĐH Sư phạm Đà Nẵng",
+  "fee": "Chia tiền sân/quỹ đội công khai theo thông báo CLB",
+  "requirements": "Nữ sinh viên yêu thích vận động; mới tập đá bóng vẫn tham gia được.",
+  "suitableFor": [
+    "Bạn là nữ sinh viên thích chạy sân, giải tỏa căng thẳng cùng đồng đội",
+    "Bạn muốn học kỹ thuật chuyền, đỡ bóng và thi đấu giao hữu"
+  ],
+  "toPrepare": [
+    "Giày đá bóng sân cỏ nhân tạo hoặc giày thể thao bám sân tốt",
+    "Trang phục thể thao thoáng mát và bình nước cá nhân"
+  ],
+  "activities": [
+    { "title": "Tập kỹ thuật cơ bản: chuyền bóng, kiểm soát bóng và di chuyển" },
+    { "title": "Đá giao hữu nội bộ và giao lưu với các đội bóng nữ sinh viên" },
+    { "title": "Tuyển chọn và tập luyện tham dự giải bóng đá sinh viên" }
+  ],
+  "faq": [
+    {
+      "q": "Mình chưa từng đá bóng bao giờ nhưng thích chạy và muốn học thử thì sao?",
+      "a": "Bạn cứ nhắn tin Fanpage CLB để đăng ký tham gia buổi tập làm quen; mọi người hướng dẫn từ kỹ thuật cơ bản."
+    },
+    {
+      "q": "Chi phí thuê sân được tính như thế nào?",
+      "a": "Chi phí sân bãi (nếu có) thường được chia đều minh bạch giữa thành viên tham gia buổi tập."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/profile.php?id=100088509788763",
+    "note": "Nhắn tin Fanpage CLB Bóng đá Nữ UED để hỏi lịch ra sân gần nhất."
+  },
+  "related": ["clb-bong-chuyen-ued", "clb-cau-long-ued", "clb-trong-tai-ued"],
+  "updatedAt": "2026-03-18"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "clb-vovinam-ued",
+  "name": "CLB Vovinam UED",
+  "tagline": "Rèn thể lực, tự vệ và tinh thần võ đạo Việt Võ Đạo.",
+  "about": "CLB Vovinam UED dành cho sinh viên muốn rèn luyện sức khỏe, tính kỷ luật và kỹ thuật tự vệ theo hệ phái Vovinam – Việt Võ Đạo. Các buổi tập chia lộ trình rõ ràng cho người mới nhập môn đến thành viên tập lâu năm.",
+  "category": ["the-thao"],
+  "tags": ["van-dong", "ren-the-luc", "ca-nhan", "nhom"],
+  "color": "#1E40AF",
+  "beginnerFriendly": true,
+  "timeCommitment": "vua",
+  "schedule": "Theo lịch tập thông báo trên Fanpage",
+  "location": "Sân tập khuôn viên ĐH Sư phạm Đà Nẵng",
+  "fee": "Xác nhận trực tiếp khi đăng ký",
+  "requirements": "Chưa từng học võ vẫn bắt đầu từ đai nhập môn được.",
+  "suitableFor": [
+    "Bạn muốn tăng sức bền, độ dẻo dai và học kỹ năng tự vệ cơ bản",
+    "Bạn thích môi trường tập luyện có kỷ luật và đồng đội cùng cổ vũ"
+  ],
+  "toPrepare": [
+    "Quần áo thể thao thoải mái cho các buổi đầu (võ phục mua sau nếu gắn bó)",
+    "Bình nước cá nhân và tinh thần khởi động kỹ trước khi tập"
+  ],
+  "activities": [
+    { "title": "Tập thể lực nền tảng, đòn thế cơ bản và tự vệ" },
+    { "title": "Ôn quyền, đối luyện theo cấp đai dưới sự hướng dẫn của huấn luyện viên" },
+    { "title": "Tham gia thi lên đai và giao lưu các giải Vovinam sinh viên" }
+  ],
+  "faq": [
+    {
+      "q": "Thể lực mình hiện tại hơi yếu có theo tập được không?",
+      "a": "Được. Người mới tập bắt đầu từ mức khởi động và thể lực tăng dần, không ép tập quá sức ngay ngày đầu."
+    },
+    {
+      "q": "Buổi đầu có bắt buộc phải mua sẵn võ phục không?",
+      "a": "Không bắt buộc. Bạn có thể mặc đồ thể thao đi tập thử và hỏi trực tiếp CLB trên Fanpage."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/profile.php?id=100090238250506",
+    "note": "Nhắn tin Fanpage CLB Vovinam UED để hỏi lịch tập và cách đăng ký lớp nhập môn."
+  },
+  "related": ["clb-vo-thuat-co-truyen-ued", "clb-karate-do", "clb-aerobic-shine-your-life"],
+  "updatedAt": "2026-03-18"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "clb-khoa-hoc-tu-nhien",
+  "name": "CLB Khoa học Tự nhiên",
+  "tagline": "Khám phá thí nghiệm, tư duy khoa học và ứng dụng thực tiễn.",
+  "about": "CLB trực thuộc Hội Sinh viên Trường, được thành lập nhằm kết nối sinh viên yêu thích vật lý, hóa học, sinh học và khoa học liên ngành. Hoạt động hướng tới trao đổi học thuật, thực hành thí nghiệm trực quan và chia sẻ phương pháp học tập.",
+  "category": ["hoc-thuat"],
+  "tags": ["hoc-hoi", "cong-nghe", "phat-trien-chuyen-mon", "nhom", "ca-nhan"],
+  "color": "#0E607A",
+  "beginnerFriendly": true,
+  "isNew": true,
+  "timeCommitment": "it",
+  "schedule": "Theo thông báo mới từ Hội Sinh viên Trường",
+  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "fee": "Xác nhận trực tiếp khi đăng ký",
+  "requirements": "Yêu thích khoa học tự nhiên, không yêu cầu thành tích trước đó.",
+  "suitableFor": [
+    "Bạn thích tìm hiểu nguyên lý tự nhiên và làm thí nghiệm minh họa",
+    "Bạn muốn trao đổi tài liệu, kinh nghiệm học tập các môn khoa học"
+  ],
+  "toPrepare": [
+    "Sổ tay ghi chép và tinh thần ham học hỏi",
+    "Tuân thủ hướng dẫn an toàn khi tham gia hoạt động thực hành"
+  ],
+  "activities": [
+    { "title": "Sinh hoạt học thuật và trao đổi phương pháp học môn khoa học" },
+    { "title": "Thực hành các mô hình, thí nghiệm trực quan gần gũi" },
+    { "title": "Kết nối sinh viên các khối ngành Khoa học Tự nhiên" }
+  ],
+  "faq": [
+    {
+      "q": "Vì sao nút chính dẫn sang bài viết quyết định thành lập?",
+      "a": "Đây là CLB mới thành lập thuộc Hội Sinh viên Trường; trang dẫn trực tiếp đến thông báo chính thức trên website Tuổi trẻ UED để bạn theo dõi thông tin ban đầu."
+    },
+    {
+      "q": "Làm sao biết khi nào CLB mở đợt tuyển thành viên?",
+      "a": "Bạn theo dõi website Tuổi trẻ UED hoặc Fanpage Tuổi trẻ UED để cập nhật thông báo tuyển quân của CLB."
+    }
+  ],
+  "register": {
+    "type": "portal",
+    "url": "https://tuoitredhsp.ued.udn.vn/quyet-dinh-thanh-lap-cau-lac-bo-khoa-hoc-tu-nhien-thuoc-hoi-sinh-vien-truong-dai-hoc-su-pham-dai-hoc-da-nang/",
+    "ctaLabel": "Xem quyết định trên Tuổi trẻ UED",
+    "note": "CLB mới thành lập trực thuộc Hội Sinh viên Trường; theo dõi cổng Tuổi trẻ UED hoặc liên hệ Văn phòng Đoàn – Hội để cập nhật kênh đăng ký."
+  },
+  "related": ["clb-dia-ly-moi-truong", "clb-khoi-nghiep-doi-moi-sang-tao-ued", "clb-nghiep-vu-su-pham"],
+  "sourceNote": "Thông tin lấy từ quyết định thành lập đăng trên website Tuổi trẻ UED.",
+  "updatedAt": "2026-03-18"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "clb-dia-ly-moi-truong",
+  "name": "CLB Địa lý – Môi trường",
+  "tagline": "Tìm hiểu tự nhiên, khí hậu và hoạt động bảo vệ môi trường.",
+  "about": "CLB quy tụ sinh viên quan tâm đến địa lý, tài nguyên thiên nhiên và các hoạt động sống xanh trong khuôn viên trường. Thành viên cùng trao đổi kiến thức chuyên môn, tổ chức đi thực tế ngắn ngày và các chiến dịch nâng cao ý thức môi trường.",
+  "category": ["hoc-thuat", "tinh-nguyen"],
+  "tags": ["hoc-hoi", "cong-dong", "phat-trien-chuyen-mon", "cong-hien", "nhom"],
+  "color": "#166534",
+  "beginnerFriendly": true,
+  "timeCommitment": "it",
+  "schedule": "Theo lịch thông báo trên Fanpage",
+  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "fee": "Xác nhận trực tiếp khi đăng ký",
+  "requirements": "Không yêu cầu kiến thức nền chuyên sâu.",
+  "suitableFor": [
+    "Bạn yêu thiên nhiên, quan tâm đến môi trường và biến đổi khí hậu",
+    "Bạn muốn tham gia hoạt động ngoài trời kết hợp học hỏi thực tế"
+  ],
+  "toPrepare": [
+    "Tinh thần chủ động và sẵn sàng tham gia hoạt động nhóm",
+    "Bình nước cá nhân cho các buổi sinh hoạt ngoài trời"
+  ],
+  "activities": [
+    { "title": "Sinh hoạt chuyên đề về địa lý và môi trường", "note": "Định kỳ theo học kỳ" },
+    { "title": "Chiến dịch thu gom rác, trồng cây xanh", "note": "Phối hợp cùng Đoàn – Hội" },
+    { "title": "Giao lưu, tham quan thực tế hệ sinh thái địa phương" }
+  ],
+  "faq": [
+    {
+      "q": "Không học khoa Địa lý có tham gia CLB được không?",
+      "a": "Được. Bạn chỉ cần quan tâm đến môi trường và thích hoạt động tập thể; hãy nhắn tin Fanpage để biết đợt tuyển gần nhất."
+    },
+    {
+      "q": "Hoạt động ngoài trời có tốn nhiều thời gian không?",
+      "a": "Lịch sinh hoạt thường bố trí ngoài giờ học chính khóa và bạn có thể đăng ký tham gia theo lịch rảnh của mình."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/clbdialy.moitruong.danang",
+    "note": "Theo dõi bài ghim tuyển thành viên hoặc nhắn tin trực tiếp Fanpage CLB để hỏi lịch sinh hoạt mới nhất."
+  },
+  "related": ["clb-du-lich", "clb-khoa-hoc-tu-nhien", "doi-cong-tac-xa-hoi"],
+  "updatedAt": "2026-03-18"
+}

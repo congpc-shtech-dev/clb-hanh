@@ -1,0 +1,45 @@
+{
+  "slug": "clb-dks",
+  "name": "CLB DKS",
+  "tagline": "Rèn kỹ năng mềm, hoạt náo tập thể và gắn kết sinh viên.",
+  "about": "CLB DKS là sân chơi rèn luyện kỹ năng mềm, tổ chức trò chơi tập thể và phát triển sự tự tin cho sinh viên UED. Thành viên học cách phối hợp nhóm, dẫn dắt hoạt động và hỗ trợ các chương trình phong trào của trường.",
+  "category": ["ky-nang"],
+  "tags": ["giao-tiep", "luyen-ky-nang", "mo-rong-quan-he", "nhom"],
+  "color": "#B91C1C",
+  "beginnerFriendly": true,
+  "timeCommitment": "vua",
+  "schedule": "Theo lịch thông báo trên Fanpage",
+  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "fee": "Xác nhận trực tiếp khi đăng ký",
+  "requirements": "Không yêu cầu kinh nghiệm tổ chức sự kiện trước đó.",
+  "suitableFor": [
+    "Bạn muốn vượt qua sự rụt rè và năng động hơn trong tập thể",
+    "Bạn thích tham gia tổ chức trò chơi, sự kiện và làm việc nhóm"
+  ],
+  "toPrepare": [
+    "Trang phục gọn gàng, thoải mái khi vận động nhóm",
+    "Tinh thần nhiệt tình và chủ động học hỏi"
+  ],
+  "activities": [
+    { "title": "Sinh hoạt rèn kỹ năng giao tiếp và làm việc nhóm" },
+    { "title": "Thực hành hoạt náo và tổ chức trò chơi lớn" },
+    { "title": "Đồng hành các hoạt động ngoại khóa cùng sinh viên UED" }
+  ],
+  "faq": [
+    {
+      "q": "Mình khá hướng nội nhưng muốn cải thiện kỹ năng giao tiếp có hợp không?",
+      "a": "Rất phù hợp. Nhiều thành viên bắt đầu từ việc tham gia các nhóm nhỏ rồi dần quen với không khí sôi nổi."
+    },
+    {
+      "q": "CLB tuyển thành viên vào thời gian nào?",
+      "a": "Thông thường vào đầu học kỳ; bạn hãy theo dõi bài ghim trên Fanpage CLB DKS để xem mốc thời gian chính xác."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/clbdks",
+    "note": "Xem thông báo tuyển thành viên hoặc nhắn tin trực tiếp Fanpage CLB DKS."
+  },
+  "related": ["clb-ky-nang-fsc", "clb-sinh-vien-5-tot", "doi-cong-tac-xa-hoi"],
+  "updatedAt": "2026-03-18"
+}

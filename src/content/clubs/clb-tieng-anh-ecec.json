@@ -1,0 +1,45 @@
+{
+  "slug": "clb-tieng-anh-ecec",
+  "name": "CLB Tiếng Anh ECEC",
+  "tagline": "Luyện giao tiếp tiếng Anh tự tin hơn trong môi trường gần gũi.",
+  "about": "CLB Tiếng Anh ECEC là nơi sinh viên UED cùng luyện phản xạ nghe – nói tiếng Anh qua thảo luận nhóm nhỏ, trò chơi từ vựng và các buổi giao lưu chủ đề đời sống. Không khí ưu tiên sự thoải mái để người mới bắt đầu cũng dám nói.",
+  "category": ["hoc-thuat", "ky-nang"],
+  "tags": ["giao-tiep", "hoc-hoi", "luyen-ky-nang", "phat-trien-chuyen-mon", "nhom"],
+  "color": "#2540D9",
+  "beginnerFriendly": true,
+  "timeCommitment": "it",
+  "schedule": "Theo lịch thông báo trên Fanpage",
+  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "fee": "Xác nhận trực tiếp khi đăng ký",
+  "requirements": "Không yêu cầu trình độ đầu vào cao.",
+  "suitableFor": [
+    "Bạn muốn tập nói tiếng Anh đều đặn nhưng còn ngại phát âm sai",
+    "Bạn cần một nhóm bạn cùng thực hành giao tiếp thực tế"
+  ],
+  "toPrepare": [
+    "Một cuốn sổ nhỏ để ghi lại cụm từ mới sau mỗi buổi",
+    "Tinh thần thử nói, không cần hoàn hảo ngay từ đầu"
+  ],
+  "activities": [
+    { "title": "Thảo luận tiếng Anh theo chủ đề gần gũi", "note": "Chia nhóm nhỏ" },
+    { "title": "Trò chơi mở rộng từ vựng và phản xạ nhanh" },
+    { "title": "Sự kiện giao lưu ngoại ngữ cùng sinh viên toàn trường" }
+  ],
+  "faq": [
+    {
+      "q": "Mình mới học lại tiếng Anh từ gốc có theo kịp không?",
+      "a": "Bạn có thể bắt đầu từ nhóm cơ bản. Hãy nhắn tin hỏi Fanpage để được xếp buổi tham gia thử phù hợp."
+    },
+    {
+      "q": "Mỗi buổi sinh hoạt kéo dài bao lâu?",
+      "a": "Thông thường khoảng 1,5 đến 2 giờ vào buổi tối hoặc cuối tuần tùy lịch học kỳ, được cập nhật trên Fanpage."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/ecec.ued",
+    "note": "Mở Fanpage ECEC để xem lịch sinh hoạt mở và đường dẫn biểu mẫu đăng ký của kỳ hiện tại."
+  },
+  "related": ["doi-sinh-vien-tinh-nguyen-quoc-te-ued", "clb-ky-nang-fsc", "clb-du-lich"],
+  "updatedAt": "2026-03-18"
+}

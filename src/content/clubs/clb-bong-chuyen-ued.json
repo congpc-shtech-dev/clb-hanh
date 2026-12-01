@@ -1,0 +1,45 @@
+{
+  "slug": "clb-bong-chuyen-ued",
+  "name": "CLB Bóng chuyền UED",
+  "tagline": "Tập luyện bóng chuyền đều đặn, nâng kỹ thuật và thi đấu đồng đội.",
+  "about": "CLB Bóng chuyền UED là nơi sinh viên yêu thích bộ môn bóng chuyền cùng tập kỹ thuật đệm bóng, chuyền hai, đập bóng và phối hợp đội hình. CLB tạo môi trường vận động đều đặn sau giờ học cho cả người mới làm quen lẫn người chơi có kinh nghiệm.",
+  "category": ["the-thao"],
+  "tags": ["van-dong", "ren-the-luc", "giai-tri", "nhom"],
+  "color": "#C2410C",
+  "beginnerFriendly": true,
+  "timeCommitment": "vua",
+  "schedule": "Theo lịch tập sân thông báo trên Fanpage",
+  "location": "Sân bóng chuyền ĐH Sư phạm Đà Nẵng",
+  "fee": "Xác nhận trực tiếp khi đăng ký",
+  "requirements": "Không yêu cầu chiều cao nổi bật, chỉ cần chịu khó luyện tập.",
+  "suitableFor": [
+    "Bạn thích môn thể thao đồng đội sôi nổi và muốn rèn phản xạ",
+    "Bạn muốn duy trì thói quen vận động buổi chiều cùng bạn bè"
+  ],
+  "toPrepare": [
+    "Giày thể thao bám sân, đồ tập gọn nhẹ",
+    "Băng bảo vệ cổ tay/đầu gối nếu cần và nước uống cá nhân"
+  ],
+  "activities": [
+    { "title": "Tập kỹ thuật đệm, phát bóng và phối hợp vị trí trên sân" },
+    { "title": "Đánh tập nội bộ và giao hữu với các đơn vị bạn" },
+    { "title": "Tham gia các giải bóng chuyền sinh viên cấp trường và đại học" }
+  ],
+  "faq": [
+    {
+      "q": "Mình mới biết đệm bóng sơ sơ có vào CLB tập cùng được không?",
+      "a": "Được. Hãy nhắn tin Fanpage CLB Bóng chuyền UED để hỏi khung giờ phù hợp cho thành viên mới."
+    },
+    {
+      "q": "CLB có đội nam và đội nữ riêng không?",
+      "a": "Bạn có thể hỏi chi tiết nhóm tập nam/nữ trực tiếp trên Fanpage của CLB."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/UEDVolleyball",
+    "note": "Theo dõi lịch tập và thông báo tuyển thành viên trên Fanpage UED Volleyball."
+  },
+  "related": ["clb-cau-long-ued", "clb-bong-da-nu-ued", "clb-trong-tai-ued"],
+  "updatedAt": "2026-03-18"
+}

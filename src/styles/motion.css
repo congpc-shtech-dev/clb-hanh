@@ -1,0 +1,185 @@
+/* Club SVG Motion System: 3 colors (--club, --club-soft, --ink), smooth 4-8s loops */
+.motion-stage {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--r-md);
+  background: var(--club-soft);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.motion-thumb {
+  width: 96px;
+  height: 72px;
+  border-radius: var(--r-sm);
+  background: var(--club-soft);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 720px) {
+  .motion-thumb {
+    width: 80px;
+    height: 60px;
+  }
+}
+
+.motion {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.motion * {
+  animation-play-state: paused;
+}
+
+.motion.is-playing * {
+  animation-play-state: running;
+}
+
+.motion.is-static * {
+  animation: none !important;
+}
+
+/* Smooth transform/opacity keyframes (4s-8s, ease-in-out, zero flashing) */
+@keyframes m-float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-9px); }
+}
+
+@keyframes m-float-alt {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(8px); }
+}
+
+@keyframes m-sway {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(5deg); }
+}
+
+@keyframes m-sway-wide {
+  0%, 100% { transform: rotate(-6deg); }
+  50% { transform: rotate(6deg); }
+}
+
+@keyframes m-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.07); }
+}
+
+@keyframes m-ripple {
+  0% { transform: scale(0.85); opacity: 0.7; }
+  70% { transform: scale(1.22); opacity: 0.12; }
+  100% { transform: scale(1.26); opacity: 0; }
+}
+
+@keyframes m-dot {
+  0%, 80%, 100% { transform: translateY(0px); opacity: 0.45; }
+  40% { transform: translateY(-6px); opacity: 1; }
+}
+
+@keyframes m-rise {
+  0% { transform: translateY(10px); opacity: 0; }
+  30% { opacity: 1; }
+  80% { opacity: 0.85; }
+  100% { transform: translateY(-22px); opacity: 0; }
+}
+
+@keyframes m-strum {
+  0%, 100% { transform: translateY(0px); }
+  25% { transform: translateY(-2.5px); }
+  50% { transform: translateY(2px); }
+  75% { transform: translateY(-1px); }
+}
+
+@keyframes m-arc-ball {
+  0%, 100% { transform: translate(0px, 0px); }
+  50% { transform: translate(62px, -58px); }
+}
+
+@keyframes m-shadow-scale {
+  0%, 100% { transform: scaleX(1); opacity: 0.45; }
+  50% { transform: scaleX(0.55); opacity: 0.2; }
+}
+
+@keyframes m-bar {
+  0%, 100% { transform: scaleY(0.45); }
+  50% { transform: scaleY(1); }
+}
+
+@keyframes m-orbit {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes m-slide-x {
+  0%, 100% { transform: translateX(0px); }
+  50% { transform: translateX(14px); }
+}
+
+@keyframes m-knight {
+  0%, 100% { transform: translate(0px, 0px); }
+  45%, 55% { transform: translate(42px, -62px); }
+}
+
+@keyframes m-blink {
+  0%, 45%, 100% { opacity: 1; }
+  55%, 90% { opacity: 0.2; }
+}
+
+@keyframes m-shuttle {
+  0%, 100% { transform: translate(0px, 0px) rotate(-14deg); }
+  50% { transform: translate(76px, -34px) rotate(16deg); }
+}
+
+@keyframes m-tilt {
+  0%, 100% { transform: rotate(-5deg); }
+  50% { transform: rotate(5deg); }
+}
+
+.m-float { animation: m-float 5.2s ease-in-out infinite; }
+.m-float-alt { animation: m-float-alt 5.8s ease-in-out infinite; }
+.m-sway { transform-box: fill-box; transform-origin: center; animation: m-sway 5.6s ease-in-out infinite; }
+.m-sway-wide { transform-box: fill-box; transform-origin: center; animation: m-sway-wide 6s ease-in-out infinite; }
+.m-pulse { transform-box: fill-box; transform-origin: center; animation: m-pulse 4.8s ease-in-out infinite; }
+.m-ripple { transform-box: fill-box; transform-origin: center; animation: m-ripple 5.2s ease-in-out infinite; }
+.m-ripple-2 { transform-box: fill-box; transform-origin: center; animation: m-ripple 5.2s ease-in-out 2.2s infinite; }
+.m-dot-1 { animation: m-dot 4.2s ease-in-out 0s infinite; }
+.m-dot-2 { animation: m-dot 4.2s ease-in-out 0.35s infinite; }
+.m-dot-3 { animation: m-dot 4.2s ease-in-out 0.7s infinite; }
+.m-rise-1 { animation: m-rise 5.4s ease-in-out 0s infinite; }
+.m-rise-2 { animation: m-rise 5.4s ease-in-out 1.8s infinite; }
+.m-rise-3 { animation: m-rise 5.4s ease-in-out 3.4s infinite; }
+.m-strum-1 { animation: m-strum 4.6s ease-in-out 0s infinite; }
+.m-strum-2 { animation: m-strum 4.6s ease-in-out 0.6s infinite; }
+.m-strum-3 { animation: m-strum 4.6s ease-in-out 1.2s infinite; }
+.m-arc-ball { animation: m-arc-ball 4.8s ease-in-out infinite; }
+.m-shadow-scale { transform-box: fill-box; transform-origin: center; animation: m-shadow-scale 4.8s ease-in-out infinite; }
+.m-bar-1 { transform-box: fill-box; transform-origin: bottom; animation: m-bar 4.4s ease-in-out 0s infinite; }
+.m-bar-2 { transform-box: fill-box; transform-origin: bottom; animation: m-bar 4.4s ease-in-out 0.6s infinite; }
+.m-bar-3 { transform-box: fill-box; transform-origin: bottom; animation: m-bar 4.4s ease-in-out 1.2s infinite; }
+.m-bar-4 { transform-box: fill-box; transform-origin: bottom; animation: m-bar 4.4s ease-in-out 1.8s infinite; }
+.m-bar-5 { transform-box: fill-box; transform-origin: bottom; animation: m-bar 4.4s ease-in-out 2.4s infinite; }
+.m-orbit { transform-box: fill-box; transform-origin: center; animation: m-orbit 8s linear infinite; }
+.m-orbit-rev { transform-box: fill-box; transform-origin: center; animation: m-orbit 7.2s linear reverse infinite; }
+.m-slide-x { animation: m-slide-x 5.4s ease-in-out infinite; }
+.m-knight { animation: m-knight 5.6s ease-in-out infinite; }
+.m-blink { animation: m-blink 4s ease-in-out infinite; }
+.m-shuttle { transform-box: fill-box; transform-origin: center; animation: m-shuttle 5s ease-in-out infinite; }
+.m-tilt { transform-box: fill-box; transform-origin: center; animation: m-tilt 6s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .motion,
+  .motion * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

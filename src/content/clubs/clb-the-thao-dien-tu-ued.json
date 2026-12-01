@@ -1,0 +1,45 @@
+{
+  "slug": "clb-the-thao-dien-tu-ued",
+  "name": "CLB Thể thao điện tử UED",
+  "tagline": "Cộng đồng esports sinh viên UED: giao lưu, tổ chức giải và thi đấu.",
+  "about": "CLB Thể thao điện tử UED kết nối sinh viên quan tâm đến các bộ môn esports theo hướng văn minh, có tổ chức. Ngoài việc lập đội thi đấu giải sinh viên, thành viên còn có cơ hội học về điều hành giải đấu, bình luận, truyền thông và kỹ thuật livestream.",
+  "category": ["the-thao", "ky-nang"],
+  "tags": ["cong-nghe", "giai-tri", "luyen-ky-nang", "mo-rong-quan-he", "nhom"],
+  "color": "#5B21B6",
+  "beginnerFriendly": true,
+  "timeCommitment": "it",
+  "schedule": "Theo lịch giải đấu và sinh hoạt trên Fanpage",
+  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng & trực tuyến",
+  "fee": "Xác nhận trực tiếp khi đăng ký",
+  "requirements": "Không cần rank cao nếu bạn tham gia mảng tổ chức, truyền thông hoặc giao lưu.",
+  "suitableFor": [
+    "Bạn yêu thích esports và muốn tìm đồng đội thi đấu văn minh cùng trường",
+    "Bạn thích tổ chức giải đấu, làm truyền thông, thiết kế hoặc bình luận game"
+  ],
+  "toPrepare": [
+    "Tinh thần fair-play và biết cân bằng giữa học tập với thời gian giải trí",
+    "Thiết bị cá nhân tương ứng nếu tham gia thi đấu"
+  ],
+  "activities": [
+    { "title": "Tổ chức các giải đấu giao lưu esports cho sinh viên UED" },
+    { "title": "Thành lập đội tuyển giao hữu và tham dự giải sinh viên khu vực" },
+    { "title": "Học hỏi kỹ năng vận hành giải đấu, media và bình luận trận đấu" }
+  ],
+  "faq": [
+    {
+      "q": "Mình chơi game mức giải trí, không giỏi thi đấu có vào CLB được không?",
+      "a": "Được. CLB thường tuyển cả ban truyền thông, ban tổ chức giải đấu và ban kỹ thuật bên cạnh đội tuyển thi đấu."
+    },
+    {
+      "q": "Làm sao để biết CLB đang hoạt động những tựa game nào?",
+      "a": "Bạn mở Fanpage UED Esports để xem các bộ môn và đợt tuyển mới nhất trong năm học."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/uedesports",
+    "note": "Theo dõi Fanpage UED Esports để cập nhật thông báo tuyển thành viên và giải đấu."
+  },
+  "related": ["clb-co-vua-ued", "doi-svtn-ho-tro-dich-vu-so", "clb-khoi-nghiep-doi-moi-sang-tao-ued"],
+  "updatedAt": "2026-03-18"
+}

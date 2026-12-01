@@ -1,0 +1,47 @@
+{
+  "slug": "clb-khoi-nghiep-doi-moi-sang-tao-ued",
+  "name": "CLB Khởi nghiệp, Đổi mới sáng tạo UED",
+  "tagline": "Thử nghiệm ý tưởng mới, giải quyết vấn đề và làm dự án nhóm.",
+  "about": "CLB kết nối sinh viên quan tâm đến khởi nghiệp, tư duy thiết kế và ứng dụng sáng tạo vào giáo dục cũng như đời sống. Thành viên cùng hình thành ý tưởng, làm việc nhóm theo dự án và chuẩn bị tham gia các sân chơi đổi mới sáng tạo.",
+  "category": ["hoc-thuat", "ky-nang"],
+  "tags": ["sang-tao", "cong-nghe", "luyen-ky-nang", "phat-trien-chuyen-mon", "nhom"],
+  "color": "#4338CA",
+  "beginnerFriendly": true,
+  "timeCommitment": "vua",
+  "schedule": "Liên hệ Văn phòng Đoàn – Hội để cập nhật",
+  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "fee": "Xác nhận qua Đoàn – Hội UED",
+  "requirements": "Chưa cần có sẵn dự án khởi nghiệp.",
+  "suitableFor": [
+    "Bạn thích đặt câu hỏi, tìm cách làm mới và thử nghiệm ý tưởng",
+    "Bạn muốn học cách lập kế hoạch, trình bày dự án và làm việc nhóm"
+  ],
+  "toPrepare": [
+    "Sự tò mò với các vấn đề thực tế quanh mình",
+    "Tinh thần hợp tác và sẵn sàng học kỹ năng mới"
+  ],
+  "activities": [
+    { "title": "Khơi gợi ý tưởng và lập nhóm triển khai dự án nhỏ" },
+    { "title": "Tập trình bày dự án (pitching) và nhận góp ý" },
+    { "title": "Tham gia các cuộc thi ý tưởng khởi nghiệp sinh viên" }
+  ],
+  "faq": [
+    {
+      "q": "CLB chưa có đường dẫn Fanpage công khai thì đăng ký thế nào?",
+      "a": "Bạn có thể gửi email hoặc ghé trực tiếp Văn phòng Đoàn Thanh niên – Hội Sinh viên UED (Tầng 1, Tòa nhà Đoàn Kết) để được kết nối với ban chủ nhiệm CLB."
+    },
+    {
+      "q": "Mình chưa có ý tưởng kinh doanh cụ thể có tham gia được không?",
+      "a": "Được. Bạn có thể tham gia hỗ trợ nghiên cứu, thiết kế hoặc vận hành cùng nhóm của các thành viên khác."
+    }
+  ],
+  "register": {
+    "type": "email",
+    "url": "mailto:vpdtndhsp@gmail.com?subject=H%E1%BB%8Fi%20th%C3%B4ng%20tin%20CLB%20Kh%E1%BB%9Fi%20nghi%E1%BB%87p%2C%20%C4%90%E1%BB%95i%20m%E1%BB%9Bi%20s%C3%A1ng%20t%E1%BA%A1o%20UED",
+    "ctaLabel": "Liên hệ qua Văn phòng Đoàn – Hội",
+    "note": "CLB hiện chưa công bố link Fanpage trên trang Người học; hãy gửi email hoặc hỏi trực tiếp Văn phòng Đoàn – Hội UED."
+  },
+  "related": ["clb-ky-nang-fsc", "clb-khoa-hoc-tu-nhien", "doi-svtn-ho-tro-dich-vu-so"],
+  "sourceNote": "Tên CLB lấy từ danh sách trên trang Người học UED; liên hệ Văn phòng Đoàn – Hội để nhận kênh hoạt động cập nhật nhất.",
+  "updatedAt": "2026-03-18"
+}

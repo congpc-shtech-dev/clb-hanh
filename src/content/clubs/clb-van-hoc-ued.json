@@ -1,0 +1,45 @@
+{
+  "slug": "clb-van-hoc-ued",
+  "name": "CLB Văn học UED",
+  "tagline": "Đọc, viết và trò chuyện về văn chương cùng người đồng điệu.",
+  "about": "CLB dành cho sinh viên yêu thích sáng tác, bình luận tác phẩm văn học và nghệ thuật ngôn từ. Các buổi sinh hoạt tập trung vào việc đọc chung, chia sẻ cảm nhận và nuôi dưỡng thói quen viết lách bền bỉ.",
+  "category": ["hoc-thuat", "nghe-thuat"],
+  "tags": ["hoc-hoi", "sang-tao", "nghe-thuat", "giai-tri", "ca-nhan", "nhom"],
+  "color": "#7E22CE",
+  "beginnerFriendly": true,
+  "timeCommitment": "it",
+  "schedule": "Theo lịch thông báo trên Fanpage",
+  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "fee": "Xác nhận trực tiếp khi đăng ký",
+  "requirements": "Không yêu cầu đã từng có tác phẩm xuất bản.",
+  "suitableFor": [
+    "Bạn thích đọc truyện, thơ hoặc viết nhật ký, tản văn",
+    "Bạn muốn lắng nghe góc nhìn mới về các tác phẩm văn học"
+  ],
+  "toPrepare": [
+    "Một cuốn sách hoặc đoạn trích bạn yêu thích để làm quen",
+    "Sổ tay ghi chép ý tưởng viết lách"
+  ],
+  "activities": [
+    { "title": "Buổi đọc và thảo luận tác phẩm theo chủ đề" },
+    { "title": "Không gian chia sẻ bài viết, thơ, tản văn của thành viên" },
+    { "title": "Sự kiện giao lưu văn học và ngày hội đọc sách" }
+  ],
+  "faq": [
+    {
+      "q": "Mình chỉ thích đọc chứ chưa quen viết có tham gia được không?",
+      "a": "Hoàn toàn được. Bạn có thể tham gia với vai trò người đọc, thảo luận hoặc hỗ trợ truyền thông nội dung."
+    },
+    {
+      "q": "Sinh viên khoa tự nhiên có vào CLB được không?",
+      "a": "Được. CLB hoan nghênh mọi sinh viên có niềm yêu thích văn chương và ngôn từ."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/clbvanhocdhspdn",
+    "note": "Theo dõi thông báo tuyển thành viên và các buổi sinh hoạt mở trên Fanpage CLB."
+  },
+  "related": ["clb-sach-va-tuoi-tre-ued", "clb-viet-chu-dep", "clb-lich-su-van-hoa"],
+  "updatedAt": "2026-03-18"
+}

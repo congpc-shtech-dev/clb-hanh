@@ -1,0 +1,45 @@
+{
+  "slug": "clb-aerobic-shine-your-life",
+  "name": "CLB Aerobic Shine Your Life",
+  "tagline": "Tập aerobic theo nhạc giúp khỏe khoắn, dẻo dai và tràn năng lượng.",
+  "about": "CLB Aerobic Shine Your Life kết hợp vận động thể dục nhịp điệu với âm nhạc sôi động. Thành viên cùng nhau rèn thể lực, cải thiện vóc dáng, giải tỏa căng thẳng học tập và dàn dựng tiết mục biểu diễn tập thể.",
+  "category": ["the-thao", "nghe-thuat"],
+  "tags": ["van-dong", "nghe-thuat", "ren-the-luc", "giai-tri", "nhom"],
+  "color": "#A21CAF",
+  "beginnerFriendly": true,
+  "timeCommitment": "it",
+  "schedule": "Theo lịch tập thông báo trên Fanpage",
+  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "fee": "Xác nhận trực tiếp khi đăng ký",
+  "requirements": "Không yêu cầu độ dẻo sẵn hay kinh nghiệm biểu diễn.",
+  "suitableFor": [
+    "Bạn muốn vận động theo nhạc để tăng sức bền và xả stress sau giờ học",
+    "Bạn thích bầu không khí tập luyện vui vẻ, đều nhịp cùng tập thể"
+  ],
+  "toPrepare": [
+    "Giày thể thao nhẹ, êm chân và trang phục co giãn tốt",
+    "Nước uống cá nhân và tinh thần tập luyện đều đặn"
+  ],
+  "activities": [
+    { "title": "Buổi tập aerobic theo nhạc từ mức cơ bản đến nâng cao" },
+    { "title": "Dàn dựng bài đồng diễn thể dục nhịp điệu theo nhóm" },
+    { "title": "Biểu diễn góp mặt tại hội thao và sự kiện sinh viên" }
+  ],
+  "faq": [
+    {
+      "q": "Người cứng khớp, chưa từng tập nhảy hay aerobic có theo kịp nhịp không?",
+      "a": "Được. Động tác được hướng dẫn chậm trước khi ghép nhạc để người mới dễ làm quen."
+    },
+    {
+      "q": "Nam sinh viên có tham gia tập aerobic cùng CLB được không?",
+      "a": "Bạn hãy nhắn tin Fanpage CLB để xác nhận khung giờ và thông tin đợt tuyển hiện tại."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/clbaerobicsylspdn",
+    "note": "Theo dõi bài đăng tuyển thành viên trên Fanpage CLB Aerobic Shine Your Life."
+  },
+  "related": ["clb-diw", "clb-cau-long-ued", "clb-guitar-su-pham-da-nang"],
+  "updatedAt": "2026-03-18"
+}

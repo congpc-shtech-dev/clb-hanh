@@ -1,0 +1,45 @@
+{
+  "slug": "clb-cau-long-ued",
+  "name": "CLB Cầu lông UED",
+  "tagline": "Đánh cầu rèn sức bền, giao lưu thân thiện sau giờ lên lớp.",
+  "about": "CLB Cầu lông UED kết nối sinh viên yêu thích bộ môn cầu lông từ trình độ mới làm quen đến đánh giải. Thành viên cùng khởi động, luyện di chuyển bước chân, đánh đôi giao hữu và tạo thói quen vận động lành mạnh mỗi tuần.",
+  "category": ["the-thao"],
+  "tags": ["van-dong", "ren-the-luc", "giai-tri", "ca-nhan", "nhom"],
+  "color": "#047857",
+  "beginnerFriendly": true,
+  "timeCommitment": "it",
+  "schedule": "Theo lịch sân thông báo trên Fanpage",
+  "location": "Sân cầu lông khu vực ĐH Sư phạm Đà Nẵng",
+  "fee": "Chia tiền sân/cầu công khai theo buổi hoặc theo tháng",
+  "requirements": "Mới biết cầm vợt đánh cơ bản vẫn tham gia được.",
+  "suitableFor": [
+    "Bạn muốn vận động nhẹ đến vừa mà không cần tập theo đội hình quá đông",
+    "Bạn muốn tìm bạn đánh cầu đều đặn để cải thiện kỹ thuật và thể lực"
+  ],
+  "toPrepare": [
+    "Vợt cầu lông cá nhân và giày thể thao đế bám sân",
+    "Khăn thấm mồ hôi và nước uống"
+  ],
+  "activities": [
+    { "title": "Khởi động, tập di chuyển và kỹ thuật phông – bỏ nhỏ cơ bản" },
+    { "title": "Đánh giao hữu đơn và đôi phân cặp theo trình độ" },
+    { "title": "Tổ chức giải cầu lông giao lưu cho sinh viên UED" }
+  ],
+  "faq": [
+    {
+      "q": "Mình mới tập chơi, đánh chưa chuẩn có ngại làm phiền người đánh giỏi không?",
+      "a": "Không sao cả. CLB thường xếp cặp tương đương trình độ hoặc có anh chị hướng dẫn thêm kỹ thuật cầm vợt."
+    },
+    {
+      "q": "Tham gia có cần đóng quỹ cố định hay đóng theo buổi?",
+      "a": "Cách chia phí sân và cầu được CLB thông báo cụ thể trên Fanpage theo từng học kỳ."
+    }
+  ],
+  "register": {
+    "type": "fanpage",
+    "url": "https://www.facebook.com/profile.php?id=100083356621809",
+    "note": "Nhắn tin Fanpage CLB Cầu lông UED để nhận lịch sân và cách đăng ký tham gia."
+  },
+  "related": ["clb-bong-chuyen-ued", "clb-aerobic-shine-your-life", "clb-co-vua-ued"],
+  "updatedAt": "2026-03-18"
+}
