@@ -1,0 +1,40 @@
+:root {
+  --bg: #f2f6f7;
+  --surface: #ffffff;
+  --ink: #10262e;
+  --muted: #4f6670;
+  --line: #d3dfe3;
+  --accent: #0a6c86;
+  --accent-ink: #ffffff;
+  --accent-soft: #dceef3;
+  --warm: #8a5a0b;
+  --warm-soft: #f8ebcf;
+  --c-hoc: #2f6fd0;
+  --c-ky: #7a55c9;
+  --c-tn: #1f8f5f;
+  --c-nt: #c2467a;
+  --c-tt: #c26a1b;
+  --font-display: "Bricolage Grotesque", "Be Vietnam Pro", system-ui, sans-serif;
+  --font-body: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0c181e;
+    --surface: #13242c;
+    --ink: #e6f0f3;
+    --muted: #9db4bc;
+    --line: #28404a;
+    --accent: #5cc3dd;
+    --accent-ink: #06222a;
+    --accent-soft: #17353f;
+    --warm: #e9b949;
+    --warm-soft: #3a2f12;
+    --c-hoc: #7ba7f0;
+    --c-ky: #b79cf0;
+    --c-tn: #5fcb98;
+    --c-nt: #ee8db5;
+    --c-tt: #f0a862;
+    color-scheme: dark;
+  }
+}
