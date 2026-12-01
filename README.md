@@ -9,7 +9,6 @@
 ├── package.json                # Dependencies & scripts (dev, build, preview)
 ├── vite.config.js              # Cấu hình Vite + React plugin
 ├── vercel.json                 # Cấu hình deploy lên Vercel
-├── CLB-va-doi-nhom-UED.html    # File HTML gốc ban đầu
 └── src/
     ├── main.jsx                # Điểm khởi chạy React
     ├── App.jsx                 # Component gốc & logic lọc/tìm kiếm
