@@ -222,7 +222,6 @@ export function Quiz({ clubs }: QuizProps) {
           <h2>Gợi ý dành cho bạn</h2>
           <p style={{ color: "var(--ink-soft)", marginTop: "var(--s-2)" }}>
             Dựa trên 4 lựa chọn vừa rồi, đây là tối đa 3 CLB gần với mong muốn của bạn nhất.
-            Đáp án không được lưu lại hay gửi đi đâu.
           </p>
         </div>
 
@@ -232,7 +231,7 @@ export function Quiz({ clubs }: QuizProps) {
           ))}
         </ul>
 
-        <div className="notice">
+        <div className="notice glass-card glass-card--compact">
           <p>
             <strong>Đây chỉ là gợi ý, bạn vẫn có thể xem tất cả CLB.</strong> Đôi khi một
             buổi tham gia thử trực tiếp sẽ giúp bạn quyết định dễ hơn nhiều.
@@ -258,12 +257,12 @@ export function Quiz({ clubs }: QuizProps) {
   const progressPercent = ((step + 1) / QUESTIONS.length) * 100;
 
   return (
-    <div className="quiz-box">
+    <div className="quiz-box glass-card">
       <div className="quiz-progress">
         <span>
           Câu {step + 1} / {QUESTIONS.length}
         </span>
-        <span>Không lưu câu trả lời</span>
+        <span>{Math.round(progressPercent)}%</span>
       </div>
 
       <div className="quiz-bar" aria-hidden="true">

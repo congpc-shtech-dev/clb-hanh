@@ -13,7 +13,7 @@ export function ClubFacts({ club }: ClubFactsProps) {
   ];
 
   return (
-    <section aria-label="Thông tin nhanh của CLB" className="facts-bar">
+    <section aria-label="Thông tin nhanh của CLB" className="facts-bar glass-card glass-card--facts">
       {items.map((item) => (
         <div key={item.label} className="facts-bar__cell">
           <span className="facts-bar__label">{item.label}</span>

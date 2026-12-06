@@ -167,7 +167,7 @@ export default async function ClubDetailPage({ params }: ClubPageProps) {
         <ClubFacts club={club} />
 
         <div className="detail-stack">
-          <section className="detail-section" aria-labelledby="about-heading">
+          <section className="detail-section glass-card" aria-labelledby="about-heading">
             <h2 id="about-heading">Về CLB</h2>
             <p>{club.about}</p>
             <p style={{ color: "var(--ink-soft)" }}>
@@ -175,7 +175,7 @@ export default async function ClubDetailPage({ params }: ClubPageProps) {
             </p>
           </section>
 
-          <section className="detail-section" aria-labelledby="activities-heading">
+          <section className="detail-section glass-card" aria-labelledby="activities-heading">
             <h2 id="activities-heading">Hoạt động tiêu biểu</h2>
             <ul className="activity-list">
               {club.activities.map((activity) => (
@@ -190,7 +190,7 @@ export default async function ClubDetailPage({ params }: ClubPageProps) {
           </section>
 
           <section className="two-col" aria-label="Điều kiện phù hợp và chuẩn bị">
-            <div className="detail-section">
+            <div className="detail-section glass-card">
               <h2>Phù hợp với ai</h2>
               <ul className="plain-list">
                 {club.suitableFor.map((item) => (
@@ -199,7 +199,7 @@ export default async function ClubDetailPage({ params }: ClubPageProps) {
               </ul>
             </div>
 
-            <div className="detail-section">
+            <div className="detail-section glass-card">
               <h2>Cần chuẩn bị gì</h2>
               <ul className="plain-list">
                 {club.toPrepare.map((item) => (
@@ -214,7 +214,7 @@ export default async function ClubDetailPage({ params }: ClubPageProps) {
             <RegisterSteps club={club} />
           </section>
 
-          <section className="detail-section" aria-labelledby="faq-heading">
+          <section className="detail-section glass-card" aria-labelledby="faq-heading">
             <h2 id="faq-heading">Câu hỏi thường gặp</h2>
             <div className="faq-list">
               {club.faq.map((item) => (
@@ -237,7 +237,7 @@ export default async function ClubDetailPage({ params }: ClubPageProps) {
             </section>
           ) : null}
 
-          <div className="meta-footer">
+          <div className="meta-footer glass-card glass-card--compact">
             <div className="meta-footer__source">
               <div>Cập nhật lần cuối: {formatDateVi(club.updatedAt)}</div>
               {club.sourceNote ? <div>{club.sourceNote}</div> : null}

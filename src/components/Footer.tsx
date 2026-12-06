@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { SITE, buildReportMailto } from "@/lib/site";
+import { SITE } from "@/lib/site";
 
 export function Footer() {
   return (
@@ -36,7 +36,6 @@ export function Footer() {
             <Link href="/clb">Tất cả CLB & đội nhóm</Link>
             <Link href="/goi-y">Làm bài gợi ý 1 phút</Link>
             <Link href="/cach-dang-ky">Cách đăng ký & liên hệ Đoàn – Hội</Link>
-            <a href={buildReportMailto()}>Báo thông tin chưa đúng</a>
           </div>
         </div>
 
