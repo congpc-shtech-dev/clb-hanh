@@ -23,3 +23,10 @@ Thumbs.db
 # Markdown docs (chỉ giữ lại README.md gốc)
 *.md
 !/README.md
+
+# Local raw source media & agent tooling (production uses public/ & src/assets/og-clubs/)
+.agents/
+skills-lock.json
+src/assets/images/
+src/images/
+src/audio/

@@ -1,10 +1,19 @@
 {
   "slug": "clb-co-vua-ued",
   "name": "CLB Cờ vua – UED Chess Club",
+  "image": "/clubs/clb-co-vua-ued.webp",
   "tagline": "Luyện tư duy chiến lược qua những ván cờ vua cùng bạn bè.",
   "about": "CLB Cờ vua – UED Chess Club là không gian yên tĩnh và thân thiện cho sinh viên yêu thích cờ vua, từ người mới học luật đi quân đến kỳ thủ thích phân tích khai cuộc, tàn cuộc và đấu giải sinh viên.",
-  "category": ["the-thao", "hoc-thuat"],
-  "tags": ["hoc-hoi", "giai-tri", "ca-nhan", "nhom"],
+  "category": [
+    "the-thao",
+    "hoc-thuat"
+  ],
+  "tags": [
+    "hoc-hoi",
+    "giai-tri",
+    "ca-nhan",
+    "nhom"
+  ],
   "color": "#374151",
   "beginnerFriendly": true,
   "timeCommitment": "it",
@@ -21,9 +30,15 @@
     "Không bắt buộc phải mang sẵn bộ cờ ở buổi tham gia đầu tiên"
   ],
   "activities": [
-    { "title": "Đấu cờ giao hữu trực tiếp và phân tích nước đi sau ván" },
-    { "title": "Chia sẻ kiến thức khai cuộc, chiến thuật và tàn cuộc cơ bản" },
-    { "title": "Tổ chức và tham dự các giải cờ vua sinh viên" }
+    {
+      "title": "Đấu cờ giao hữu trực tiếp và phân tích nước đi sau ván"
+    },
+    {
+      "title": "Chia sẻ kiến thức khai cuộc, chiến thuật và tàn cuộc cơ bản"
+    },
+    {
+      "title": "Tổ chức và tham dự các giải cờ vua sinh viên"
+    }
   ],
   "faq": [
     {
@@ -40,6 +55,10 @@
     "url": "https://www.facebook.com/covuadhspdn",
     "note": "Mở Fanpage UED Chess Club để xem lịch sinh hoạt định kỳ và đợt tuyển thành viên."
   },
-  "related": ["clb-the-thao-dien-tu-ued", "clb-khoa-hoc-tu-nhien", "clb-cau-long-ued"],
+  "related": [
+    "clb-the-thao-dien-tu-ued",
+    "clb-khoa-hoc-tu-nhien",
+    "clb-cau-long-ued"
+  ],
   "updatedAt": "2026-03-18"
 }

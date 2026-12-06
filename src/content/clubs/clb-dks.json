@@ -1,10 +1,18 @@
 {
   "slug": "clb-dks",
-  "name": "CLB DKS",
+  "name": "CLB Kỹ năng DKS",
+  "image": "/clubs/clb-dks.webp",
   "tagline": "Rèn kỹ năng mềm, hoạt náo tập thể và gắn kết sinh viên.",
-  "about": "CLB DKS là sân chơi rèn luyện kỹ năng mềm, tổ chức trò chơi tập thể và phát triển sự tự tin cho sinh viên UED. Thành viên học cách phối hợp nhóm, dẫn dắt hoạt động và hỗ trợ các chương trình phong trào của trường.",
-  "category": ["ky-nang"],
-  "tags": ["giao-tiep", "luyen-ky-nang", "mo-rong-quan-he", "nhom"],
+  "about": "CLB Kỹ năng DKS là sân chơi rèn luyện kỹ năng mềm, tổ chức trò chơi tập thể và phát triển sự tự tin cho sinh viên UED. Thành viên học cách phối hợp nhóm, dẫn dắt hoạt động và hỗ trợ các chương trình phong trào của trường.",
+  "category": [
+    "ky-nang"
+  ],
+  "tags": [
+    "giao-tiep",
+    "luyen-ky-nang",
+    "mo-rong-quan-he",
+    "nhom"
+  ],
   "color": "#B91C1C",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
@@ -21,9 +29,15 @@
     "Tinh thần nhiệt tình và chủ động học hỏi"
   ],
   "activities": [
-    { "title": "Sinh hoạt rèn kỹ năng giao tiếp và làm việc nhóm" },
-    { "title": "Thực hành hoạt náo và tổ chức trò chơi lớn" },
-    { "title": "Đồng hành các hoạt động ngoại khóa cùng sinh viên UED" }
+    {
+      "title": "Sinh hoạt rèn kỹ năng giao tiếp và làm việc nhóm"
+    },
+    {
+      "title": "Thực hành hoạt náo và tổ chức trò chơi lớn"
+    },
+    {
+      "title": "Đồng hành các hoạt động ngoại khóa cùng sinh viên UED"
+    }
   ],
   "faq": [
     {
@@ -32,14 +46,18 @@
     },
     {
       "q": "CLB tuyển thành viên vào thời gian nào?",
-      "a": "Thông thường vào đầu học kỳ; bạn hãy theo dõi bài ghim trên Fanpage CLB DKS để xem mốc thời gian chính xác."
+      "a": "Thông thường vào đầu học kỳ; bạn hãy theo dõi bài ghim trên Fanpage CLB Kỹ năng DKS để xem mốc thời gian chính xác."
     }
   ],
   "register": {
     "type": "fanpage",
     "url": "https://www.facebook.com/clbdks",
-    "note": "Xem thông báo tuyển thành viên hoặc nhắn tin trực tiếp Fanpage CLB DKS."
+    "note": "Xem thông báo tuyển thành viên hoặc nhắn tin trực tiếp Fanpage CLB Kỹ năng DKS."
   },
-  "related": ["clb-ky-nang-fsc", "clb-sinh-vien-5-tot", "doi-cong-tac-xa-hoi"],
-  "updatedAt": "2026-03-18"
+  "related": [
+    "clb-ky-nang-fsc",
+    "clb-sinh-vien-5-tot",
+    "doi-cong-tac-xa-hoi"
+  ],
+  "updatedAt": "2026-12-06"
 }

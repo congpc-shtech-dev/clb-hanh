@@ -3,12 +3,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ClubFacts } from "@/components/ClubFacts";
+import { ClubLogo3D } from "@/components/ClubLogo3D";
 import { ClubRow } from "@/components/ClubRow";
 import { MotionStage } from "@/components/motion/MotionStage";
 import { RegisterSteps } from "@/components/RegisterSteps";
-import { ShareBar } from "@/components/ShareBar";
 import { getAllClubs, getClubBySlug, getRelatedClubs } from "@/lib/clubs";
-import { generateQrSvg } from "@/lib/qr";
 import {
   CATEGORY_LABELS,
   REGISTER_CTA_LABELS,
@@ -65,8 +64,6 @@ export default async function ClubDetailPage({ params }: ClubPageProps) {
   }
 
   const relatedClubs = getRelatedClubs(club);
-  const clubUrl = `${SITE.baseUrl}/clb/${club.slug}`;
-  const qrSvg = await generateQrSvg(clubUrl, club.color);
   const ctaLabel = club.register.ctaLabel || REGISTER_CTA_LABELS[club.register.type];
   const isMailto = club.register.url.startsWith("mailto:");
   const mainStyle = { "--club": club.color } as CSSProperties;
@@ -82,7 +79,11 @@ export default async function ClubDetailPage({ params }: ClubPageProps) {
         </div>
 
         <section className="club-hero" aria-labelledby="club-title">
-          <MotionStage slug={club.slug} clubName={club.name} />
+          {club.image ? (
+            <ClubLogo3D src={club.image} clubName={club.name} />
+          ) : (
+            <MotionStage slug={club.slug} clubName={club.name} />
+          )}
 
           <div className="club-hero__info">
             <div className="club-hero__badges">
@@ -102,7 +103,7 @@ export default async function ClubDetailPage({ params }: ClubPageProps) {
             <div className="club-hero__actions">
               <a
                 href={club.register.url}
-                className="btn btn--primary"
+                className="btn btn--primary btn--register-cta"
                 target={isMailto ? undefined : "_blank"}
                 rel={isMailto ? undefined : "noopener noreferrer"}
                 aria-label={
@@ -111,20 +112,54 @@ export default async function ClubDetailPage({ params }: ClubPageProps) {
                     : `${ctaLabel} cho ${club.name} (mở trong tab mới)`
                 }
               >
+                <span className="btn--register-cta__sheen" aria-hidden="true" />
                 <span>{ctaLabel}</span>
-                {isMailto ? null : <span aria-hidden="true">→</span>}
+                {isMailto ? null : (
+                  <span className="btn--register-cta__arrow" aria-hidden="true">
+                    →
+                  </span>
+                )}
+                <span className="btn--register-cta__pointer" aria-hidden="true">
+                  <span className="btn--register-cta__tap-dot" />
+                  {/* Desktop: Mouse cursor clicking */}
+                  <svg
+                    className="btn--register-cta__icon btn--register-cta__icon--mouse"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                  >
+                    <path
+                      d="M5.5 3.5L18.5 11.2L12.6 12.8L15.4 18.8L12.8 20L10 14L6.2 17.6L5.5 3.5Z"
+                      fill="#FFFFFF"
+                      stroke="#14181F"
+                      strokeWidth="1.8"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                  {/* Mobile: Pointing hand tapping */}
+                  <svg
+                    className="btn--register-cta__icon btn--register-cta__icon--hand"
+                    width="26"
+                    height="26"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                  >
+                    <path
+                      d="M10.2 11.5V4.8C10.2 3.8 11 3 12 3C13 3 13.8 3.8 13.8 4.8V10.4M13.8 9.2C13.8 8.3 14.5 7.6 15.4 7.6C16.3 7.6 17 8.3 17 9.2V10.8M17 10.2C17 9.3 17.7 8.6 18.6 8.6C19.5 8.6 20.2 9.3 20.2 10.2V14.5C20.2 18.2 17.3 21 13.6 21H12.2C9.7 21 7.6 19.6 6.4 17.4L4.6 14C4.1 13.1 4.4 12 5.3 11.5C6.1 11 7.2 11.3 7.7 12.1L9.2 14.4V11.5"
+                      fill="#FFFFFF"
+                      stroke="#14181F"
+                      strokeWidth="1.65"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                </span>
               </a>
 
               {club.register.note ? (
                 <p className="club-hero__note">{club.register.note}</p>
               ) : null}
-
-              <ShareBar
-                title={club.name}
-                tagline={club.tagline}
-                url={clubUrl}
-                qrSvg={qrSvg}
-              />
             </div>
           </div>
         </section>

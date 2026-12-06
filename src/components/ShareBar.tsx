@@ -43,9 +43,6 @@ export function ShareBar({ title, tagline, url, qrSvg }: ShareBarProps) {
         <button type="button" className="btn btn--secondary" onClick={handleShare}>
           Chia sẻ
         </button>
-        <button type="button" className="btn btn--secondary" onClick={handleCopy}>
-          Sao chép liên kết
-        </button>
         <button
           type="button"
           className="btn btn--secondary"

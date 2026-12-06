@@ -1,10 +1,20 @@
 {
   "slug": "clb-aerobic-shine-your-life",
   "name": "CLB Aerobic Shine Your Life",
+  "image": "/clubs/clb-aerobic-shine-your-life.webp",
   "tagline": "Tập aerobic theo nhạc giúp khỏe khoắn, dẻo dai và tràn năng lượng.",
   "about": "CLB Aerobic Shine Your Life kết hợp vận động thể dục nhịp điệu với âm nhạc sôi động. Thành viên cùng nhau rèn thể lực, cải thiện vóc dáng, giải tỏa căng thẳng học tập và dàn dựng tiết mục biểu diễn tập thể.",
-  "category": ["the-thao", "nghe-thuat"],
-  "tags": ["van-dong", "nghe-thuat", "ren-the-luc", "giai-tri", "nhom"],
+  "category": [
+    "the-thao",
+    "nghe-thuat"
+  ],
+  "tags": [
+    "van-dong",
+    "nghe-thuat",
+    "ren-the-luc",
+    "giai-tri",
+    "nhom"
+  ],
   "color": "#A21CAF",
   "beginnerFriendly": true,
   "timeCommitment": "it",
@@ -21,9 +31,15 @@
     "Nước uống cá nhân và tinh thần tập luyện đều đặn"
   ],
   "activities": [
-    { "title": "Buổi tập aerobic theo nhạc từ mức cơ bản đến nâng cao" },
-    { "title": "Dàn dựng bài đồng diễn thể dục nhịp điệu theo nhóm" },
-    { "title": "Biểu diễn góp mặt tại hội thao và sự kiện sinh viên" }
+    {
+      "title": "Buổi tập aerobic theo nhạc từ mức cơ bản đến nâng cao"
+    },
+    {
+      "title": "Dàn dựng bài đồng diễn thể dục nhịp điệu theo nhóm"
+    },
+    {
+      "title": "Biểu diễn góp mặt tại hội thao và sự kiện sinh viên"
+    }
   ],
   "faq": [
     {
@@ -40,6 +56,10 @@
     "url": "https://www.facebook.com/clbaerobicsylspdn",
     "note": "Theo dõi bài đăng tuyển thành viên trên Fanpage CLB Aerobic Shine Your Life."
   },
-  "related": ["clb-diw", "clb-cau-long-ued", "clb-guitar-su-pham-da-nang"],
+  "related": [
+    "clb-diw",
+    "clb-cau-long-ued",
+    "clb-guitar-su-pham-da-nang"
+  ],
   "updatedAt": "2026-03-18"
 }

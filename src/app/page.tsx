@@ -29,7 +29,7 @@ export default function HomePage() {
           </p>
 
           <Suspense fallback={<p>Đang tải danh sách câu lạc bộ...</p>}>
-            <SearchFilter clubs={clubs} showHeroActions />
+            <SearchFilter clubs={clubs} pageSize={10} />
           </Suspense>
         </div>
       </section>

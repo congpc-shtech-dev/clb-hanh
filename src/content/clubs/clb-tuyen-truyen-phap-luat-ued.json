@@ -1,10 +1,20 @@
 {
   "slug": "clb-tuyen-truyen-phap-luat-ued",
   "name": "CLB Tuyên truyền pháp luật UED",
+  "image": "/clubs/clb-tuyen-truyen-phap-luat-ued.webp",
   "tagline": "Tìm hiểu pháp luật đời sống và truyền thông kiến thức pháp lý.",
   "about": "CLB tập trung phổ biến các quy định pháp luật gần gũi với sinh viên như an toàn giao thông, không gian mạng, hợp đồng thuê trọ và quyền lợi người học. Thành viên vừa trau dồi tư duy pháp lý vừa thực hành tổ chức hoạt động tuyên truyền.",
-  "category": ["hoc-thuat", "ky-nang"],
-  "tags": ["hoc-hoi", "cong-dong", "luyen-ky-nang", "phat-trien-chuyen-mon", "nhom"],
+  "category": [
+    "hoc-thuat",
+    "ky-nang"
+  ],
+  "tags": [
+    "hoc-hoi",
+    "cong-dong",
+    "luyen-ky-nang",
+    "phat-trien-chuyen-mon",
+    "nhom"
+  ],
   "color": "#334155",
   "beginnerFriendly": true,
   "timeCommitment": "it",
@@ -21,9 +31,15 @@
     "Thái độ tôn trọng quy định và độ chính xác của thông tin"
   ],
   "activities": [
-    { "title": "Sinh hoạt phân tích tình huống pháp luật thường gặp của sinh viên" },
-    { "title": "Thiết kế ấn phẩm và bài viết tuyên truyền kiến thức pháp lý" },
-    { "title": "Tổ chức phiên tòa giả định hoặc cuộc thi tìm hiểu pháp luật" }
+    {
+      "title": "Sinh hoạt phân tích tình huống pháp luật thường gặp của sinh viên"
+    },
+    {
+      "title": "Thiết kế ấn phẩm và bài viết tuyên truyền kiến thức pháp lý"
+    },
+    {
+      "title": "Tổ chức phiên tòa giả định hoặc cuộc thi tìm hiểu pháp luật"
+    }
   ],
   "faq": [
     {
@@ -40,6 +56,10 @@
     "url": "https://www.facebook.com/profile.php?id=61571619064294",
     "note": "Theo dõi bài đăng tuyển thành viên trên Fanpage chính thức của CLB."
   },
-  "related": ["clb-sinh-vien-5-tot", "doi-tu-quan-ky-tuc-xa", "clb-nghiep-vu-su-pham"],
+  "related": [
+    "clb-sinh-vien-5-tot",
+    "doi-tu-quan-ky-tuc-xa",
+    "clb-nghiep-vu-su-pham"
+  ],
   "updatedAt": "2026-03-18"
 }

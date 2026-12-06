@@ -6,6 +6,8 @@ export const SITE = {
     "Cổng thông tin tổng hợp các câu lạc bộ, đội, nhóm sinh viên ĐH Sư phạm – ĐH Đà Nẵng. Tìm CLB hợp sở thích, xem điều kiện và mở đúng kênh đăng ký chính thức.",
   baseUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://clb-ued.vercel.app",
   reportEmail: "vpdtndhsp@gmail.com",
+  feedbackFormUrl:
+    "https://docs.google.com/forms/d/e/1FAIpQLScdoG5OgZvQonMN1RQtc1wJDi3a6MrR0190oPpuToyqzUdWNQ/viewform",
   lastSyncedLabel: "18/03/2026",
 } as const;
 

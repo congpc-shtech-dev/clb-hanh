@@ -1,10 +1,18 @@
 {
   "slug": "doi-cong-tac-xa-hoi",
   "name": "Đội Công tác xã hội",
+  "image": "/clubs/doi-cong-tac-xa-hoi.webp",
   "tagline": "Sẻ chia cùng cộng đồng qua các hoạt động thiện nguyện và kỹ năng xã hội.",
   "about": "Đội Công tác xã hội tập hợp sinh viên giàu lòng nhiệt huyết tham gia các chiến dịch thiện nguyện, hỗ trợ trẻ em, người có hoàn cảnh khó khăn và các chương trình cộng đồng tại Đà Nẵng cùng vùng lân cận. Đội chú trọng sự bền bỉ, minh bạch và rèn kỹ năng làm việc tập thể.",
-  "category": ["tinh-nguyen"],
-  "tags": ["cong-dong", "cong-hien", "mo-rong-quan-he", "nhom"],
+  "category": [
+    "tinh-nguyen"
+  ],
+  "tags": [
+    "cong-dong",
+    "cong-hien",
+    "mo-rong-quan-he",
+    "nhom"
+  ],
   "color": "#BE123C",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
@@ -21,9 +29,15 @@
     "Sức khỏe ổn định cho các đợt đi tình nguyện cuối tuần"
   ],
   "activities": [
-    { "title": "Thăm hỏi, tặng quà và tổ chức sân chơi cho trẻ em khó khăn" },
-    { "title": "Tham gia các chiến dịch tình nguyện mùa hè, mùa đông, tiếp sức mùa thi" },
-    { "title": "Sinh hoạt nội bộ rèn kỹ năng giao tiếp và quản trò" }
+    {
+      "title": "Thăm hỏi, tặng quà và tổ chức sân chơi cho trẻ em khó khăn"
+    },
+    {
+      "title": "Tham gia các chiến dịch tình nguyện mùa hè, mùa đông, tiếp sức mùa thi"
+    },
+    {
+      "title": "Sinh hoạt nội bộ rèn kỹ năng giao tiếp và quản trò"
+    }
   ],
   "faq": [
     {
@@ -40,6 +54,10 @@
     "url": "https://www.facebook.com/ctxhsuphamdanang",
     "note": "Theo dõi bài tuyển thành viên trên Fanpage Đội Công tác xã hội ĐH Sư phạm Đà Nẵng."
   },
-  "related": ["nhom-hand-in-hand", "doi-sinh-vien-tinh-nguyen-quoc-te-ued", "doi-svtn-ho-tro-dich-vu-so"],
+  "related": [
+    "nhom-hand-in-hand",
+    "doi-sinh-vien-tinh-nguyen-quoc-te-ued",
+    "clb-dia-ly-moi-truong"
+  ],
   "updatedAt": "2026-03-18"
 }

@@ -7,20 +7,38 @@ import { renderClubMotion } from "./motion";
 interface ClubRowProps {
   club: Club;
   matchReason?: string;
+  priority?: boolean;
 }
 
-export function ClubRow({ club, matchReason }: ClubRowProps) {
+export function ClubRow({ club, matchReason, priority = false }: ClubRowProps) {
   const rowStyle = { "--club": club.color } as CSSProperties;
   const primaryCategories = club.category.map((cat) => CATEGORY_LABELS[cat]).join(" · ");
 
   return (
     <li className="club-list__item" style={rowStyle}>
       <Link href={`/clb/${club.slug}`} className="club-row">
-        <div className="motion-thumb" aria-hidden="true">
-          {renderClubMotion(club.slug, {
-            className: "motion is-static",
-            decorative: true,
-          })}
+        <div
+          className={club.image ? "motion-thumb motion-thumb--photo" : "motion-thumb"}
+          aria-hidden="true"
+        >
+          {club.image ? (
+            /* eslint-disable-next-line @next/next/no-img-element */
+            <img
+              src={club.image}
+              alt=""
+              width={72}
+              height={72}
+              className="club-thumb-img"
+              loading={priority ? "eager" : "lazy"}
+              fetchPriority={priority ? "high" : undefined}
+              decoding="async"
+            />
+          ) : (
+            renderClubMotion(club.slug, {
+              className: "motion is-static",
+              decorative: true,
+            })
+          )}
         </div>
 
         <div className="club-row__body">

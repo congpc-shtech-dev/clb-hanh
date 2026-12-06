@@ -9,7 +9,14 @@ html {
   color: var(--ink);
   font-family: var(--font);
   font-size: 100%;
+  scroll-padding-top: 84px;
   -webkit-text-size-adjust: 100%;
+}
+
+@media (max-width: 640px) {
+  html {
+    scroll-padding-top: 76px;
+  }
 }
 
 body {
@@ -18,11 +25,35 @@ body {
   display: flex;
   flex-direction: column;
   background-color: var(--paper);
+  background-image:
+    radial-gradient(960px 440px at 50% -100px, var(--grid-glow), transparent 72%),
+    linear-gradient(to right, var(--grid-major) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-major) 1px, transparent 1px),
+    linear-gradient(to right, var(--grid-minor) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-minor) 1px, transparent 1px);
+  background-size:
+    100% 100%,
+    96px 96px,
+    96px 96px,
+    24px 24px,
+    24px 24px;
+  background-position:
+    center top,
+    -1px -1px,
+    -1px -1px,
+    -1px -1px,
+    -1px -1px;
   color: var(--ink);
   font-family: var(--font);
   font-size: var(--fs-0);
   line-height: var(--lh-body);
   overflow-x: clip;
+}
+
+@media (prefers-contrast: more), (forced-colors: active) {
+  body {
+    background-image: none;
+  }
 }
 
 main {
@@ -71,7 +102,7 @@ ol {
 }
 
 a {
-  color: var(--club);
+  color: var(--club-ink);
   text-decoration: underline;
   text-underline-offset: 0.2em;
   text-decoration-thickness: 1px;
@@ -90,15 +121,15 @@ textarea {
 }
 
 :focus-visible {
-  outline: 2px solid var(--club);
+  outline: 2px solid var(--club-ink);
   outline-offset: 3px;
 }
 
 .skip-link {
-  position: absolute;
+  position: fixed;
   top: -100%;
   left: var(--s-4);
-  z-index: 100;
+  z-index: 120;
   padding: var(--s-3) var(--s-4);
   border-radius: var(--r-sm);
   background: var(--ink);

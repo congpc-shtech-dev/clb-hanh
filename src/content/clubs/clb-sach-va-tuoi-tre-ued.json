@@ -1,10 +1,20 @@
 {
   "slug": "clb-sach-va-tuoi-tre-ued",
   "name": "CLB Sách và Tuổi trẻ UED",
+  "image": "/clubs/clb-sach-va-tuoi-tre-ued.webp",
   "tagline": "Xây thói quen đọc sách và lan tỏa văn hóa đọc trong trường.",
   "about": "CLB kết nối sinh viên thích đọc nhiều thể loại từ kỹ năng, khoa học thường thức đến văn học. Thành viên cùng trao đổi sách, tóm tắt nội dung hay và tổ chức các hoạt động khuyến đọc trong cộng đồng sinh viên UED.",
-  "category": ["hoc-thuat", "ky-nang"],
-  "tags": ["hoc-hoi", "luyen-ky-nang", "giai-tri", "ca-nhan", "nhom"],
+  "category": [
+    "hoc-thuat",
+    "ky-nang"
+  ],
+  "tags": [
+    "hoc-hoi",
+    "luyen-ky-nang",
+    "giai-tri",
+    "ca-nhan",
+    "nhom"
+  ],
   "color": "#B4341F",
   "beginnerFriendly": true,
   "timeCommitment": "it",
@@ -21,9 +31,15 @@
     "Tinh thần lắng nghe và tôn trọng gu đọc khác nhau"
   ],
   "activities": [
-    { "title": "Sinh hoạt giới thiệu và bình luận sách theo tháng" },
-    { "title": "Hoạt động đổi sách và xây dựng tủ sách sinh viên" },
-    { "title": "Ngày hội văn hóa đọc tại trường" }
+    {
+      "title": "Sinh hoạt giới thiệu và bình luận sách theo tháng"
+    },
+    {
+      "title": "Hoạt động đổi sách và xây dựng tủ sách sinh viên"
+    },
+    {
+      "title": "Ngày hội văn hóa đọc tại trường"
+    }
   ],
   "faq": [
     {
@@ -40,6 +56,10 @@
     "url": "https://www.facebook.com/clbsachvatuoitreued/",
     "note": "Nhắn tin Fanpage CLB Sách và Tuổi trẻ UED để cập nhật đợt tuyển gần nhất."
   },
-  "related": ["clb-van-hoc-ued", "clb-lich-su-van-hoa", "clb-sinh-vien-5-tot"],
+  "related": [
+    "clb-van-hoc-ued",
+    "clb-lich-su-van-hoa",
+    "clb-sinh-vien-5-tot"
+  ],
   "updatedAt": "2026-03-18"
 }

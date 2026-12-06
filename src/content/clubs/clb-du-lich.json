@@ -1,10 +1,20 @@
 {
   "slug": "clb-du-lich",
   "name": "CLB Du lịch",
+  "image": "/clubs/clb-du-lich.webp",
   "tagline": "Khám phá điểm đến, rèn kỹ năng dẫn đoàn và tổ chức hành trình.",
   "about": "CLB dành cho sinh viên yêu thích khám phá văn hóa địa phương, lập kế hoạch chuyến đi và thực hành nghiệp vụ hướng dẫn viên. Các buổi sinh hoạt kết hợp chia sẻ kỹ năng thuyết minh, hoạt náo và trải nghiệm thực địa tại Đà Nẵng cùng khu vực lân cận.",
-  "category": ["hoc-thuat", "ky-nang"],
-  "tags": ["hoc-hoi", "giao-tiep", "luyen-ky-nang", "mo-rong-quan-he", "nhom"],
+  "category": [
+    "hoc-thuat",
+    "ky-nang"
+  ],
+  "tags": [
+    "hoc-hoi",
+    "giao-tiep",
+    "luyen-ky-nang",
+    "mo-rong-quan-he",
+    "nhom"
+  ],
   "color": "#0F6B66",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
@@ -21,9 +31,16 @@
     "Sổ tay ghi chép cho các buổi chia sẻ kỹ năng dẫn đoàn"
   ],
   "activities": [
-    { "title": "Thực hành thuyết minh và kỹ năng hoạt náo", "note": "Theo chủ đề tuyến điểm" },
-    { "title": "Lên kế hoạch và khảo sát điểm đến quanh Đà Nẵng" },
-    { "title": "Kết nối sinh viên yêu thích ngành dịch vụ – du lịch" }
+    {
+      "title": "Thực hành thuyết minh và kỹ năng hoạt náo",
+      "note": "Theo chủ đề tuyến điểm"
+    },
+    {
+      "title": "Lên kế hoạch và khảo sát điểm đến quanh Đà Nẵng"
+    },
+    {
+      "title": "Kết nối sinh viên yêu thích ngành dịch vụ – du lịch"
+    }
   ],
   "faq": [
     {
@@ -40,6 +57,10 @@
     "url": "https://www.facebook.com/CLBTCUED",
     "note": "Xem bài tuyển thành viên gần nhất hoặc nhắn tin Fanpage CLB Du lịch UED để nhận hướng dẫn."
   },
-  "related": ["clb-dia-ly-moi-truong", "clb-lich-su-van-hoa", "clb-tieng-anh-ecec"],
+  "related": [
+    "clb-dia-ly-moi-truong",
+    "clb-lich-su-van-hoa",
+    "clb-tieng-anh-ecec"
+  ],
   "updatedAt": "2026-03-18"
 }

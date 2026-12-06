@@ -1,10 +1,19 @@
 {
   "slug": "clb-diw",
-  "name": "CLB DIW",
+  "name": "CLB Dance DIW",
+  "image": "/clubs/clb-diw.webp",
   "tagline": "Tập nhảy hiện đại, dựng bài biểu diễn và giải phóng năng lượng.",
-  "about": "CLB DIW (Dance Club ĐH Sư phạm Đà Nẵng) dành cho sinh viên yêu thích vũ đạo và biểu diễn sân khấu. Thành viên cùng luyện nhịp, tập kỹ thuật chuyển động cơ bản đến dựng tiết mục biểu diễn cho các sự kiện sinh viên.",
-  "category": ["nghe-thuat"],
-  "tags": ["nghe-thuat", "sang-tao", "van-dong", "giai-tri", "nhom"],
+  "about": "CLB Dance DIW (Dance Club ĐH Sư phạm Đà Nẵng) dành cho sinh viên yêu thích vũ đạo và biểu diễn sân khấu. Thành viên cùng luyện nhịp, tập kỹ thuật chuyển động cơ bản đến dựng tiết mục biểu diễn cho các sự kiện sinh viên.",
+  "category": [
+    "nghe-thuat"
+  ],
+  "tags": [
+    "nghe-thuat",
+    "sang-tao",
+    "van-dong",
+    "giai-tri",
+    "nhom"
+  ],
   "color": "#881337",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
@@ -21,9 +30,15 @@
     "Nước uống cá nhân và tinh thần chịu khó tập lặp lại động tác"
   ],
   "activities": [
-    { "title": "Buổi tập nền tảng nhịp điệu và động tác vũ đạo cơ bản" },
-    { "title": "Dựng đội hình và tập bài biểu diễn theo nhóm" },
-    { "title": "Biểu diễn tại các ngày hội, chào tân sinh viên và chương trình trường" }
+    {
+      "title": "Buổi tập nền tảng nhịp điệu và động tác vũ đạo cơ bản"
+    },
+    {
+      "title": "Dựng đội hình và tập bài biểu diễn theo nhóm"
+    },
+    {
+      "title": "Biểu diễn tại các ngày hội, chào tân sinh viên và chương trình trường"
+    }
   ],
   "faq": [
     {
@@ -38,9 +53,13 @@
   "register": {
     "type": "fanpage",
     "url": "https://www.facebook.com/Danceclubdhspdn.203",
-    "note": "Theo dõi Fanpage Dance Club ĐH Sư phạm Đà Nẵng (CLB DIW) để nhận lịch tuyển quân."
+    "note": "Theo dõi Fanpage Dance Club ĐH Sư phạm Đà Nẵng (CLB Dance DIW) để nhận lịch tuyển quân."
   },
-  "related": ["clb-guitar-su-pham-da-nang", "clb-aerobic-shine-your-life", "clb-dks"],
+  "related": [
+    "clb-guitar-su-pham-da-nang",
+    "clb-aerobic-shine-your-life",
+    "clb-dks"
+  ],
   "sourceNote": "Xếp vào nhóm Nghệ thuật theo tên Fanpage chính thức (Dance club).",
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-06"
 }

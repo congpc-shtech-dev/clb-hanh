@@ -1,16 +1,25 @@
 {
   "slug": "clb-trong-tai-ued",
   "name": "CLB Trọng tài UED",
+  "image": "/clubs/clb-trong-tai-ued.webp",
   "tagline": "Tìm hiểu luật thi đấu, tập điều hành trận đấu công tâm và bản lĩnh.",
   "about": "CLB Trọng tài UED dành cho sinh viên yêu thích thể thao và muốn nắm vững luật thi đấu, tín hiệu điều khiển trận đấu cũng như kỹ năng xử lý tình huống trên sân. Thành viên góp phần hỗ trợ điều hành các hội thao và giải đấu sinh viên tại trường.",
-  "category": ["the-thao", "ky-nang"],
-  "tags": ["van-dong", "luyen-ky-nang", "phat-trien-chuyen-mon", "nhom"],
+  "category": [
+    "the-thao",
+    "ky-nang"
+  ],
+  "tags": [
+    "van-dong",
+    "luyen-ky-nang",
+    "phat-trien-chuyen-mon",
+    "nhom"
+  ],
   "color": "#475569",
   "beginnerFriendly": true,
   "timeCommitment": "it",
-  "schedule": "Liên hệ Văn phòng Đoàn – Hội để cập nhật",
+  "schedule": "Theo lịch thông báo trên Fanpage",
   "location": "Sân thể thao ĐH Sư phạm Đà Nẵng",
-  "fee": "Xác nhận qua Đoàn – Hội UED",
+  "fee": "Xác nhận trực tiếp khi đăng ký",
   "requirements": "Yêu thích thể thao, trung thực và sẵn sàng học luật thi đấu.",
   "suitableFor": [
     "Bạn thích theo dõi các môn thể thao và muốn hiểu sâu luật chơi chính thống",
@@ -21,14 +30,20 @@
     "Trang phục gọn gàng, giày thể thao khi thực hành trên sân"
   ],
   "activities": [
-    { "title": "Tìm hiểu và cập nhật luật thi đấu các môn thể thao sinh viên" },
-    { "title": "Thực hành động tác hiệu lệnh, bấm giờ và ghi biên bản trận đấu" },
-    { "title": "Hỗ trợ điều hành giải đấu thể thao cấp khoa và cấp trường" }
+    {
+      "title": "Tìm hiểu và cập nhật luật thi đấu các môn thể thao sinh viên"
+    },
+    {
+      "title": "Thực hành động tác hiệu lệnh, bấm giờ và ghi biên bản trận đấu"
+    },
+    {
+      "title": "Hỗ trợ điều hành giải đấu thể thao cấp khoa và cấp trường"
+    }
   ],
   "faq": [
     {
-      "q": "CLB chưa có link Fanpage công khai thì liên hệ đăng ký ở đâu?",
-      "a": "Bạn có thể gửi email hoặc ghé Văn phòng Đoàn Thanh niên – Hội Sinh viên UED để được giới thiệu trực tiếp đến phụ trách CLB."
+      "q": "Làm sao để theo dõi đợt tuyển thành viên và lịch tập của CLB?",
+      "a": "Bạn truy cập trực tiếp Fanpage chính thức của CLB Trọng tài UED để xem bài thông báo mới nhất hoặc nhắn tin hỏi trực tiếp."
     },
     {
       "q": "Chưa từng làm trọng tài bao giờ có học được không?",
@@ -36,12 +51,15 @@
     }
   ],
   "register": {
-    "type": "email",
-    "url": "mailto:vpdtndhsp@gmail.com?subject=H%E1%BB%8Fi%20th%C3%B4ng%20tin%20CLB%20Tr%E1%BB%8Dng%20t%C3%A0i%20UED",
-    "ctaLabel": "Liên hệ qua Văn phòng Đoàn – Hội",
-    "note": "CLB hiện chưa công bố link Fanpage trên trang Người học; hãy gửi email hoặc hỏi trực tiếp Văn phòng Đoàn – Hội UED."
+    "type": "fanpage",
+    "url": "https://www.facebook.com/share/1NbvoRQt2b/?mibextid=wwXIfr",
+    "ctaLabel": "Truy cập Fanpage",
+    "note": "Truy cập Fanpage chính thức của CLB Trọng tài UED để xem bài tuyển thành viên và nhắn tin hỏi lịch sinh hoạt gần nhất."
   },
-  "related": ["clb-bong-chuyen-ued", "clb-bong-da-nu-ued", "clb-cau-long-ued"],
-  "sourceNote": "Tên CLB lấy từ danh sách trên trang Người học UED; liên hệ Văn phòng Đoàn – Hội để nhận kênh hoạt động cập nhật nhất.",
-  "updatedAt": "2026-03-18"
+  "related": [
+    "clb-bong-chuyen-ued",
+    "clb-bong-da-nu-ued",
+    "clb-cau-long-ued"
+  ],
+  "updatedAt": "2026-12-06"
 }

@@ -28,7 +28,7 @@ export function ScrollToTop() {
   return (
     <button
       type="button"
-      className={visible ? "scroll-top is-visible" : "scroll-top"}
+      className={visible ? "glass glass--pill scroll-top is-visible" : "glass glass--pill scroll-top"}
       onClick={handleScrollTop}
       aria-label="Cuộn lên đầu trang"
       title="Lên đầu trang"

@@ -20,6 +20,10 @@ export const registerTypeEnum = z.enum([
 export const clubSchema = z.object({
   slug: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, "Slug phải là chữ thường không dấu, nối bằng dấu gạch ngang"),
   name: z.string().min(2),
+  image: z
+    .string()
+    .regex(/^\/clubs\/[a-z0-9-]+\.(jpg|jpeg|png|webp)$/, "Đường dẫn ảnh phải nằm trong /clubs/")
+    .optional(),
   tagline: z.string().min(6).max(80),
   about: z.string().min(20),
   category: z.array(categoryEnum).min(1),

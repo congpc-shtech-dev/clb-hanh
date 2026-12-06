@@ -1,4 +1,187 @@
-/* Club SVG Motion System: 3 colors (--club, --club-soft, --ink), smooth 4-8s loops */
+/* Club 3D Cutout Logo Stage & SVG Motion System */
+.logo-3d-stage {
+  --rx: 0deg;
+  --ry: 0deg;
+  --tx: 0px;
+  width: 100%;
+  min-height: 330px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-4);
+  perspective: 960px;
+  background: transparent;
+  padding-block: var(--s-4);
+  user-select: none;
+  cursor: default;
+}
+
+.logo-3d-rig {
+  position: relative;
+  width: 268px;
+  height: 268px;
+  transform-style: preserve-3d;
+  animation: m-3d-levitate 6s ease-in-out infinite;
+  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.logo-3d-stage.is-tilting .logo-3d-rig {
+  animation: none;
+  transform: rotateX(var(--rx)) rotateY(var(--ry)) translateY(-6px) scale(1.03);
+  transition: transform 90ms linear;
+}
+
+.logo-3d__led-glow,
+.logo-3d__led-ring {
+  display: none;
+  pointer-events: none;
+}
+
+.logo-3d__depth {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: translateZ(-12px) translateY(5px) scale(0.985);
+  filter: brightness(0.32) saturate(0.6) blur(1.4px);
+  opacity: 0.28;
+  pointer-events: none;
+}
+
+.logo-3d__face {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transform: translateZ(18px);
+  filter:
+    drop-shadow(0 14px 20px rgba(20, 24, 31, 0.14))
+    drop-shadow(0 6px 12px color-mix(in srgb, var(--club) 24%, transparent));
+  transition: filter 220ms ease;
+}
+
+.logo-3d-stage.is-tilting .logo-3d__face {
+  filter:
+    drop-shadow(0 22px 28px rgba(20, 24, 31, 0.18))
+    drop-shadow(0 10px 18px color-mix(in srgb, var(--club) 28%, transparent));
+}
+
+.logo-3d__floor {
+  width: 168px;
+  height: 18px;
+  border-radius: 999px;
+  background: radial-gradient(
+    ellipse at center,
+    color-mix(in srgb, var(--ink) 18%, transparent) 0%,
+    transparent 72%
+  );
+  transform: translateX(var(--tx));
+  animation: m-3d-floor 6s ease-in-out infinite;
+  transition: transform 140ms ease, opacity 180ms ease;
+}
+
+.logo-3d-stage.is-tilting .logo-3d__floor {
+  animation: none;
+  transform: translateX(var(--tx)) scaleX(0.92);
+  opacity: 0.72;
+}
+
+@keyframes m-3d-levitate {
+  0%, 100% {
+    transform: translateY(0px) rotateX(3deg) rotateY(-4deg);
+  }
+  50% {
+    transform: translateY(-9px) rotateX(-2deg) rotateY(4deg);
+  }
+}
+
+@keyframes m-3d-floor {
+  0%, 100% {
+    transform: scaleX(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scaleX(0.84);
+    opacity: 0.5;
+  }
+}
+
+@keyframes m-led-orbit {
+  from {
+    --led-angle: 0deg;
+  }
+  to {
+    --led-angle: 360deg;
+  }
+}
+
+/* Dark-mode Running LED Aura around Hero 3D Logo */
+html[data-theme="dark"] .logo-3d__led-glow {
+  display: block;
+  position: absolute;
+  inset: -26px;
+  border-radius: 999px;
+  background: conic-gradient(
+    from var(--led-angle),
+    transparent 0deg,
+    transparent 130deg,
+    color-mix(in srgb, var(--club-led) 48%, transparent) 205deg,
+    var(--club-led) 290deg,
+    #FFFFFF 334deg,
+    color-mix(in srgb, var(--club-led) 75%, transparent) 352deg,
+    transparent 360deg
+  );
+  filter: blur(26px);
+  opacity: 0.72;
+  transform: translateZ(-22px);
+  animation: m-led-orbit 4.4s linear infinite;
+}
+
+html[data-theme="dark"] .logo-3d__led-ring {
+  display: block;
+  position: absolute;
+  inset: -14px;
+  border-radius: 999px;
+  background: conic-gradient(
+    from var(--led-angle),
+    color-mix(in srgb, var(--club-led) 14%, transparent) 0deg,
+    color-mix(in srgb, var(--club-led) 18%, transparent) 160deg,
+    color-mix(in srgb, var(--club-led) 75%, transparent) 245deg,
+    var(--club-led) 310deg,
+    #FFFFFF 342deg,
+    var(--club-led) 355deg,
+    color-mix(in srgb, var(--club-led) 14%, transparent) 360deg
+  );
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 3.5px), #000 calc(100% - 2px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 3.5px), #000 calc(100% - 2px));
+  filter: drop-shadow(0 0 10px var(--club-led));
+  transform: translateZ(4px);
+  animation: m-led-orbit 4.4s linear infinite;
+}
+
+html[data-theme="dark"] .logo-3d__face {
+  filter:
+    drop-shadow(0 0 14px color-mix(in srgb, var(--club-led) 48%, transparent))
+    drop-shadow(0 16px 24px rgba(0, 0, 0, 0.55));
+}
+
+html[data-theme="dark"] .logo-3d-stage.is-tilting .logo-3d__face {
+  filter:
+    drop-shadow(0 0 22px color-mix(in srgb, var(--club-led) 68%, transparent))
+    drop-shadow(0 22px 30px rgba(0, 0, 0, 0.65));
+}
+
+html[data-theme="dark"] .logo-3d__floor {
+  background: radial-gradient(
+    ellipse at center,
+    color-mix(in srgb, var(--club-led) 44%, transparent) 0%,
+    transparent 74%
+  );
+}
+
 .motion-stage {
   width: 100%;
   aspect-ratio: 4 / 3;
@@ -12,7 +195,7 @@
 }
 
 .motion-thumb {
-  width: 96px;
+  width: 72px;
   height: 72px;
   border-radius: var(--r-sm);
   background: var(--club-soft);
@@ -24,9 +207,105 @@
   justify-content: center;
 }
 
+.motion-thumb--photo {
+  position: relative;
+  background: transparent;
+  border: 0;
+  overflow: visible;
+  perspective: 360px;
+}
+
+/* Dark-mode Running LED Aura around every Club List Logo */
+html[data-theme="dark"] .motion-thumb--photo::before,
+html[data-theme="dark"] .motion-thumb--photo::after {
+  content: "";
+  position: absolute;
+  border-radius: 999px;
+  pointer-events: none;
+  animation: m-led-orbit 4.6s linear infinite;
+}
+
+html[data-theme="dark"] .motion-thumb--photo::after {
+  inset: -6px;
+  z-index: 0;
+  background: conic-gradient(
+    from var(--led-angle),
+    transparent 0deg,
+    transparent 150deg,
+    color-mix(in srgb, var(--club-led) 55%, transparent) 245deg,
+    var(--club-led) 325deg,
+    #FFFFFF 348deg,
+    transparent 360deg
+  );
+  filter: blur(10px);
+  opacity: 0.58;
+  transition: opacity 180ms ease;
+}
+
+html[data-theme="dark"] .motion-thumb--photo::before {
+  inset: -4px;
+  z-index: 2;
+  background: conic-gradient(
+    from var(--led-angle),
+    color-mix(in srgb, var(--club-led) 16%, transparent) 0deg,
+    color-mix(in srgb, var(--club-led) 20%, transparent) 180deg,
+    var(--club-led) 305deg,
+    #FFFFFF 344deg,
+    color-mix(in srgb, var(--club-led) 16%, transparent) 360deg
+  );
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 2.2px), #000 calc(100% - 1.2px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 2.2px), #000 calc(100% - 1.2px));
+  filter: drop-shadow(0 0 5px var(--club-led));
+}
+
+html[data-theme="dark"] .club-row:hover .motion-thumb--photo::after {
+  opacity: 0.92;
+}
+
+.club-thumb-img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transform: rotateX(4deg) rotateY(-5deg);
+  filter:
+    drop-shadow(0 5px 8px rgba(20, 24, 31, 0.13))
+    drop-shadow(0 2px 4px color-mix(in srgb, var(--club) 18%, transparent));
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1), filter 200ms ease;
+}
+
+html[data-theme="dark"] .club-thumb-img {
+  filter:
+    drop-shadow(0 0 6px color-mix(in srgb, var(--club-led) 42%, transparent))
+    drop-shadow(0 6px 10px rgba(0, 0, 0, 0.45));
+}
+
+.club-row:hover .club-thumb-img,
+.club-row:focus-visible .club-thumb-img {
+  transform: translateY(-3px) rotateX(8deg) rotateY(-9deg) scale(1.08);
+  filter:
+    drop-shadow(0 10px 14px rgba(20, 24, 31, 0.18))
+    drop-shadow(0 4px 8px color-mix(in srgb, var(--club) 26%, transparent));
+}
+
 @media (max-width: 720px) {
+  .logo-3d-stage {
+    min-height: 260px;
+  }
+
+  .logo-3d-rig {
+    width: 216px;
+    height: 216px;
+  }
+
+  .logo-3d__floor {
+    width: 136px;
+  }
+
   .motion-thumb {
-    width: 80px;
+    width: 60px;
     height: 60px;
   }
 }
@@ -178,8 +457,16 @@
 
 @media (prefers-reduced-motion: reduce) {
   .motion,
-  .motion * {
+  .motion *,
+  .logo-3d-rig,
+  .logo-3d__floor,
+  .logo-3d__led-glow,
+  .logo-3d__led-ring,
+  .motion-thumb--photo::before,
+  .motion-thumb--photo::after,
+  .club-thumb-img {
     animation: none !important;
     transition: none !important;
+    transform: none !important;
   }
 }

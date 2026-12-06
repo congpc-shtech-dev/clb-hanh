@@ -29,10 +29,6 @@ export function Footer() {
               </a>{" "}
               (đối chiếu gần nhất {SITE.lastSyncedLabel}).
             </p>
-            <p>
-              Trang này không đăng nhập, không thu thập dữ liệu cá nhân và không dùng cookie theo dõi.
-              Mọi đăng ký đều thực hiện trực tiếp tại kênh chính thức của từng CLB.
-            </p>
           </div>
 
           <div className="site-footer__links">
@@ -71,8 +67,35 @@ export function Footer() {
         </div>
 
         <div className="site-footer__bottom">
-          <span>{SITE.school}</span>
-          <span>Văn phòng Đoàn – Hội: Tầng 1, Tòa nhà Đoàn Kết · 0236 3841323</span>
+          <div className="site-footer__bottom-info">
+            <span>{SITE.school}</span>
+            <span>Văn phòng Đoàn – Hội: Tầng 1, Tòa nhà Đoàn Kết · 0236 3841323</span>
+          </div>
+
+          <a
+            href={SITE.feedbackFormUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn btn--feedback"
+            aria-label="Góp ý về trang web qua Google Form (mở trong tab mới)"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" />
+              <line x1="4" y1="22" x2="4" y2="15" />
+            </svg>
+            <span>Góp ý về trang web</span>
+            <span aria-hidden="true">→</span>
+          </a>
         </div>
       </div>
     </footer>

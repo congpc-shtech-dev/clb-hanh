@@ -1,10 +1,20 @@
 {
   "slug": "clb-viet-chu-dep",
   "name": "CLB Viết chữ đẹp",
+  "image": "/clubs/clb-viet-chu-dep.webp",
   "tagline": "Luyện nét chữ bảng, viết tay chỉn chu và kiên nhẫn mỗi ngày.",
   "about": "CLB đồng hành cùng sinh viên luyện chữ viết tay và chữ viết bảng – kỹ năng hữu ích cho sinh viên sư phạm lẫn người yêu nghệ thuật con chữ. Các buổi sinh hoạt nhẹ nhàng, chú trọng kỹ thuật cầm phấn, cầm bút và bố cục trình bày.",
-  "category": ["ky-nang", "nghe-thuat"],
-  "tags": ["sang-tao", "luyen-ky-nang", "nghe-thuat", "phat-trien-chuyen-mon", "ca-nhan"],
+  "category": [
+    "ky-nang",
+    "nghe-thuat"
+  ],
+  "tags": [
+    "sang-tao",
+    "luyen-ky-nang",
+    "nghe-thuat",
+    "phat-trien-chuyen-mon",
+    "ca-nhan"
+  ],
   "color": "#854D0E",
   "beginnerFriendly": true,
   "timeCommitment": "it",
@@ -21,9 +31,15 @@
     "Sự kiên trì luyện tập đều đặn từng chút một"
   ],
   "activities": [
-    { "title": "Hướng dẫn kỹ thuật nét cơ bản trên giấy và trên bảng" },
-    { "title": "Thực hành trình bày bảng đẹp và viết thiệp trang trí" },
-    { "title": "Tham gia các cuộc thi viết chữ đẹp sinh viên" }
+    {
+      "title": "Hướng dẫn kỹ thuật nét cơ bản trên giấy và trên bảng"
+    },
+    {
+      "title": "Thực hành trình bày bảng đẹp và viết thiệp trang trí"
+    },
+    {
+      "title": "Tham gia các cuộc thi viết chữ đẹp sinh viên"
+    }
   ],
   "faq": [
     {
@@ -40,6 +56,10 @@
     "url": "https://www.facebook.com/CLBVietchudep",
     "note": "Xem thông báo tuyển thành viên hoặc nhắn tin trực tiếp Fanpage CLB Viết chữ đẹp."
   },
-  "related": ["clb-nghiep-vu-su-pham", "clb-van-hoc-ued", "clb-sach-va-tuoi-tre-ued"],
+  "related": [
+    "clb-nghiep-vu-su-pham",
+    "clb-van-hoc-ued",
+    "clb-sach-va-tuoi-tre-ued"
+  ],
   "updatedAt": "2026-03-18"
 }

@@ -1,10 +1,21 @@
 {
   "slug": "clb-van-hoc-ued",
   "name": "CLB Văn học UED",
+  "image": "/clubs/clb-van-hoc-ued.webp",
   "tagline": "Đọc, viết và trò chuyện về văn chương cùng người đồng điệu.",
   "about": "CLB dành cho sinh viên yêu thích sáng tác, bình luận tác phẩm văn học và nghệ thuật ngôn từ. Các buổi sinh hoạt tập trung vào việc đọc chung, chia sẻ cảm nhận và nuôi dưỡng thói quen viết lách bền bỉ.",
-  "category": ["hoc-thuat", "nghe-thuat"],
-  "tags": ["hoc-hoi", "sang-tao", "nghe-thuat", "giai-tri", "ca-nhan", "nhom"],
+  "category": [
+    "hoc-thuat",
+    "nghe-thuat"
+  ],
+  "tags": [
+    "hoc-hoi",
+    "sang-tao",
+    "nghe-thuat",
+    "giai-tri",
+    "ca-nhan",
+    "nhom"
+  ],
   "color": "#7E22CE",
   "beginnerFriendly": true,
   "timeCommitment": "it",
@@ -21,9 +32,15 @@
     "Sổ tay ghi chép ý tưởng viết lách"
   ],
   "activities": [
-    { "title": "Buổi đọc và thảo luận tác phẩm theo chủ đề" },
-    { "title": "Không gian chia sẻ bài viết, thơ, tản văn của thành viên" },
-    { "title": "Sự kiện giao lưu văn học và ngày hội đọc sách" }
+    {
+      "title": "Buổi đọc và thảo luận tác phẩm theo chủ đề"
+    },
+    {
+      "title": "Không gian chia sẻ bài viết, thơ, tản văn của thành viên"
+    },
+    {
+      "title": "Sự kiện giao lưu văn học và ngày hội đọc sách"
+    }
   ],
   "faq": [
     {
@@ -40,6 +57,10 @@
     "url": "https://www.facebook.com/clbvanhocdhspdn",
     "note": "Theo dõi thông báo tuyển thành viên và các buổi sinh hoạt mở trên Fanpage CLB."
   },
-  "related": ["clb-sach-va-tuoi-tre-ued", "clb-viet-chu-dep", "clb-lich-su-van-hoa"],
+  "related": [
+    "clb-sach-va-tuoi-tre-ued",
+    "clb-viet-chu-dep",
+    "clb-lich-su-van-hoa"
+  ],
   "updatedAt": "2026-03-18"
 }

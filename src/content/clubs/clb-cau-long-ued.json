@@ -1,10 +1,19 @@
 {
   "slug": "clb-cau-long-ued",
   "name": "CLB Cầu lông UED",
+  "image": "/clubs/clb-cau-long-ued.webp",
   "tagline": "Đánh cầu rèn sức bền, giao lưu thân thiện sau giờ lên lớp.",
   "about": "CLB Cầu lông UED kết nối sinh viên yêu thích bộ môn cầu lông từ trình độ mới làm quen đến đánh giải. Thành viên cùng khởi động, luyện di chuyển bước chân, đánh đôi giao hữu và tạo thói quen vận động lành mạnh mỗi tuần.",
-  "category": ["the-thao"],
-  "tags": ["van-dong", "ren-the-luc", "giai-tri", "ca-nhan", "nhom"],
+  "category": [
+    "the-thao"
+  ],
+  "tags": [
+    "van-dong",
+    "ren-the-luc",
+    "giai-tri",
+    "ca-nhan",
+    "nhom"
+  ],
   "color": "#047857",
   "beginnerFriendly": true,
   "timeCommitment": "it",
@@ -21,9 +30,15 @@
     "Khăn thấm mồ hôi và nước uống"
   ],
   "activities": [
-    { "title": "Khởi động, tập di chuyển và kỹ thuật phông – bỏ nhỏ cơ bản" },
-    { "title": "Đánh giao hữu đơn và đôi phân cặp theo trình độ" },
-    { "title": "Tổ chức giải cầu lông giao lưu cho sinh viên UED" }
+    {
+      "title": "Khởi động, tập di chuyển và kỹ thuật phông – bỏ nhỏ cơ bản"
+    },
+    {
+      "title": "Đánh giao hữu đơn và đôi phân cặp theo trình độ"
+    },
+    {
+      "title": "Tổ chức giải cầu lông giao lưu cho sinh viên UED"
+    }
   ],
   "faq": [
     {
@@ -40,6 +55,10 @@
     "url": "https://www.facebook.com/profile.php?id=100083356621809",
     "note": "Nhắn tin Fanpage CLB Cầu lông UED để nhận lịch sân và cách đăng ký tham gia."
   },
-  "related": ["clb-bong-chuyen-ued", "clb-aerobic-shine-your-life", "clb-co-vua-ued"],
+  "related": [
+    "clb-bong-chuyen-ued",
+    "clb-aerobic-shine-your-life",
+    "clb-co-vua-ued"
+  ],
   "updatedAt": "2026-03-18"
 }

@@ -47,6 +47,13 @@ for (const file of files) {
   if (ratio < 4.5) {
     errors.push(`${file}: color ${data.color} contrast ${ratio.toFixed(2)}:1 < 4.5:1`);
   }
+
+  if (data.image) {
+    const imgDiskPath = path.join(process.cwd(), "public", data.image.replace(/^\//, ""));
+    if (!fs.existsSync(imgDiskPath)) {
+      errors.push(`${file}: image "${data.image}" not found at ${imgDiskPath}`);
+    }
+  }
 }
 
 for (const file of files) {
@@ -72,4 +79,5 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`Verified ${files.length} clubs: schema, unique slugs, tagline <= 80, WCAG AA contrast >= 4.5:1, related links, and motion registry OK.`);
+const withImages = files.filter((f) => Boolean(JSON.parse(fs.readFileSync(path.join(clubsDir, f), "utf8")).image)).length;
+console.log(`Verified ${files.length} clubs (${withImages} with static photos): schema, unique slugs, tagline <= 80, WCAG AA contrast >= 4.5:1, image paths, related links, and motion registry OK.`);

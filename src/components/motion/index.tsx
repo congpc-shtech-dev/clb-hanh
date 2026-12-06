@@ -6,7 +6,6 @@ import { MotionBongDa } from "./MotionBongDa";
 import { MotionCauLong } from "./MotionCauLong";
 import { MotionCoVua } from "./MotionCoVua";
 import { MotionDiaLy } from "./MotionDiaLy";
-import { MotionDichVuSo } from "./MotionDichVuSo";
 import { MotionDiw } from "./MotionDiw";
 import { MotionDks } from "./MotionDks";
 import { MotionDuLich } from "./MotionDuLich";
@@ -51,7 +50,6 @@ export const motionRegistry: Record<string, ComponentType<MotionProps>> = {
   "doi-cong-tac-xa-hoi": MotionTinhNguyen,
   "nhom-hand-in-hand": MotionHandInHand,
   "doi-sinh-vien-tinh-nguyen-quoc-te-ued": MotionQuocTe,
-  "doi-svtn-ho-tro-dich-vu-so": MotionDichVuSo,
   "clb-guitar-su-pham-da-nang": MotionGuitar,
   "clb-diw": MotionDiw,
   "clb-vovinam-ued": MotionVovinam,

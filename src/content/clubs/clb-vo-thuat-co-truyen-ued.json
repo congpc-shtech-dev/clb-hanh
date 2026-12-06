@@ -1,10 +1,18 @@
 {
   "slug": "clb-vo-thuat-co-truyen-ued",
   "name": "CLB Võ thuật cổ truyền UED",
+  "image": "/clubs/clb-vo-thuat-co-truyen-ued.webp",
   "tagline": "Tập luyện võ cổ truyền Việt Nam, nâng cao sức khỏe và sự dẻo dai.",
   "about": "CLB lưu giữ và lan tỏa tinh thần võ thuật cổ truyền dân tộc trong sinh viên UED. Thành viên được hướng dẫn bài bản từ tấn pháp, quyền cước cơ bản đến rèn luyện sức bền, sự bình tĩnh và kỹ năng tự vệ.",
-  "category": ["the-thao"],
-  "tags": ["van-dong", "ren-the-luc", "ca-nhan", "nhom"],
+  "category": [
+    "the-thao"
+  ],
+  "tags": [
+    "van-dong",
+    "ren-the-luc",
+    "ca-nhan",
+    "nhom"
+  ],
   "color": "#7C2D12",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
@@ -21,9 +29,15 @@
     "Nước uống và khăn cá nhân sau buổi tập"
   ],
   "activities": [
-    { "title": "Rèn tấn pháp, quyền cơ bản và bài tập thể lực bổ trợ" },
-    { "title": "Tập luyện các bài quyền cổ truyền theo trình độ" },
-    { "title": "Biểu diễn và giao lưu võ thuật trong các sự kiện sinh viên" }
+    {
+      "title": "Rèn tấn pháp, quyền cơ bản và bài tập thể lực bổ trợ"
+    },
+    {
+      "title": "Tập luyện các bài quyền cổ truyền theo trình độ"
+    },
+    {
+      "title": "Biểu diễn và giao lưu võ thuật trong các sự kiện sinh viên"
+    }
   ],
   "faq": [
     {
@@ -40,6 +54,10 @@
     "url": "https://www.facebook.com/VOTHUATDAIHOCSUPHAMDAIHOCDANANG",
     "note": "Theo dõi thông báo chiêu sinh và lịch tập trên Fanpage CLB Võ thuật cổ truyền UED."
   },
-  "related": ["clb-vovinam-ued", "clb-karate-do", "clb-bong-chuyen-ued"],
+  "related": [
+    "clb-vovinam-ued",
+    "clb-karate-do",
+    "clb-bong-chuyen-ued"
+  ],
   "updatedAt": "2026-03-18"
 }

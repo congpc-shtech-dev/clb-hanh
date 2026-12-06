@@ -1,10 +1,20 @@
 {
   "slug": "clb-the-thao-dien-tu-ued",
   "name": "CLB Thể thao điện tử UED",
+  "image": "/clubs/clb-the-thao-dien-tu-ued.webp",
   "tagline": "Cộng đồng esports sinh viên UED: giao lưu, tổ chức giải và thi đấu.",
   "about": "CLB Thể thao điện tử UED kết nối sinh viên quan tâm đến các bộ môn esports theo hướng văn minh, có tổ chức. Ngoài việc lập đội thi đấu giải sinh viên, thành viên còn có cơ hội học về điều hành giải đấu, bình luận, truyền thông và kỹ thuật livestream.",
-  "category": ["the-thao", "ky-nang"],
-  "tags": ["cong-nghe", "giai-tri", "luyen-ky-nang", "mo-rong-quan-he", "nhom"],
+  "category": [
+    "the-thao",
+    "ky-nang"
+  ],
+  "tags": [
+    "cong-nghe",
+    "giai-tri",
+    "luyen-ky-nang",
+    "mo-rong-quan-he",
+    "nhom"
+  ],
   "color": "#5B21B6",
   "beginnerFriendly": true,
   "timeCommitment": "it",
@@ -21,9 +31,15 @@
     "Thiết bị cá nhân tương ứng nếu tham gia thi đấu"
   ],
   "activities": [
-    { "title": "Tổ chức các giải đấu giao lưu esports cho sinh viên UED" },
-    { "title": "Thành lập đội tuyển giao hữu và tham dự giải sinh viên khu vực" },
-    { "title": "Học hỏi kỹ năng vận hành giải đấu, media và bình luận trận đấu" }
+    {
+      "title": "Tổ chức các giải đấu giao lưu esports cho sinh viên UED"
+    },
+    {
+      "title": "Thành lập đội tuyển giao hữu và tham dự giải sinh viên khu vực"
+    },
+    {
+      "title": "Học hỏi kỹ năng vận hành giải đấu, media và bình luận trận đấu"
+    }
   ],
   "faq": [
     {
@@ -40,6 +56,10 @@
     "url": "https://www.facebook.com/uedesports",
     "note": "Theo dõi Fanpage UED Esports để cập nhật thông báo tuyển thành viên và giải đấu."
   },
-  "related": ["clb-co-vua-ued", "doi-svtn-ho-tro-dich-vu-so", "clb-khoi-nghiep-doi-moi-sang-tao-ued"],
+  "related": [
+    "clb-co-vua-ued",
+    "clb-dks",
+    "clb-khoi-nghiep-doi-moi-sang-tao-ued"
+  ],
   "updatedAt": "2026-03-18"
 }

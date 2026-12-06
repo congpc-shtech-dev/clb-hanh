@@ -53,7 +53,7 @@ const QUESTIONS: QuizQuestion[] = [
       {
         id: "community",
         label: "Đi tình nguyện, hỗ trợ cộng đồng và làm việc cùng mọi người",
-        hint: "Công tác xã hội, thiện nguyện, hỗ trợ dịch vụ số, kỹ năng",
+        hint: "Công tác xã hội, thiện nguyện, tình nguyện quốc tế, kỹ năng",
         tags: ["cong-dong", "cong-hien"],
         reason: "Hợp với mong muốn đóng góp cho cộng đồng",
       },
@@ -144,7 +144,7 @@ const QUESTIONS: QuizQuestion[] = [
       {
         id: "tech",
         label: "Gắn với công nghệ, số hóa hoặc giải quyết vấn đề mới",
-        hint: "Dịch vụ số, esports, khoa học, đổi mới sáng tạo",
+        hint: "Esports, khoa học tự nhiên, đổi mới sáng tạo",
         tags: ["cong-nghe", "sang-tao"],
         reason: "Có yếu tố công nghệ và cách tiếp cận mới mẻ",
       },
@@ -293,17 +293,13 @@ export function Quiz({ clubs }: QuizProps) {
         })}
       </div>
 
-      <div className="quiz-nav">
-        {step > 0 ? (
+      {step > 0 ? (
+        <div className="quiz-nav">
           <button type="button" className="btn btn--secondary" onClick={handleBack}>
             Quay lại
           </button>
-        ) : (
-          <Link href="/clb" className="btn btn--secondary">
-            Xem tất cả CLB
-          </Link>
-        )}
-      </div>
+        </div>
+      ) : null}
     </div>
   );
 }

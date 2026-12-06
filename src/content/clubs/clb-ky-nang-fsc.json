@@ -1,10 +1,19 @@
 {
   "slug": "clb-ky-nang-fsc",
   "name": "CLB Kỹ năng Những người bạn của thành công",
+  "image": "/clubs/clb-ky-nang-fsc.webp",
   "tagline": "Phát triển kỹ năng mềm, quản lý thời gian và giao tiếp ứng xử.",
   "about": "CLB Kỹ năng Những người bạn của thành công (FSC) hướng đến việc đồng hành cùng sinh viên trong hành trình rèn luyện kỹ năng thuyết trình, lập kế hoạch, làm việc nhóm và chuẩn bị tâm thế vững vàng cho đời sống đại học.",
-  "category": ["ky-nang"],
-  "tags": ["giao-tiep", "luyen-ky-nang", "phat-trien-chuyen-mon", "mo-rong-quan-he", "nhom"],
+  "category": [
+    "ky-nang"
+  ],
+  "tags": [
+    "giao-tiep",
+    "luyen-ky-nang",
+    "phat-trien-chuyen-mon",
+    "mo-rong-quan-he",
+    "nhom"
+  ],
   "color": "#1E3A8A",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
@@ -21,9 +30,15 @@
     "Sự chủ động thử vai trong các hoạt động thực hành"
   ],
   "activities": [
-    { "title": "Chuyên đề kỹ năng mềm theo chủ đề thiết thực cho sinh viên" },
-    { "title": "Thực hành thuyết trình, phản biện và làm việc theo nhóm nhỏ" },
-    { "title": "Tổ chức các hoạt động kết nối và chia sẻ kinh nghiệm học tập" }
+    {
+      "title": "Chuyên đề kỹ năng mềm theo chủ đề thiết thực cho sinh viên"
+    },
+    {
+      "title": "Thực hành thuyết trình, phản biện và làm việc theo nhóm nhỏ"
+    },
+    {
+      "title": "Tổ chức các hoạt động kết nối và chia sẻ kinh nghiệm học tập"
+    }
   ],
   "faq": [
     {
@@ -40,6 +55,10 @@
     "url": "https://www.facebook.com/CLBFSC",
     "note": "Mở Fanpage CLB Kỹ năng FSC để cập nhật đợt tuyển và hướng dẫn đăng ký."
   },
-  "related": ["clb-dks", "clb-sinh-vien-5-tot", "clb-tieng-anh-ecec"],
+  "related": [
+    "clb-dks",
+    "clb-sinh-vien-5-tot",
+    "clb-tieng-anh-ecec"
+  ],
   "updatedAt": "2026-03-18"
 }

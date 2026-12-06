@@ -1,11 +1,25 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@property --led-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
 :root {
-  /* màu nền / chữ */
-  --paper: #FBFCFD;
-  --surface: #FFFFFF;
-  --ink: #14181F;
-  --ink-soft: #4B5563;
-  --line: #E7EAEF;
-  --wash: #F3F5F8;
+  color-scheme: light;
+
+  /* màu nền / chữ (Light mode - Vở ô ly xanh băng mùa đông) */
+  --paper: #EBF3FD;
+  --surface: #F7FAFF;
+  --ink: #111827;
+  --ink-soft: #435066;
+  --line: #CADBF0;
+  --wash: #DAE8FA;
+  --grid-minor: rgb(37 99 235 / 0.065);
+  --grid-major: rgb(37 99 235 / 0.145);
+  --grid-glow: rgb(255 255 255 / 0.72);
 
   /* màu thương hiệu của site */
   --brand: #2540D9;
@@ -13,7 +27,9 @@
 
   /* màu riêng mỗi CLB: ghi đè ở trang CLB hoặc từng hàng bằng inline style */
   --club: var(--brand);
+  --club-ink: var(--club);
   --club-soft: color-mix(in srgb, var(--club) 10%, white);
+  --club-led: var(--club);
 
   /* typography */
   --font: var(--font-be-vietnam), "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -40,4 +56,38 @@
   --r-md: 14px;
   --measure: 62ch;
   --page: 1120px;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  --paper: #0B101B;
+  --surface: #121A2A;
+  --ink: #F1F5F9;
+  --ink-soft: #9BA8BC;
+  --line: #233047;
+  --wash: #172136;
+  --grid-minor: rgb(148 163 184 / 0.055);
+  --grid-major: rgb(148 163 184 / 0.125);
+  --grid-glow: rgb(59 130 246 / 0.16);
+
+  --brand: #6B8EFF;
+  --brand-ink: #FFFFFF;
+
+  --club: #3B5BDB;
+  --club-ink: #8FA8FF;
+  --club-soft: color-mix(in srgb, var(--club) 24%, #121A2A);
+  --club-led: color-mix(in srgb, var(--club) 76%, white);
+}
+
+[style*="--club"] {
+  --club-ink: var(--club);
+  --club-soft: color-mix(in srgb, var(--club) 10%, white);
+  --club-led: var(--club);
+}
+
+html[data-theme="dark"] [style*="--club"] {
+  --club-ink: color-mix(in srgb, var(--club) 55%, white);
+  --club-soft: color-mix(in srgb, var(--club) 24%, #121A2A);
+  --club-led: color-mix(in srgb, var(--club) 74%, white);
 }

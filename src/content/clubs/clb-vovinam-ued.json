@@ -1,10 +1,18 @@
 {
   "slug": "clb-vovinam-ued",
   "name": "CLB Vovinam UED",
+  "image": "/clubs/clb-vovinam-ued.webp",
   "tagline": "Rèn thể lực, tự vệ và tinh thần võ đạo Việt Võ Đạo.",
   "about": "CLB Vovinam UED dành cho sinh viên muốn rèn luyện sức khỏe, tính kỷ luật và kỹ thuật tự vệ theo hệ phái Vovinam – Việt Võ Đạo. Các buổi tập chia lộ trình rõ ràng cho người mới nhập môn đến thành viên tập lâu năm.",
-  "category": ["the-thao"],
-  "tags": ["van-dong", "ren-the-luc", "ca-nhan", "nhom"],
+  "category": [
+    "the-thao"
+  ],
+  "tags": [
+    "van-dong",
+    "ren-the-luc",
+    "ca-nhan",
+    "nhom"
+  ],
   "color": "#1E40AF",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
@@ -21,9 +29,15 @@
     "Bình nước cá nhân và tinh thần khởi động kỹ trước khi tập"
   ],
   "activities": [
-    { "title": "Tập thể lực nền tảng, đòn thế cơ bản và tự vệ" },
-    { "title": "Ôn quyền, đối luyện theo cấp đai dưới sự hướng dẫn của huấn luyện viên" },
-    { "title": "Tham gia thi lên đai và giao lưu các giải Vovinam sinh viên" }
+    {
+      "title": "Tập thể lực nền tảng, đòn thế cơ bản và tự vệ"
+    },
+    {
+      "title": "Ôn quyền, đối luyện theo cấp đai dưới sự hướng dẫn của huấn luyện viên"
+    },
+    {
+      "title": "Tham gia thi lên đai và giao lưu các giải Vovinam sinh viên"
+    }
   ],
   "faq": [
     {
@@ -40,6 +54,10 @@
     "url": "https://www.facebook.com/profile.php?id=100090238250506",
     "note": "Nhắn tin Fanpage CLB Vovinam UED để hỏi lịch tập và cách đăng ký lớp nhập môn."
   },
-  "related": ["clb-vo-thuat-co-truyen-ued", "clb-karate-do", "clb-aerobic-shine-your-life"],
+  "related": [
+    "clb-vo-thuat-co-truyen-ued",
+    "clb-karate-do",
+    "clb-aerobic-shine-your-life"
+  ],
   "updatedAt": "2026-03-18"
 }

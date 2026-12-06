@@ -1,15 +1,23 @@
 {
   "slug": "clb-karate-do",
   "name": "CLB Karate-Do",
+  "image": "/clubs/clb-karate-do.webp",
   "tagline": "Rèn kỷ luật, sức bền và kỹ thuật Karate-Do trực thuộc Hội Sinh viên.",
   "about": "CLB Karate-Do là câu lạc bộ mới thành lập trực thuộc Hội Sinh viên Trường Đại học Sư phạm – Đại học Đà Nẵng. Hoạt động hướng tới xây dựng môi trường tập luyện võ đạo bài bản, rèn thể lực, phản xạ và bản lĩnh tự vệ cho sinh viên.",
-  "category": ["the-thao"],
-  "tags": ["van-dong", "ren-the-luc", "ca-nhan", "nhom"],
+  "category": [
+    "the-thao"
+  ],
+  "tags": [
+    "van-dong",
+    "ren-the-luc",
+    "ca-nhan",
+    "nhom"
+  ],
   "color": "#991B1B",
   "beginnerFriendly": true,
   "isNew": true,
   "timeCommitment": "vua",
-  "schedule": "Theo thông báo mới từ Hội Sinh viên Trường",
+  "schedule": "Theo lịch tập thông báo trên Fanpage",
   "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
   "fee": "Xác nhận trực tiếp khi đăng ký",
   "requirements": "Mở cho người mới bắt đầu chưa từng tập Karate.",
@@ -22,27 +30,36 @@
     "Bình nước cá nhân và tinh thần tôn trọng kỷ luật sân tập"
   ],
   "activities": [
-    { "title": "Tập kỹ thuật cơ bản (Kihon), bài quyền (Kata) và thể lực nền" },
-    { "title": "Rèn kỹ năng tự vệ và phản xạ an toàn trong tập luyện" },
-    { "title": "Giao lưu võ thuật cùng các đơn vị trực thuộc Hội Sinh viên" }
+    {
+      "title": "Tập kỹ thuật cơ bản (Kihon), bài quyền (Kata) và thể lực nền"
+    },
+    {
+      "title": "Rèn kỹ năng tự vệ và phản xạ an toàn trong tập luyện"
+    },
+    {
+      "title": "Giao lưu võ thuật cùng các đơn vị trực thuộc Hội Sinh viên"
+    }
   ],
   "faq": [
     {
-      "q": "Vì sao nút chính mở bài quyết định thành lập trên Tuổi trẻ UED?",
-      "a": "Đây là CLB mới thành lập thuộc Hội Sinh viên Trường; đường dẫn đưa bạn tới văn bản chính thức để xác minh và theo dõi thông báo tiếp theo."
+      "q": "Chưa từng tập Karate hay thể lực còn yếu có tham gia được không?",
+      "a": "Được. Người mới tập sẽ bắt đầu từ các bài khởi động và kỹ thuật căn bản theo hướng dẫn của CLB."
     },
     {
-      "q": "Khi nào có thể đăng ký vào lớp tập đầu tiên?",
-      "a": "Bạn theo dõi website hoặc Fanpage Tuổi trẻ UED để nhận lịch chiêu sinh khóa mới."
+      "q": "Làm sao biết lịch tập và thời gian tuyển thành viên mới?",
+      "a": "Bạn theo dõi bài đăng mới nhất hoặc nhắn tin trực tiếp Fanpage chính thức của CLB Karate-Do."
     }
   ],
   "register": {
-    "type": "portal",
-    "url": "https://tuoitredhsp.ued.udn.vn/quyet-dinh-thanh-lap-cau-lac-bo-karate-do-thuoc-hoi-sinh-vien-truong-dai-hoc-su-pham-dai-hoc-da-nang/",
-    "ctaLabel": "Xem quyết định trên Tuổi trẻ UED",
-    "note": "CLB mới thành lập trực thuộc Hội Sinh viên Trường; theo dõi cổng Tuổi trẻ UED hoặc liên hệ Văn phòng Đoàn – Hội để cập nhật lịch tập."
+    "type": "fanpage",
+    "url": "https://www.facebook.com/share/1cSKrbphRs/",
+    "note": "Theo dõi thông báo tuyển thành viên hoặc nhắn tin trực tiếp Fanpage CLB Karate-Do để hỏi lịch tập mới nhất."
   },
-  "related": ["clb-vovinam-ued", "clb-vo-thuat-co-truyen-ued", "clb-bong-chuyen-ued"],
-  "sourceNote": "Thông tin lấy từ quyết định thành lập đăng trên website Tuổi trẻ UED.",
-  "updatedAt": "2026-03-18"
+  "related": [
+    "clb-vovinam-ued",
+    "clb-vo-thuat-co-truyen-ued",
+    "clb-bong-chuyen-ued"
+  ],
+  "sourceNote": "CLB trực thuộc Hội Sinh viên Trường Đại học Sư phạm – Đại học Đà Nẵng.",
+  "updatedAt": "2026-12-06"
 }

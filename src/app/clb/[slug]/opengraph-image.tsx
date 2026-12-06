@@ -1,3 +1,5 @@
+import fs from "node:fs";
+import path from "node:path";
 import { ImageResponse } from "next/og";
 import { getAllClubs, getClubBySlug } from "@/lib/clubs";
 import { loadOgFonts } from "@/lib/og-fonts";
@@ -26,6 +28,16 @@ export default async function ClubOpenGraphImage({
   const categories = club
     ? club.category.map((cat) => CATEGORY_LABELS[cat]).join(" · ")
     : "CLB sinh viên";
+
+  let clubImageDataUri: string | null = null;
+  if (club?.slug) {
+    // Satori (next/og) requires PNG/JPEG data URIs; read pre-generated compact OG PNG
+    const ogPngPath = path.join(process.cwd(), "src", "assets", "og-clubs", `${club.slug}.png`);
+    if (fs.existsSync(ogPngPath)) {
+      const base64 = fs.readFileSync(ogPngPath).toString("base64");
+      clubImageDataUri = `data:image/png;base64,${base64}`;
+    }
+  }
 
   return new ImageResponse(
     (
@@ -116,14 +128,25 @@ export default async function ClubOpenGraphImage({
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
+              overflow: "hidden",
               flexShrink: 0,
             }}
           >
-            <svg width="160" height="160" viewBox="0 0 160 160" fill="none">
-              <circle cx="80" cy="80" r="62" stroke={clubColor} strokeWidth="4" />
-              <circle cx="62" cy="70" r="24" fill={clubColor} />
-              <circle cx="98" cy="92" r="24" fill="#FBFCFD" stroke="#14181F" strokeWidth="4" />
-            </svg>
+            {clubImageDataUri ? (
+              <img
+                src={clubImageDataUri}
+                width={220}
+                height={220}
+                style={{ width: "100%", height: "100%", objectFit: "contain" }}
+                alt=""
+              />
+            ) : (
+              <svg width="160" height="160" viewBox="0 0 160 160" fill="none">
+                <circle cx="80" cy="80" r="62" stroke={clubColor} strokeWidth="4" />
+                <circle cx="62" cy="70" r="24" fill={clubColor} />
+                <circle cx="98" cy="92" r="24" fill="#FBFCFD" stroke="#14181F" strokeWidth="4" />
+              </svg>
+            )}
           </div>
         </div>
 

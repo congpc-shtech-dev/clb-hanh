@@ -1,10 +1,20 @@
 {
   "slug": "clb-sinh-vien-5-tot",
   "name": "CLB Sinh viên 5 Tốt",
+  "image": "/clubs/clb-sinh-vien-5-tot.webp",
   "tagline": "Đồng hành rèn luyện đạo đức, học tập, thể lực, tình nguyện và hội nhập.",
   "about": "CLB quy tụ các sinh viên quan tâm đến phong trào Sinh viên 5 Tốt các cấp. Thành viên cùng chia sẻ kinh nghiệm xây dựng kế hoạch học tập, hoàn thiện hồ sơ tiêu chí và hỗ trợ nhau phát triển toàn diện suốt bậc đại học.",
-  "category": ["ky-nang", "hoc-thuat"],
-  "tags": ["hoc-hoi", "luyen-ky-nang", "phat-trien-chuyen-mon", "cong-hien", "nhom"],
+  "category": [
+    "ky-nang",
+    "hoc-thuat"
+  ],
+  "tags": [
+    "hoc-hoi",
+    "luyen-ky-nang",
+    "phat-trien-chuyen-mon",
+    "cong-hien",
+    "nhom"
+  ],
   "color": "#0F766E",
   "beginnerFriendly": true,
   "timeCommitment": "it",
@@ -21,9 +31,15 @@
     "Tinh thần kỷ luật và hỗ trợ đồng đội cùng tiến bộ"
   ],
   "activities": [
-    { "title": "Chia sẻ kinh nghiệm đạt 5 tiêu chí Sinh viên 5 Tốt" },
-    { "title": "Tọa đàm học tập, nghiên cứu khoa học và hội nhập" },
-    { "title": "Phối hợp hoạt động tình nguyện, rèn luyện thể lực cùng Hội Sinh viên" }
+    {
+      "title": "Chia sẻ kinh nghiệm đạt 5 tiêu chí Sinh viên 5 Tốt"
+    },
+    {
+      "title": "Tọa đàm học tập, nghiên cứu khoa học và hội nhập"
+    },
+    {
+      "title": "Phối hợp hoạt động tình nguyện, rèn luyện thể lực cùng Hội Sinh viên"
+    }
   ],
   "faq": [
     {
@@ -40,6 +56,10 @@
     "url": "https://www.facebook.com/profile.php?id=100063713072226",
     "note": "Theo dõi Fanpage CLB Sinh viên 5 Tốt UED để xem lịch sinh hoạt và đợt tuyển thành viên."
   },
-  "related": ["clb-ky-nang-fsc", "clb-nghiep-vu-su-pham", "clb-tuyen-truyen-phap-luat-ued"],
+  "related": [
+    "clb-ky-nang-fsc",
+    "clb-nghiep-vu-su-pham",
+    "clb-tuyen-truyen-phap-luat-ued"
+  ],
   "updatedAt": "2026-03-18"
 }

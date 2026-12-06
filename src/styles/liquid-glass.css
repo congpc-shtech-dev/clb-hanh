@@ -1,0 +1,1648 @@
+/* Apple Liquid Glass -> Web Material System (docs/UI_LiquidGlass.md) */
+:root {
+  /* geometry */
+  --lg-radius-lg: 28px;
+  --lg-radius-md: 20px;
+  --lg-radius-pill: 999px;
+  --lg-pad: 8px;
+
+  /* user-adjustable iOS 27 transparency slider: 0 = clearer, 0.35 = regular, 0.85 = tinted, 1 = solid */
+  --lg-level: 0.35;
+
+  /* Regular material (Light) */
+  --lg-blur: calc(10px + 14px * var(--lg-level));
+  --lg-saturate: 185%;
+  --lg-bg-alpha: calc(0.46 + 0.46 * var(--lg-level));
+  --lg-bg: rgb(255 255 255 / var(--lg-bg-alpha));
+  --lg-edge-light: rgb(255 255 255 / 0.85);
+  --lg-edge-dark: rgb(15 23 42 / 0.1);
+  --lg-shadow: 0 10px 30px rgb(15 23 42 / 0.08), 0 2px 6px rgb(15 23 42 / 0.05);
+
+  /* text on glass */
+  --lg-fg: var(--ink);
+  --lg-fg-secondary: var(--ink-soft);
+  --lg-active-bg: rgb(20 24 31 / 0.08);
+  --lg-specular: rgb(255 255 255 / 0.55);
+
+  /* spring-like motion */
+  --lg-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --lg-dur: 320ms;
+}
+
+html[data-theme="dark"] {
+  --lg-bg-alpha: calc(0.42 + 0.50 * var(--lg-level));
+  --lg-bg: rgb(18 26 42 / var(--lg-bg-alpha));
+  --lg-edge-light: rgb(255 255 255 / 0.24);
+  --lg-edge-dark: rgb(0 0 0 / 0.45);
+  --lg-shadow: 0 12px 36px rgb(0 0 0 / 0.48), 0 2px 8px rgb(0 0 0 / 0.28);
+  --lg-active-bg: rgb(255 255 255 / 0.14);
+  --lg-specular: rgb(255 255 255 / 0.24);
+}
+
+/* Presets (Regular / Tinted / Solid) */
+html[data-glass="tinted"] {
+  --lg-level: 0.82;
+}
+
+html[data-glass="solid"] {
+  --lg-level: 1;
+}
+
+/* Core 3-layer Liquid Glass surface: blur/tint -> specular rim -> content */
+.glass {
+  position: relative;
+  isolation: isolate;
+  border-radius: var(--lg-radius-lg);
+  color: var(--lg-fg);
+  background: var(--lg-bg);
+  -webkit-backdrop-filter: blur(var(--lg-blur)) saturate(var(--lg-saturate));
+  backdrop-filter: blur(var(--lg-blur)) saturate(var(--lg-saturate));
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    var(--lg-shadow);
+  transition:
+    background-color var(--lg-dur) var(--lg-ease),
+    box-shadow var(--lg-dur) var(--lg-ease),
+    transform var(--lg-dur) var(--lg-ease);
+}
+
+/* Pointer-reactive specular sheen */
+.glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      65% 85% at var(--mx, 22%) var(--my, 0%),
+      var(--lg-specular),
+      transparent 60%
+    ),
+    linear-gradient(180deg, rgb(255 255 255 / 0.14), transparent 45%);
+  mix-blend-mode: soft-light;
+  z-index: -1;
+}
+
+.glass--pill {
+  border-radius: var(--lg-radius-pill);
+}
+
+/* Progressive enhancement: subtle SVG refraction on Chromium desktop only */
+@supports (backdrop-filter: url(#lg-refract)) {
+  html.lg-chromium:not([data-glass="solid"]):not([data-glass="tinted"]) .glass-refract {
+    -webkit-backdrop-filter: url(#lg-refract) blur(calc(var(--lg-blur) * 0.65)) saturate(var(--lg-saturate));
+    backdrop-filter: url(#lg-refract) blur(calc(var(--lg-blur) * 0.65)) saturate(var(--lg-saturate));
+  }
+}
+
+/* Solid mode override (user toggle) */
+html[data-glass="solid"] .glass {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  background: var(--surface);
+  box-shadow:
+    0 0 0 1px var(--line),
+    0 8px 24px rgb(15 23 42 / 0.08);
+}
+
+html[data-glass="solid"] .glass::before {
+  display: none;
+}
+
+/* Liquid Glass Floating Header Container (zero nested glass!) */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  padding-top: var(--s-3);
+  padding-bottom: var(--s-2);
+  background: transparent;
+  border-bottom: 0;
+  pointer-events: none;
+}
+
+/* Scroll-edge soft fade behind sticky floating header (spec §6.4) */
+.site-header::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 -18px 0;
+  background: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--paper) 88%, transparent) 0%,
+    color-mix(in srgb, var(--paper) 42%, transparent) 55%,
+    transparent 100%
+  );
+  pointer-events: none;
+  z-index: -1;
+}
+
+.site-header__bar {
+  --outer: 26px;
+  --pad: 6px;
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-2) var(--s-4);
+  min-height: 60px;
+  padding: var(--pad) var(--s-3) var(--pad) var(--s-3);
+  border-radius: var(--outer);
+  flex-wrap: nowrap;
+}
+
+/* Christmas Frosted Ice & Snowfall Layer on Header */
+.site-header__bar--frost {
+  background: rgb(168 208 248 / 0.62);
+  box-shadow:
+    inset 0 2px 0 rgb(255 255 255 / 0.95),
+    inset 0 10px 20px rgb(255 255 255 / 0.32),
+    inset -1px -1px 0 rgb(37 99 235 / 0.16),
+    0 10px 30px rgb(30 64 175 / 0.12),
+    0 2px 6px rgb(30 64 175 / 0.08);
+}
+
+html[data-theme="dark"] .site-header__bar--frost {
+  background: var(--lg-bg);
+  box-shadow:
+    inset 0 1.5px 0 rgb(224 242 254 / 0.52),
+    inset 0 8px 20px rgb(125 211 252 / 0.2),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    0 12px 36px rgb(0 0 0 / 0.5),
+    0 0 22px rgb(125 211 252 / 0.14);
+}
+
+.header-frost {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.site-header__bar > :not(.header-frost) {
+  position: relative;
+  z-index: 1;
+}
+
+.header-frost__icicles {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 18px;
+  color: rgb(255 255 255 / 0.96);
+  filter: drop-shadow(0 2px 3px rgb(29 78 216 / 0.28));
+}
+
+html[data-theme="dark"] .header-frost__icicles {
+  color: rgb(224 242 254 / 0.56);
+  filter: drop-shadow(0 2px 6px rgb(125 211 252 / 0.5));
+}
+
+.header-frost__crystal {
+  position: absolute;
+  color: rgb(255 255 255 / 0.92);
+  filter: drop-shadow(0 1px 3px rgb(29 78 216 / 0.32));
+  animation: m-frost-twinkle 5.6s ease-in-out infinite;
+}
+
+html[data-theme="dark"] .header-frost__crystal {
+  color: rgb(224 242 254 / 0.65);
+  filter: drop-shadow(0 0 7px rgb(125 211 252 / 0.65));
+}
+
+.header-frost__crystal--left {
+  left: 22%;
+  top: 7px;
+}
+
+.header-frost__crystal--right {
+  right: 18%;
+  bottom: 7px;
+  animation-delay: -2.6s;
+}
+
+.header-frost__flake {
+  position: absolute;
+  top: -10px;
+  border-radius: 999px;
+  background: radial-gradient(
+    circle at 35% 35%,
+    #FFFFFF 0%,
+    rgb(255 255 255 / 0.96) 60%,
+    rgb(219 234 254 / 0.5) 100%
+  );
+  box-shadow:
+    0 1px 3px rgb(29 78 216 / 0.34),
+    0 0 6px rgb(255 255 255 / 0.85);
+  opacity: 0;
+  animation-name: m-header-snow;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+html[data-theme="dark"] .header-frost__flake {
+  background: radial-gradient(
+    circle at 35% 35%,
+    #FFFFFF 0%,
+    rgb(224 242 254 / 0.95) 55%,
+    rgb(125 211 252 / 0.4) 100%
+  );
+  box-shadow: 0 0 8px rgb(186 230 253 / 0.65);
+}
+
+@keyframes m-header-snow {
+  0% {
+    transform: translate3d(0, -4px, 0) scale(0.85);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.9;
+  }
+  80% {
+    opacity: 0.78;
+  }
+  100% {
+    transform: translate3d(16px, 72px, 0) scale(1);
+    opacity: 0;
+  }
+}
+
+@keyframes m-frost-twinkle {
+  0%, 100% {
+    opacity: 0.35;
+    transform: rotate(0deg) scale(0.92);
+  }
+  50% {
+    opacity: 0.85;
+    transform: rotate(24deg) scale(1.06);
+  }
+}
+
+/* Playful Santa & Reindeer Sleigh galloping back and forth inside header */
+.header-frost__santa-track {
+  position: absolute;
+  bottom: 3px;
+  left: -130px;
+  will-change: left, transform;
+  animation: m-santa-patrol 17s linear infinite;
+}
+
+.header-frost__santa-hop {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  animation: m-santa-hop 0.78s ease-in-out infinite;
+}
+
+.header-frost__santa-img {
+  height: 46px;
+  width: auto;
+  display: block;
+  filter: drop-shadow(0 3px 5px rgb(15 23 42 / 0.22));
+}
+
+html[data-theme="dark"] .header-frost__santa-img {
+  filter:
+    drop-shadow(0 0 8px rgb(186 230 253 / 0.38))
+    drop-shadow(0 3px 6px rgb(0 0 0 / 0.55));
+}
+
+.header-frost__spark {
+  position: absolute;
+  left: -6px;
+  bottom: 10px;
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  box-shadow: 0 0 8px rgb(253 224 71 / 0.9), 0 0 4px #FFFFFF;
+  animation: m-santa-spark 0.9s ease-out infinite;
+}
+
+.header-frost__spark--2 {
+  left: -14px;
+  bottom: 16px;
+  width: 4px;
+  height: 4px;
+  animation-delay: -0.45s;
+}
+
+@keyframes m-santa-patrol {
+  0% {
+    left: -128px;
+    transform: scaleX(1);
+  }
+  45% {
+    left: calc(100% + 16px);
+    transform: scaleX(1);
+  }
+  48% {
+    left: calc(100% + 16px);
+    transform: scaleX(-1);
+  }
+  95% {
+    left: -128px;
+    transform: scaleX(-1);
+  }
+  98%, 100% {
+    left: -128px;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes m-santa-hop {
+  0%, 100% {
+    transform: translateY(0px) rotate(-2.5deg);
+  }
+  28% {
+    transform: translateY(-7px) rotate(4deg);
+  }
+  56% {
+    transform: translateY(-1px) rotate(-1.5deg);
+  }
+  80% {
+    transform: translateY(-5px) rotate(3deg);
+  }
+}
+
+@keyframes m-santa-spark {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.95;
+  }
+  100% {
+    transform: translate(-18px, -6px) scale(0.2);
+    opacity: 0;
+  }
+}
+
+.site-header__desktop-only {
+  display: inline-flex;
+  align-items: center;
+}
+
+.site-header__bar .site-brand {
+  border-radius: calc(var(--outer) - var(--pad));
+  padding-inline: var(--s-1) var(--s-2);
+}
+
+.site-header__bar .site-nav__link {
+  border-radius: var(--lg-radius-pill);
+  color: var(--lg-fg-secondary);
+  transition:
+    background-color var(--lg-dur) var(--lg-ease),
+    color var(--lg-dur) var(--lg-ease),
+    transform var(--lg-dur) var(--lg-ease);
+}
+
+.site-header__bar .site-nav__link:hover {
+  color: var(--lg-fg);
+  background: var(--lg-active-bg);
+}
+
+.site-header__bar .site-nav__link:active {
+  transform: scale(0.96);
+}
+
+.site-header__bar .site-nav__link[aria-current="page"] {
+  color: var(--lg-fg);
+  background: var(--lg-active-bg);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Header icon buttons inside unified glass capsule (NO nested backdrop-filter) */
+.site-header__bar .site-theme-toggle,
+.site-header__bar .site-audio-toggle {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: var(--lg-radius-pill);
+  background: transparent;
+  color: var(--lg-fg);
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition:
+    background-color var(--lg-dur) var(--lg-ease),
+    color var(--lg-dur) var(--lg-ease),
+    transform var(--lg-dur) var(--lg-ease);
+}
+
+.site-header__bar .site-theme-toggle:hover,
+.site-header__bar .site-audio-toggle:hover {
+  background: var(--lg-active-bg);
+}
+
+.site-header__bar .site-theme-toggle:active,
+.site-header__bar .site-audio-toggle:active {
+  transform: scale(0.94);
+}
+
+.site-header__bar .site-audio-toggle.is-playing {
+  color: var(--brand);
+  background: color-mix(in srgb, var(--brand) 12%, transparent);
+}
+
+.site-audio-toggle__wave-1 {
+  animation: m-audio-wave 1.5s ease-in-out infinite;
+}
+
+.site-audio-toggle__wave-2 {
+  animation: m-audio-wave 1.5s ease-in-out 0.35s infinite;
+}
+
+@keyframes m-audio-wave {
+  0%, 100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Liquid Glass Floating Mobile Bottom Tab Bar (spec §6.1, <= 640px only) */
+.mobile-tabbar {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .site-header__desktop-only {
+    display: none;
+  }
+
+  .site-header {
+    padding-top: var(--s-2);
+    padding-bottom: var(--s-1);
+  }
+
+  .site-header__bar {
+    --outer: 22px;
+    --pad: 5px;
+    min-height: 54px;
+    padding: var(--pad) 6px var(--pad) 8px;
+    gap: 4px 6px;
+  }
+
+  .site-header__bar .site-brand {
+    min-width: 0;
+    flex: 1 1 0;
+    gap: 6px;
+    padding-inline: 2px;
+    font-size: 0.85rem;
+  }
+
+  .site-header__bar .site-brand span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .site-header__bar .site-brand__mark {
+    width: 30px;
+    height: 30px;
+  }
+
+  .header-frost__santa-track {
+    animation-duration: 12s;
+  }
+
+  .header-frost__santa-img {
+    height: 36px;
+  }
+
+  .site-header__bar .site-header__actions {
+    gap: 2px;
+    flex-shrink: 0;
+  }
+
+  .site-header__bar .site-audio-toggle,
+  .site-header__bar .site-theme-toggle {
+    width: 40px;
+    height: 40px;
+  }
+
+  /* Make room for floating bottom tab bar at the end of the page */
+  .site-footer {
+    padding-bottom: calc(var(--s-12) + 84px);
+  }
+
+  .scroll-top.glass {
+    bottom: calc(82px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .mobile-tabbar {
+    --outer: 999px;
+    --pad: 5px;
+    position: fixed;
+    left: 50%;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+    transform: translateX(-50%);
+    z-index: 48;
+    width: min(360px, calc(100vw - 24px));
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2px;
+    padding: var(--pad);
+    contain: paint;
+    transition:
+      transform var(--lg-dur) var(--lg-ease),
+      padding var(--lg-dur) var(--lg-ease),
+      width var(--lg-dur) var(--lg-ease);
+  }
+
+  .mobile-tabbar[data-min="true"] {
+    width: min(264px, calc(100vw - 64px));
+    padding: 4px;
+    transform: translateX(-50%) scale(0.95);
+  }
+
+  .mobile-tabbar[data-min="true"] .mobile-tabbar__label {
+    display: none;
+  }
+
+  .mobile-tabbar__link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    min-height: 48px;
+    min-width: 44px;
+    padding: 6px 2px;
+    border-radius: var(--lg-radius-pill);
+    color: var(--lg-fg-secondary);
+    text-decoration: none;
+    font-size: 0.68rem;
+    font-weight: 500;
+    line-height: 1.15;
+    white-space: nowrap;
+    transition:
+      background-color var(--lg-dur) var(--lg-ease),
+      color var(--lg-dur) var(--lg-ease),
+      transform var(--lg-dur) var(--lg-ease);
+  }
+
+  .mobile-tabbar__link:active {
+    transform: scale(0.94);
+  }
+
+  .mobile-tabbar__link[aria-current="page"] {
+    color: var(--lg-fg);
+    background: var(--lg-active-bg);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .mobile-tabbar__link:hover {
+    text-decoration: none;
+  }
+}
+
+/* Liquid Glass effect for Club Rows (cleanly separates each club from the notebook grid) */
+.club-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+  border-top: 0;
+}
+
+.club-list__item {
+  border-bottom: 0;
+}
+
+.club-row {
+  position: relative;
+  margin-inline: 0;
+  padding: var(--s-4) var(--s-6);
+  border-radius: var(--lg-radius-md);
+  border: 1px solid color-mix(in srgb, var(--line) 85%, transparent);
+  background: color-mix(in srgb, var(--surface) 74%, transparent);
+  -webkit-backdrop-filter: blur(10px) saturate(165%);
+  backdrop-filter: blur(10px) saturate(165%);
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    0 6px 20px rgb(15 23 42 / 0.06);
+  transition:
+    background-color var(--lg-dur) var(--lg-ease),
+    border-color var(--lg-dur) var(--lg-ease),
+    transform var(--lg-dur) var(--lg-ease),
+    box-shadow var(--lg-dur) var(--lg-ease);
+}
+
+.club-row:hover {
+  transform: translateY(-2px);
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  border-color: color-mix(in srgb, var(--club-ink) 42%, var(--line));
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    0 12px 28px rgb(15 23 42 / 0.1),
+    0 0 0 1px color-mix(in srgb, var(--club-ink) 18%, transparent);
+}
+
+.club-row:active {
+  transform: scale(0.99);
+}
+
+html[data-theme="dark"] .club-row {
+  background: color-mix(in srgb, var(--surface) 68%, transparent);
+  border-color: color-mix(in srgb, var(--line) 90%, transparent);
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    0 8px 26px rgb(0 0 0 / 0.34);
+}
+
+html[data-theme="dark"] .club-row:hover {
+  background: color-mix(in srgb, var(--surface) 84%, transparent);
+  border-color: color-mix(in srgb, var(--club-led) 48%, var(--line));
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    0 14px 32px rgb(0 0 0 / 0.48),
+    0 0 22px color-mix(in srgb, var(--club-led) 16%, transparent);
+}
+
+@media (max-width: 720px) {
+  .club-row {
+    padding: var(--s-4);
+    border-radius: 16px;
+  }
+}
+
+/* Liquid Glass effect for Inputs, Buttons, Filter Chips, and Quiz Options */
+.search-box__input {
+  border-radius: var(--lg-radius-pill);
+  border: 1px solid color-mix(in srgb, var(--line) 75%, transparent);
+  background: var(--lg-bg);
+  -webkit-backdrop-filter: blur(12px) saturate(170%);
+  backdrop-filter: blur(12px) saturate(170%);
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    0 4px 16px rgb(15 23 42 / 0.05);
+  transition:
+    background-color var(--lg-dur) var(--lg-ease),
+    border-color var(--lg-dur) var(--lg-ease),
+    box-shadow var(--lg-dur) var(--lg-ease);
+}
+
+.search-box__input:hover {
+  border-color: color-mix(in srgb, var(--brand) 38%, var(--line));
+}
+
+.search-box__input:focus {
+  border-color: var(--brand);
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    0 0 0 3px color-mix(in srgb, var(--brand) 18%, transparent),
+    0 8px 22px rgb(15 23 42 / 0.08);
+}
+
+html[data-theme="dark"] .search-box__input {
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    0 6px 20px rgb(0 0 0 / 0.34);
+}
+
+.search-box.is-collapsed .search-box__icon {
+  color: var(--brand);
+}
+
+.search-box.is-collapsed .search-box__input {
+  border-color: color-mix(in srgb, var(--brand) 44%, var(--line));
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    0 0 0 4px color-mix(in srgb, var(--brand) 14%, transparent),
+    0 8px 22px rgb(15 23 42 / 0.12);
+}
+
+html[data-theme="dark"] .search-box.is-collapsed .search-box__input {
+  border-color: color-mix(in srgb, var(--brand) 58%, var(--line));
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    0 0 0 4px color-mix(in srgb, var(--brand) 22%, transparent),
+    0 0 24px color-mix(in srgb, var(--brand) 30%, transparent);
+}
+
+/* Frosted Winter Ice Effect on Search Input */
+.search-box--frost .search-box__input {
+  border-color: color-mix(in srgb, #7DD3FC 58%, var(--line));
+  background:
+    linear-gradient(
+      180deg,
+      rgb(224 242 254 / 0.56) 0%,
+      rgb(255 255 255 / 0.16) 44%,
+      transparent 100%
+    ),
+    var(--lg-bg);
+  box-shadow:
+    inset 0 2px 6px rgb(255 255 255 / 0.85),
+    inset 0 -1px 0 rgb(125 211 252 / 0.35),
+    0 6px 20px rgb(56 189 248 / 0.12);
+}
+
+html[data-theme="dark"] .search-box--frost .search-box__input {
+  border-color: color-mix(in srgb, #7DD3FC 42%, var(--line));
+  background:
+    linear-gradient(
+      180deg,
+      rgb(186 230 253 / 0.18) 0%,
+      rgb(56 189 248 / 0.05) 45%,
+      transparent 100%
+    ),
+    var(--lg-bg);
+  box-shadow:
+    inset 0 1px 6px rgb(186 230 253 / 0.28),
+    inset 0 -1px 0 rgb(56 189 248 / 0.2),
+    0 8px 24px rgb(0 0 0 / 0.38),
+    0 0 18px rgb(125 211 252 / 0.12);
+}
+
+.search-frost {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--lg-radius-pill);
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.search-frost__icicles {
+  position: absolute;
+  top: 0;
+  left: 8px;
+  right: 8px;
+  width: calc(100% - 16px);
+  height: 11px;
+  color: rgb(255 255 255 / 0.92);
+  filter: drop-shadow(0 2px 3px rgb(56 189 248 / 0.36));
+}
+
+html[data-theme="dark"] .search-frost__icicles {
+  color: rgb(224 242 254 / 0.62);
+  filter: drop-shadow(0 2px 6px rgb(125 211 252 / 0.55));
+}
+
+.search-frost__glint {
+  position: absolute;
+  top: 5px;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: radial-gradient(circle, #FFFFFF 0%, rgb(186 230 253 / 0.7) 55%, transparent 100%);
+  box-shadow: 0 0 8px rgb(125 211 252 / 0.85);
+  animation: m-frost-twinkle 4.2s ease-in-out infinite;
+}
+
+.search-frost__glint--left {
+  left: 16%;
+}
+
+.search-frost__glint--right {
+  right: 14%;
+  animation-delay: -2.1s;
+}
+
+/* Running Santa with Gift Sack on top of expanded Search Input + Mario Jump on Click */
+.search-santa-track {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: calc(100% - 7px);
+  height: 50px;
+  pointer-events: none;
+  z-index: 6;
+  animation: m-santa-appear 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.search-santa-mover {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 48px;
+  height: 48px;
+  will-change: left, transform;
+  animation: m-search-santa-patrol 11s linear infinite;
+}
+
+.search-santa-btn {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transform-origin: center bottom;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.search-santa-btn:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+  border-radius: 12px;
+}
+
+.search-santa-btn.is-jumping {
+  animation: m-santa-mario-jump 620ms cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+.search-santa__gait {
+  display: inline-flex;
+  transform-origin: center bottom;
+  animation: m-santa-run-bob 0.38s ease-in-out infinite;
+}
+
+.search-santa-btn.is-jumping .search-santa__gait {
+  animation: none;
+}
+
+.search-santa__svg {
+  display: block;
+  filter: drop-shadow(0 3px 4px rgb(15 23 42 / 0.24));
+}
+
+html[data-theme="dark"] .search-santa__svg {
+  filter:
+    drop-shadow(0 0 6px rgb(186 230 253 / 0.32))
+    drop-shadow(0 3px 5px rgb(0 0 0 / 0.55));
+}
+
+/* Running limb & gift sack motion */
+.search-santa__leg-front {
+  transform-origin: 37px 45px;
+  animation: m-santa-leg-a 0.38s ease-in-out infinite;
+}
+
+.search-santa__leg-back {
+  transform-origin: 32px 45px;
+  animation: m-santa-leg-b 0.38s ease-in-out infinite;
+}
+
+.search-santa__arm-front {
+  transform-origin: 38px 32px;
+  animation: m-santa-arm 0.38s ease-in-out infinite;
+}
+
+.search-santa__sack {
+  transform-origin: 26px 26px;
+  animation: m-santa-sack 0.38s ease-in-out infinite;
+}
+
+.search-santa__pom {
+  transform-origin: 23px 17px;
+  animation: m-santa-pom 0.38s ease-in-out infinite;
+}
+
+/* Iconic Mario jump pose: front fist punches skyward, legs tuck mid-air */
+.search-santa-btn.is-jumping .search-santa__arm-front {
+  animation: none;
+  transform: rotate(-112deg) translate(2px, -2px);
+}
+
+.search-santa-btn.is-jumping .search-santa__leg-front {
+  animation: none;
+  transform: rotate(-34deg) translateY(-2px);
+}
+
+.search-santa-btn.is-jumping .search-santa__leg-back {
+  animation: none;
+  transform: rotate(28deg);
+}
+
+/* Golden Mario star/coin pop above Santa on click */
+.search-santa__coin {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1rem;
+  font-weight: 800;
+  color: #FACC15;
+  text-shadow:
+    0 0 8px rgb(250 204 21 / 0.9),
+    0 2px 3px rgb(146 64 14 / 0.75);
+  pointer-events: none;
+  animation: m-santa-coin-pop 560ms ease-out forwards;
+}
+
+@keyframes m-santa-appear {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.75);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes m-search-santa-patrol {
+  0% {
+    left: 0;
+    transform: scaleX(1);
+  }
+  47% {
+    left: calc(100% - 48px);
+    transform: scaleX(1);
+  }
+  50% {
+    left: calc(100% - 48px);
+    transform: scaleX(-1);
+  }
+  97% {
+    left: 0;
+    transform: scaleX(-1);
+  }
+  100% {
+    left: 0;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes m-santa-run-bob {
+  0%, 100% {
+    transform: translateY(0) rotate(2deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(-2deg);
+  }
+}
+
+@keyframes m-santa-leg-a {
+  0%, 100% {
+    transform: rotate(-28deg);
+  }
+  50% {
+    transform: rotate(26deg);
+  }
+}
+
+@keyframes m-santa-leg-b {
+  0%, 100% {
+    transform: rotate(26deg);
+  }
+  50% {
+    transform: rotate(-28deg);
+  }
+}
+
+@keyframes m-santa-arm {
+  0%, 100% {
+    transform: rotate(18deg);
+  }
+  50% {
+    transform: rotate(-22deg);
+  }
+}
+
+@keyframes m-santa-sack {
+  0%, 100% {
+    transform: rotate(-5deg) translateY(0);
+  }
+  50% {
+    transform: rotate(4deg) translateY(-1.5px);
+  }
+}
+
+@keyframes m-santa-pom {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2.5px);
+  }
+}
+
+@keyframes m-santa-mario-jump {
+  0% {
+    transform: translateY(0) scale(1.08, 0.88);
+  }
+  28% {
+    transform: translateY(-44px) scale(0.95, 1.07);
+  }
+  48% {
+    transform: translateY(-50px) scale(1, 1.02);
+  }
+  82% {
+    transform: translateY(2px) scale(1.12, 0.86);
+  }
+  93% {
+    transform: translateY(-3px) scale(0.98, 1.03);
+  }
+  100% {
+    transform: translateY(0) scale(1, 1);
+  }
+}
+
+@keyframes m-santa-coin-pop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 6px) scale(0.5);
+  }
+  25% {
+    opacity: 1;
+    transform: translate(-50%, -18px) scale(1.25);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -34px) scale(0.9);
+  }
+}
+
+@media (max-width: 640px) {
+  .search-santa-mover {
+    width: 42px;
+    height: 42px;
+    animation-duration: 7.4s;
+  }
+
+  .search-santa-btn,
+  .search-santa__svg {
+    width: 42px;
+    height: 42px;
+  }
+
+  @keyframes m-search-santa-patrol {
+    0% {
+      left: 0;
+      transform: scaleX(1);
+    }
+    47% {
+      left: calc(100% - 42px);
+      transform: scaleX(1);
+    }
+    50% {
+      left: calc(100% - 42px);
+      transform: scaleX(-1);
+    }
+    97% {
+      left: 0;
+      transform: scaleX(-1);
+    }
+    100% {
+      left: 0;
+      transform: scaleX(1);
+    }
+  }
+}
+
+.btn--primary {
+  position: relative;
+  border-radius: var(--lg-radius-pill);
+  background: color-mix(in srgb, var(--club) 90%, transparent);
+  border-color: color-mix(in srgb, var(--club) 70%, white);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  backdrop-filter: blur(12px) saturate(180%);
+  box-shadow:
+    inset 1px 1px 0 rgb(255 255 255 / 0.36),
+    inset -1px -1px 0 rgb(0 0 0 / 0.18),
+    0 8px 22px color-mix(in srgb, var(--club) 28%, transparent);
+  transition:
+    background-color var(--lg-dur) var(--lg-ease),
+    border-color var(--lg-dur) var(--lg-ease),
+    transform var(--lg-dur) var(--lg-ease),
+    box-shadow var(--lg-dur) var(--lg-ease);
+}
+
+.btn--primary:hover {
+  transform: translateY(-1px);
+  background: color-mix(in srgb, var(--club) 96%, black);
+  box-shadow:
+    inset 1px 1px 0 rgb(255 255 255 / 0.44),
+    inset -1px -1px 0 rgb(0 0 0 / 0.22),
+    0 12px 26px color-mix(in srgb, var(--club) 36%, transparent);
+}
+
+.btn--secondary,
+.chip,
+.quiz-option,
+.filter-combobox__trigger {
+  border-radius: var(--lg-radius-pill);
+  border: 1px solid color-mix(in srgb, var(--line) 75%, transparent);
+  background: var(--lg-bg);
+  -webkit-backdrop-filter: blur(10px) saturate(170%);
+  backdrop-filter: blur(10px) saturate(170%);
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    0 4px 14px rgb(15 23 42 / 0.05);
+  transition:
+    background-color var(--lg-dur) var(--lg-ease),
+    border-color var(--lg-dur) var(--lg-ease),
+    color var(--lg-dur) var(--lg-ease),
+    transform var(--lg-dur) var(--lg-ease),
+    box-shadow var(--lg-dur) var(--lg-ease);
+}
+
+.filter-combobox__trigger {
+  border-radius: 16px;
+}
+
+.filter-combobox.is-open .filter-combobox__trigger {
+  border-color: color-mix(in srgb, var(--brand) 52%, var(--line));
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    0 0 0 3px color-mix(in srgb, var(--brand) 16%, transparent),
+    0 8px 22px rgb(15 23 42 / 0.1);
+}
+
+.filter-combobox__menu {
+  border: 1px solid color-mix(in srgb, var(--line) 85%, transparent);
+  background: color-mix(in srgb, var(--surface) 90%, transparent);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  backdrop-filter: blur(18px) saturate(180%);
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    0 18px 42px rgb(15 23 42 / 0.18);
+}
+
+html[data-theme="dark"] .filter-combobox__trigger {
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    0 6px 18px rgb(0 0 0 / 0.34);
+}
+
+html[data-theme="dark"] .filter-combobox__menu {
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    0 20px 48px rgb(0 0 0 / 0.56);
+}
+
+.quiz-option {
+  border-radius: var(--lg-radius-md);
+}
+
+.btn--secondary:hover,
+.chip:hover,
+.quiz-option:hover {
+  transform: translateY(-1px);
+  background: color-mix(in srgb, var(--surface) 78%, var(--wash));
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    0 8px 20px rgb(15 23 42 / 0.09);
+}
+
+html[data-theme="dark"] .btn--secondary,
+html[data-theme="dark"] .chip,
+html[data-theme="dark"] .quiz-option {
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    0 6px 18px rgb(0 0 0 / 0.32);
+}
+
+.chip[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+  box-shadow:
+    inset 1px 1px 0 rgb(255 255 255 / 0.24),
+    0 6px 16px rgb(15 23 42 / 0.16);
+}
+
+.btn--primary:active,
+.btn--secondary:active,
+.btn--feedback:active,
+.chip:active,
+.quiz-option:active {
+  transform: scale(0.96);
+}
+
+/* High-contrast warm Amber Feedback/Report button (adapts to Light & Dark mode) */
+.btn--feedback {
+  border-radius: var(--lg-radius-pill);
+  background: color-mix(in srgb, #B45309 92%, transparent);
+  border: 1px solid color-mix(in srgb, #F59E0B 55%, #B45309);
+  color: #FFFFFF;
+  font-weight: 600;
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  backdrop-filter: blur(12px) saturate(180%);
+  box-shadow:
+    inset 1px 1px 0 rgb(255 255 255 / 0.36),
+    inset -1px -1px 0 rgb(0 0 0 / 0.18),
+    0 8px 20px rgb(180 83 9 / 0.28);
+  transition:
+    background-color var(--lg-dur) var(--lg-ease),
+    border-color var(--lg-dur) var(--lg-ease),
+    transform var(--lg-dur) var(--lg-ease),
+    box-shadow var(--lg-dur) var(--lg-ease);
+}
+
+.btn--feedback:hover {
+  transform: translateY(-1px);
+  background: #92400E;
+  color: #FFFFFF;
+  box-shadow:
+    inset 1px 1px 0 rgb(255 255 255 / 0.42),
+    0 10px 24px rgb(180 83 9 / 0.36);
+}
+
+html[data-theme="dark"] .btn--feedback {
+  background: color-mix(in srgb, #F59E0B 92%, transparent);
+  border-color: rgb(254 243 199 / 0.55);
+  color: #0F172A;
+  box-shadow:
+    inset 1px 1px 0 rgb(255 255 255 / 0.52),
+    inset -1px -1px 0 rgb(120 53 15 / 0.25),
+    0 8px 24px rgb(245 158 11 / 0.34);
+}
+
+html[data-theme="dark"] .btn--feedback:hover {
+  background: #FBBF24;
+  color: #0F172A;
+  box-shadow:
+    inset 1px 1px 0 rgb(255 255 255 / 0.65),
+    0 12px 28px rgb(245 158 11 / 0.48);
+}
+
+/* Playful "Click Click" attention effect on Club Registration CTA */
+.btn--register-cta {
+  position: relative;
+  isolation: isolate;
+  animation: m-cta-click-click 2.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.btn--register-cta::after {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  border: 2px solid var(--club-led);
+  pointer-events: none;
+  opacity: 0;
+  animation: m-cta-ripple 2.8s ease-out infinite;
+}
+
+.btn--register-cta__sheen {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.btn--register-cta__sheen::before {
+  content: "";
+  position: absolute;
+  top: -20%;
+  left: -45%;
+  width: 38%;
+  height: 140%;
+  background: linear-gradient(
+    110deg,
+    transparent 0%,
+    rgb(255 255 255 / 0.42) 50%,
+    transparent 100%
+  );
+  transform: skewX(-20deg);
+  animation: m-cta-sheen 2.8s ease-in-out infinite;
+}
+
+.btn--register-cta__arrow {
+  display: inline-block;
+  animation: m-cta-arrow 2.8s ease-in-out infinite;
+}
+
+/* Synchronized Mouse Cursor (Desktop) / Pointing Hand (Mobile) Click-Click Indicator */
+.btn--register-cta__pointer {
+  position: absolute;
+  right: -12px;
+  bottom: -14px;
+  width: 28px;
+  height: 28px;
+  pointer-events: none;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  animation: m-cta-pointer-click 2.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.btn--register-cta__tap-dot {
+  position: absolute;
+  top: 1px;
+  left: 2px;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 0 8px var(--club-led);
+  opacity: 0;
+  animation: m-cta-tap-dot 2.8s ease-out infinite;
+}
+
+.btn--register-cta__icon {
+  display: block;
+  filter: drop-shadow(0 3px 5px rgb(15 23 42 / 0.38));
+}
+
+.btn--register-cta__icon--mouse {
+  display: block;
+}
+
+.btn--register-cta__icon--hand {
+  display: none;
+}
+
+@media (max-width: 720px), (hover: none) and (pointer: coarse) {
+  .btn--register-cta__pointer {
+    right: -10px;
+    bottom: -16px;
+  }
+
+  .btn--register-cta__tap-dot {
+    top: -1px;
+    left: 7px;
+  }
+
+  .btn--register-cta__icon--mouse {
+    display: none;
+  }
+
+  .btn--register-cta__icon--hand {
+    display: block;
+  }
+}
+
+.btn--register-cta:hover,
+.btn--register-cta:focus-visible {
+  animation-play-state: paused;
+}
+
+.btn--register-cta:hover::after,
+.btn--register-cta:hover .btn--register-cta__arrow,
+.btn--register-cta:hover .btn--register-cta__pointer,
+.btn--register-cta:hover .btn--register-cta__tap-dot {
+  animation-play-state: paused;
+}
+
+@keyframes m-cta-pointer-click {
+  0%, 44%, 100% {
+    transform: translate(4px, 4px) scale(1) rotate(0deg);
+  }
+  8% {
+    transform: translate(-2px, -3px) scale(0.84) rotate(-8deg);
+  }
+  15% {
+    transform: translate(3px, 2px) scale(1.04) rotate(2deg);
+  }
+  23% {
+    transform: translate(-2px, -3px) scale(0.84) rotate(-8deg);
+  }
+  31% {
+    transform: translate(3px, 2px) scale(1.02) rotate(0deg);
+  }
+}
+
+@keyframes m-cta-tap-dot {
+  0%, 100% {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+  8% {
+    transform: scale(0.5);
+    opacity: 0.95;
+  }
+  18% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+  23% {
+    transform: scale(0.5);
+    opacity: 0.9;
+  }
+  35% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+  38% {
+    opacity: 0;
+  }
+}
+
+@keyframes m-cta-click-click {
+  0%, 44%, 100% {
+    transform: scale(1);
+  }
+  8% {
+    transform: scale(0.94);
+  }
+  15% {
+    transform: scale(1.04);
+  }
+  23% {
+    transform: scale(0.95);
+  }
+  31% {
+    transform: scale(1.03);
+  }
+}
+
+@keyframes m-cta-ripple {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0;
+  }
+  8% {
+    transform: scale(1);
+    opacity: 0.78;
+  }
+  20% {
+    transform: scale(1.16, 1.38);
+    opacity: 0;
+  }
+  23% {
+    transform: scale(1);
+    opacity: 0.68;
+  }
+  38% {
+    transform: scale(1.18, 1.44);
+    opacity: 0;
+  }
+  40% {
+    opacity: 0;
+  }
+}
+
+@keyframes m-cta-sheen {
+  0%, 42%, 100% {
+    left: -45%;
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  36% {
+    left: 125%;
+    opacity: 0;
+  }
+}
+
+@keyframes m-cta-arrow {
+  0%, 44%, 100% {
+    transform: translateX(0);
+  }
+  14%, 30% {
+    transform: translateX(5px);
+  }
+  22% {
+    transform: translateX(1px);
+  }
+}
+
+.scroll-top.glass {
+  position: fixed;
+  border: 0;
+  background: var(--lg-bg);
+  color: var(--lg-fg);
+}
+
+.scroll-top.glass:hover {
+  transform: translateY(-2px);
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.scroll-top.glass:active {
+  transform: scale(0.94);
+}
+
+/* Mandatory Accessibility & Fallback Matrix (spec §8 & §12) */
+@media (prefers-reduced-transparency: reduce) {
+  :root {
+    --lg-level: 1;
+  }
+
+  .glass,
+  .club-row,
+  .search-box__input,
+  .btn--primary,
+  .btn--secondary,
+  .chip,
+  .quiz-option,
+  .filter-combobox__trigger,
+  .filter-combobox__menu {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+
+  .glass,
+  .club-row,
+  .search-box__input,
+  .btn--secondary,
+  .chip,
+  .quiz-option,
+  .filter-combobox__trigger,
+  .filter-combobox__menu {
+    background: var(--surface);
+    box-shadow: 0 0 0 1px var(--line);
+  }
+
+  .glass::before {
+    display: none;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .glass {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    background: Canvas;
+    color: CanvasText;
+    box-shadow: 0 0 0 2px CanvasText;
+  }
+
+  .glass::before {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glass,
+  .club-row,
+  .search-box,
+  .search-box__icon,
+  .chip__icon,
+  .filter-combobox__trigger,
+  .filter-combobox__chevron,
+  .filter-combobox__menu,
+  .site-audio-toggle__wave-1,
+  .site-audio-toggle__wave-2,
+  .search-frost__glint,
+  .search-santa-track,
+  .search-santa-mover,
+  .search-santa__gait,
+  .search-santa__leg-front,
+  .search-santa__leg-back,
+  .search-santa__arm-front,
+  .search-santa__sack,
+  .search-santa__pom,
+  .site-header__bar .site-nav__link,
+  .mobile-tabbar,
+  .mobile-tabbar__link,
+  .btn--primary,
+  .btn--secondary,
+  .glass-preset-btn,
+  .header-frost__flake,
+  .header-frost__crystal,
+  .header-frost__santa-track,
+  .header-frost__santa-hop,
+  .header-frost__spark,
+  .btn--register-cta,
+  .btn--register-cta::after,
+  .btn--register-cta__sheen::before,
+  .btn--register-cta__arrow,
+  .btn--register-cta__pointer,
+  .btn--register-cta__tap-dot {
+    transition: none !important;
+    animation: none !important;
+    transform: none !important;
+  }
+
+  .header-frost__santa-track {
+    left: 44%;
+  }
+}
+
+@media (forced-colors: active) {
+  .glass {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    border: 1px solid CanvasText;
+    box-shadow: none;
+  }
+
+  .glass::before {
+    display: none;
+  }
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass {
+    background: color-mix(in srgb, var(--surface) 94%, transparent);
+    box-shadow: 0 0 0 1px var(--line), var(--lg-shadow);
+  }
+}

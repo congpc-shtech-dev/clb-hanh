@@ -1,10 +1,18 @@
 {
   "slug": "clb-lich-su-van-hoa",
   "name": "CLB Lịch sử – Văn hóa",
+  "image": "/clubs/clb-lich-su-van-hoa.webp",
   "tagline": "Gặp gỡ người thích lịch sử, di sản và văn hóa truyền thống.",
   "about": "CLB tạo không gian trao đổi cởi mở về lịch sử Việt Nam, di sản miền Trung và các giá trị văn hóa đương đại. Thành viên cùng tổ chức tọa đàm, đố vui kiến thức và tìm hiểu thực tế tại bảo tàng, di tích trên địa bàn.",
-  "category": ["hoc-thuat"],
-  "tags": ["hoc-hoi", "phat-trien-chuyen-mon", "nhom", "ca-nhan"],
+  "category": [
+    "hoc-thuat"
+  ],
+  "tags": [
+    "hoc-hoi",
+    "phat-trien-chuyen-mon",
+    "nhom",
+    "ca-nhan"
+  ],
   "color": "#9A4D08",
   "beginnerFriendly": true,
   "timeCommitment": "it",
@@ -21,9 +29,15 @@
     "Sổ tay hoặc thiết bị ghi chú nếu cần"
   ],
   "activities": [
-    { "title": "Sinh hoạt chuyên đề lịch sử và văn hóa vùng miền" },
-    { "title": "Tham quan bảo tàng, di tích lịch sử tại Đà Nẵng" },
-    { "title": "Cuộc thi tìm hiểu kiến thức lịch sử dành cho sinh viên" }
+    {
+      "title": "Sinh hoạt chuyên đề lịch sử và văn hóa vùng miền"
+    },
+    {
+      "title": "Tham quan bảo tàng, di tích lịch sử tại Đà Nẵng"
+    },
+    {
+      "title": "Cuộc thi tìm hiểu kiến thức lịch sử dành cho sinh viên"
+    }
   ],
   "faq": [
     {
@@ -40,6 +54,10 @@
     "url": "https://www.facebook.com/CLBLichsuvanhoa2018",
     "note": "Nhắn tin cho Fanpage để biết lịch buổi sinh hoạt mở gần nhất."
   },
-  "related": ["clb-van-hoc-ued", "clb-du-lich", "clb-sach-va-tuoi-tre-ued"],
+  "related": [
+    "clb-van-hoc-ued",
+    "clb-du-lich",
+    "clb-sach-va-tuoi-tre-ued"
+  ],
   "updatedAt": "2026-03-18"
 }
