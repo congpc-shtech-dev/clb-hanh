@@ -14,7 +14,7 @@ import "@/styles/liquid-glass.css";
 
 const beVietnamPro = Be_Vietnam_Pro({
   subsets: ["vietnamese", "latin"],
-  weight: ["400", "500", "600", "700", "800"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
   variable: "--font-be-vietnam",
   preload: true,
@@ -63,6 +63,7 @@ export default function RootLayout({
   return (
     <html lang="vi" data-theme="dark" className={beVietnamPro.variable} suppressHydrationWarning>
       <head>
+        <link rel="preload" as="image" href="/logo-ued.webp" type="image/webp" />
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       </head>
       <body>

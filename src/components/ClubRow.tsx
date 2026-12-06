@@ -1,11 +1,10 @@
 import type { CSSProperties } from "react";
 import Link from "next/link";
-import type { Club } from "@/lib/club-schema";
+import type { ClubSummary } from "@/lib/clubs";
 import { CATEGORY_LABELS } from "@/lib/site";
-import { renderClubMotion } from "./motion";
 
 interface ClubRowProps {
-  club: Club;
+  club: ClubSummary;
   matchReason?: string;
   priority?: boolean;
 }
@@ -34,10 +33,7 @@ export function ClubRow({ club, matchReason, priority = false }: ClubRowProps) {
               decoding="async"
             />
           ) : (
-            renderClubMotion(club.slug, {
-              className: "motion is-static",
-              decorative: true,
-            })
+            <span className="badge badge--club">{club.name.slice(0, 2).toUpperCase()}</span>
           )}
         </div>
 

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Quiz } from "@/components/Quiz";
-import { getAllClubs } from "@/lib/clubs";
+import { getClubQuizItems } from "@/lib/clubs";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 };
 
 export default function QuizPage() {
-  const clubs = getAllClubs();
+  const clubs = getClubQuizItems();
 
   return (
     <main id="main-content">

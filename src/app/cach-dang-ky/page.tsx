@@ -45,7 +45,7 @@ export default function HowToRegisterPage() {
 
       <section className="section" aria-label="Kênh đăng ký và lưu ý an toàn">
         <div className="container two-col two-col--wide">
-          <div className="detail-section">
+          <div className="detail-section glass-card">
             <h2 id="channels-title">Các loại kênh đăng ký chính thức</h2>
             <ul className="plain-list">
               <li>
@@ -66,7 +66,7 @@ export default function HowToRegisterPage() {
             </ul>
           </div>
 
-          <div className="detail-section">
+          <div className="detail-section glass-card">
             <h2 id="safety-title">Lưu ý an toàn cho sinh viên mới</h2>
             <ul className="plain-list">
               <li>

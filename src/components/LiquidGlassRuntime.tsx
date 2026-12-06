@@ -39,22 +39,40 @@ export function LiquidGlassRuntime() {
       // Ignore environment inspection errors
     }
 
-    // 3. Pointer-reactive specular highlight across .glass controls (spec §10)
+    // 3. rAF-throttled pointer-reactive specular highlight across .glass controls (zero layout thrash)
     const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)");
-    function handlePointerMove(event: PointerEvent) {
-      if (prefersReduced.matches) return;
-      const target = (event.target as HTMLElement | null)?.closest?.(".glass") as HTMLElement | null;
+    let rafId = 0;
+    let pendingTarget: HTMLElement | null = null;
+    let pendingX = 0;
+    let pendingY = 0;
+
+    function flushPointer() {
+      rafId = 0;
+      const target = pendingTarget;
       if (!target) return;
       const rect = target.getBoundingClientRect();
       if (rect.width <= 0 || rect.height <= 0) return;
-      const mx = (((event.clientX - rect.left) / rect.width) * 100).toFixed(1);
-      const my = (((event.clientY - rect.top) / rect.height) * 100).toFixed(1);
+      const mx = (((pendingX - rect.left) / rect.width) * 100).toFixed(1);
+      const my = (((pendingY - rect.top) / rect.height) * 100).toFixed(1);
       target.style.setProperty("--mx", `${mx}%`);
       target.style.setProperty("--my", `${my}%`);
     }
 
+    function handlePointerMove(event: PointerEvent) {
+      if (prefersReduced.matches) return;
+      const target = (event.target as HTMLElement | null)?.closest?.(".glass") as HTMLElement | null;
+      if (!target) return;
+      pendingTarget = target;
+      pendingX = event.clientX;
+      pendingY = event.clientY;
+      if (!rafId) {
+        rafId = window.requestAnimationFrame(flushPointer);
+      }
+    }
+
     document.addEventListener("pointermove", handlePointerMove, { passive: true });
     return () => {
+      if (rafId) window.cancelAnimationFrame(rafId);
       document.removeEventListener("pointermove", handlePointerMove);
     };
   }, []);

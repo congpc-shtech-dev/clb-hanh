@@ -616,6 +616,13 @@ html[data-theme="dark"] .header-frost__santa-img {
 
 .club-list__item {
   border-bottom: 0;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 108px;
+}
+
+.site-footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 480px;
 }
 
 .club-row {
@@ -675,6 +682,93 @@ html[data-theme="dark"] .club-row:hover {
 @media (max-width: 720px) {
   .club-row {
     padding: var(--s-4);
+    border-radius: 16px;
+  }
+}
+
+/* Liquid Glass Content Cards (Register steps, Info cards, Official contact cards) */
+.steps-grid {
+  gap: var(--s-6);
+}
+
+.two-col--wide,
+.contact-grid {
+  gap: var(--s-6);
+}
+
+.glass-card,
+.step-item,
+.contact-block {
+  position: relative;
+  padding: var(--s-6);
+  border-radius: var(--lg-radius-md);
+  border: 1px solid color-mix(in srgb, var(--line) 86%, transparent);
+  background: color-mix(in srgb, var(--surface) 76%, transparent);
+  -webkit-backdrop-filter: blur(12px) saturate(165%);
+  backdrop-filter: blur(12px) saturate(165%);
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    0 6px 22px rgb(15 23 42 / 0.06);
+  transition:
+    background-color var(--lg-dur) var(--lg-ease),
+    border-color var(--lg-dur) var(--lg-ease),
+    transform var(--lg-dur) var(--lg-ease),
+    box-shadow var(--lg-dur) var(--lg-ease);
+}
+
+.glass-card:hover,
+.step-item:hover,
+.contact-block:hover {
+  transform: translateY(-2px);
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  border-color: color-mix(in srgb, var(--brand) 38%, var(--line));
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    0 12px 28px rgb(15 23 42 / 0.1);
+}
+
+html[data-theme="dark"] .glass-card,
+html[data-theme="dark"] .step-item,
+html[data-theme="dark"] .contact-block {
+  background: color-mix(in srgb, var(--surface) 70%, transparent);
+  border-color: color-mix(in srgb, var(--line) 92%, transparent);
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    0 8px 26px rgb(0 0 0 / 0.36);
+}
+
+html[data-theme="dark"] .glass-card:hover,
+html[data-theme="dark"] .step-item:hover,
+html[data-theme="dark"] .contact-block:hover {
+  background: color-mix(in srgb, var(--surface) 84%, transparent);
+  border-color: color-mix(in srgb, var(--brand) 48%, var(--line));
+  box-shadow:
+    inset 1px 1px 0 var(--lg-edge-light),
+    inset -1px -1px 0 var(--lg-edge-dark),
+    0 14px 32px rgb(0 0 0 / 0.48),
+    0 0 22px color-mix(in srgb, var(--brand) 14%, transparent);
+}
+
+.step-item {
+  border-top: 1px solid color-mix(in srgb, var(--line) 86%, transparent);
+}
+
+html[data-theme="dark"] .step-item {
+  border-top-color: color-mix(in srgb, var(--line) 92%, transparent);
+}
+
+.contact-block {
+  padding-top: var(--s-6);
+}
+
+@media (max-width: 720px) {
+  .glass-card,
+  .step-item,
+  .contact-block {
+    padding: 1.25rem;
     border-radius: 16px;
   }
 }
@@ -1538,6 +1632,9 @@ html[data-theme="dark"] .btn--feedback:hover {
 
   .glass,
   .club-row,
+  .glass-card,
+  .step-item,
+  .contact-block,
   .search-box__input,
   .btn--primary,
   .btn--secondary,
@@ -1551,6 +1648,9 @@ html[data-theme="dark"] .btn--feedback:hover {
 
   .glass,
   .club-row,
+  .glass-card,
+  .step-item,
+  .contact-block,
   .search-box__input,
   .btn--secondary,
   .chip,
@@ -1583,6 +1683,9 @@ html[data-theme="dark"] .btn--feedback:hover {
 @media (prefers-reduced-motion: reduce) {
   .glass,
   .club-row,
+  .glass-card,
+  .step-item,
+  .contact-block,
   .search-box,
   .search-box__icon,
   .chip__icon,

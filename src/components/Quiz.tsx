@@ -2,11 +2,11 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import type { Club } from "@/lib/club-schema";
+import type { ClubQuizItem } from "@/lib/clubs";
 import { ClubRow } from "./ClubRow";
 
 interface QuizProps {
-  clubs: Club[];
+  clubs: ClubQuizItem[];
 }
 
 interface QuizOption {

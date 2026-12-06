@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SearchFilter } from "@/components/SearchFilter";
-import { getAllClubs } from "@/lib/clubs";
+import { getClubSummaries } from "@/lib/clubs";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 };
 
 export default function ClubsDirectoryPage() {
-  const clubs = getAllClubs();
+  const clubs = getClubSummaries();
 
   return (
     <main id="main-content">

@@ -2,6 +2,25 @@ import fs from "node:fs";
 import path from "node:path";
 import { clubSchema, type Club } from "./club-schema";
 
+export type ClubSummary = Pick<
+  Club,
+  "slug" | "name" | "image" | "tagline" | "color" | "category" | "tags" | "isNew"
+>;
+
+export type ClubQuizItem = Pick<
+  Club,
+  | "slug"
+  | "name"
+  | "image"
+  | "tagline"
+  | "color"
+  | "category"
+  | "tags"
+  | "isNew"
+  | "timeCommitment"
+  | "beginnerFriendly"
+>;
+
 const CLUBS_DIR = path.join(process.cwd(), "src", "content", "clubs");
 
 let cachedClubs: Club[] | null = null;
@@ -51,6 +70,34 @@ export function getAllClubs(): Club[] {
 
 export function getClubBySlug(slug: string): Club | undefined {
   return getAllClubs().find((club) => club.slug === slug);
+}
+
+export function getClubSummaries(): ClubSummary[] {
+  return getAllClubs().map((club) => ({
+    slug: club.slug,
+    name: club.name,
+    image: club.image,
+    tagline: club.tagline,
+    color: club.color,
+    category: club.category,
+    tags: club.tags,
+    isNew: club.isNew,
+  }));
+}
+
+export function getClubQuizItems(): ClubQuizItem[] {
+  return getAllClubs().map((club) => ({
+    slug: club.slug,
+    name: club.name,
+    image: club.image,
+    tagline: club.tagline,
+    color: club.color,
+    category: club.category,
+    tags: club.tags,
+    isNew: club.isNew,
+    timeCommitment: club.timeCommitment,
+    beginnerFriendly: club.beginnerFriendly,
+  }));
 }
 
 export function getRelatedClubs(club: Club): Club[] {

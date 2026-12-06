@@ -41,6 +41,8 @@ export function AudioToggle() {
       }
     };
 
+    let deferTimer: ReturnType<typeof setTimeout> | undefined;
+
     if (saved !== "off") {
       const startAudio = () => {
         audio.volume = DEFAULT_VOLUME;
@@ -48,8 +50,8 @@ export function AudioToggle() {
         return audio.play();
       };
 
-      startAudio().catch(() => {
-        // Browser autoplay policy blocked unmuted audio until first user gesture
+      const attachGestureUnlock = () => {
+        if (cleanupUnlockRef.current) return;
         const unlockOnGesture = (event: Event) => {
           const target = event.target;
           if (target instanceof Element && target.closest(".site-audio-toggle")) {
@@ -77,10 +79,24 @@ export function AudioToggle() {
           window.removeEventListener("keydown", unlockOnGesture);
           window.removeEventListener("touchstart", unlockOnGesture);
         };
-      });
+      };
+
+      // Defer MP3 fetch until after critical initial FCP/LCP paint, while unlocking immediately on early tap
+      attachGestureUnlock();
+      deferTimer = setTimeout(() => {
+        if (getStoredPreference() === "off" || !audio.paused) return;
+        startAudio()
+          .then(() => {
+            detachUnlock();
+          })
+          .catch(() => {
+            // Browser autoplay gate remains handled by gesture listener
+          });
+      }, 450);
     }
 
     return () => {
+      if (deferTimer) clearTimeout(deferTimer);
       detachUnlock();
       audio.removeEventListener("play", handlePlay);
       audio.removeEventListener("pause", handlePause);
@@ -120,7 +136,7 @@ export function AudioToggle() {
 
   return (
     <>
-      <audio ref={audioRef} src={AUDIO_SRC} loop preload="auto" aria-hidden="true" />
+      <audio ref={audioRef} src={AUDIO_SRC} loop preload="none" aria-hidden="true" />
       <button
         type="button"
         onClick={toggleAudio}

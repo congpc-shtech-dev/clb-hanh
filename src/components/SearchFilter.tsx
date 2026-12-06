@@ -3,14 +3,14 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import type { Club } from "@/lib/club-schema";
+import type { ClubSummary } from "@/lib/clubs";
 import { CATEGORY_LABELS, CATEGORY_LIST, type CategorySlug } from "@/lib/site";
 import { fold } from "@/lib/text";
 import { ClubRow } from "./ClubRow";
 import { SearchSanta } from "./SearchSanta";
 
 interface SearchFilterProps {
-  clubs: Club[];
+  clubs: ClubSummary[];
   pageSize?: number;
 }
 
