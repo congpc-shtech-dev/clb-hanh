@@ -23,7 +23,7 @@ export default function HomePage() {
     <main id="main-content">
       <section className="hero">
         <div className="container">
-          <HeroTypedTitle text={"TÌM CÂU LẠC BỘ, ĐỘI NHÓM\nPHÙ HỢP VỚI BẠN"} />
+          <HeroTypedTitle text={"TÌM CÂU\u00A0LẠC\u00A0BỘ, ĐỘI\u00A0NHÓM\nPHÙ HỢP VỚI BẠN"} />
           <p className="hero__lead">
             Xem thông tin, điều kiện và kênh đăng ký chính thức của {clubs.length} CLB, đội,
             nhóm tại Trường Đại học Sư phạm – Đại học Đà Nẵng ở một nơi.

@@ -232,7 +232,19 @@
   text-transform: uppercase;
   letter-spacing: -0.015em;
   line-height: 1.24;
-  font-size: clamp(1.18rem, 5.3vw, 3.15rem);
+  font-size: clamp(1.75rem, 1.38rem + 2.2vw, 3.15rem);
+}
+
+.hero-phrase {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .hero__title--upper {
+    font-size: clamp(1.65rem, 4.8vw + 0.65rem, 2.25rem);
+    line-height: 1.22;
+  }
 }
 
 .hero-typed {
@@ -1383,10 +1395,10 @@ html[data-theme="dark"] .chip[aria-pressed="true"] .chip__icon {
   gap: var(--s-12);
 }
 
-@media (min-width: 901px) and (max-width: 1080px) {
+@media (min-width: 901px) and (max-width: 1120px) {
   .page-split--quiz {
-    grid-template-columns: minmax(0, 0.68fr) minmax(0, 1.32fr);
-    gap: var(--s-8);
+    grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+    gap: var(--s-6);
   }
 
   .page-split--hero {

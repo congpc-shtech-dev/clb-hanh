@@ -27,7 +27,10 @@ export default function QuizPage() {
         <div className="container">
           <div className="page-split page-split--quiz">
             <div className="page-split__intro">
-              <h1 className="hero__title">Gợi ý CLB trong 1 phút.</h1>
+              <h1 className="hero__title hero__title--upper">
+                <span className="hero-phrase">GỢI Ý CLB</span>{" "}
+                <span className="hero-phrase">TRONG 1 PHÚT</span>
+              </h1>
               <p className="hero__lead">
                 Trả lời 6 câu hỏi nhanh về lĩnh vực, kỹ năng và lịch học để xem nhóm lĩnh vực phù
                 hợp cùng top 3 CLB dành cho bạn.

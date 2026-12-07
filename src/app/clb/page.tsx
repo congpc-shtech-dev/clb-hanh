@@ -27,7 +27,10 @@ export default function ClubsDirectoryPage() {
     <main id="main-content">
       <section className="hero hero--compact">
         <div className="container">
-          <h1 className="hero__title">Tất cả câu lạc bộ & đội nhóm.</h1>
+          <h1 className="hero__title hero__title--upper">
+            <span className="hero-phrase">TẤT CẢ CÂU LẠC BỘ</span>{" "}
+            <span className="hero-phrase">&amp; ĐỘI NHÓM</span>
+          </h1>
           <p className="hero__lead">
             Hiện có {clubs.length} CLB, đội, nhóm đang được tổng hợp từ nguồn chính thức của
             trường. Chưa biết bắt đầu từ đâu?{" "}

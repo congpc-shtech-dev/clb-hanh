@@ -23,8 +23,9 @@ export default function HowToRegisterPage() {
       <section className="hero hero--compact">
         <div className="container">
           <div className="page-split page-split--hero">
-            <h1 className="hero__title" style={{ marginBottom: 0 }}>
-              Cách đăng ký tham gia CLB.
+            <h1 className="hero__title hero__title--upper" style={{ marginBottom: 0 }}>
+              <span className="hero-phrase">CÁCH ĐĂNG KÝ</span>{" "}
+              <span className="hero-phrase">THAM GIA CLB</span>
             </h1>
             <p className="hero__lead" style={{ marginBottom: 0 }}>
               Mỗi câu lạc bộ tự tổ chức đợt tuyển thành viên và quản lý kênh đăng ký riêng.
