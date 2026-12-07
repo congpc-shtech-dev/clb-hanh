@@ -20,9 +20,11 @@ next-env.d.ts
 .DS_Store
 Thumbs.db
 
-# Markdown docs (chỉ giữ lại README.md gốc)
+# Markdown docs (chỉ giữ lại README.md gốc và bộ prompts/)
 *.md
 !/README.md
+!/prompts/
+!/prompts/*.md
 
 # Local raw source media & agent tooling (production uses public/ & src/assets/og-clubs/)
 .agents/
