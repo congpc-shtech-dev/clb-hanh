@@ -18,10 +18,10 @@
   "beginnerFriendly": true,
   "isNew": true,
   "timeCommitment": "it",
-  "schedule": "Theo lịch thông báo trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "schedule": "Thứ 4 · 18h30 · Hàng tuần",
+  "location": "Phòng 304 – tòa B3",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Yêu thích khoa học tự nhiên, không yêu cầu thành tích trước đó.",
+  "requirements": "Là mái nhà của những sinh viên yêu thích giáo dục – khoa học – sáng tạo, nơi tuổi trẻ được thỏa sức trải nghiệm, gắn kết và tỏa sáng.",
   "suitableFor": [
     "Bạn thích tìm hiểu nguyên lý tự nhiên và làm thí nghiệm minh họa",
     "Bạn muốn trao đổi tài liệu, kinh nghiệm học tập các môn khoa học"
@@ -32,13 +32,24 @@
   ],
   "activities": [
     {
-      "title": "Sinh hoạt học thuật và trao đổi phương pháp học môn khoa học"
+      "title": "HÀNH TRÌNH 02 THÁNG CÙNG LỚP HỌC \"CHẠM ĐẾN TRI THỨC\" NĂM 2026",
+      "note": "Ngày 9.10, Đội ngũ dạy học Lớp học \"Chạm đến tri thức\" đã bắt đầu mở chuỗi ngày dạy học từ thiện cho các em học sinh tại Làng Hy Vọng - Trung tâm Nuôi dạy trẻ em khó khăn thành phố Đà Nẵng."
     },
     {
-      "title": "Thực hành các mô hình, thí nghiệm trực quan gần gũi"
+      "title": "Tập huấn kĩ thuật trình bày bảng",
+      "note": "Ngày 18.11, NSC đã tích cực và truyền lại sự đam mê và kinh nghiệm trong kĩ thuật trình bày bảng đến với các thành viên CLB. Các bạn, không nằm ngoài dự đoán, đã tỏ ra vẻ ngạc nhiên, tò mò và e ngại trong quá trình theo dõi và lên bảng trực tiếp thực hành. Tuy nhiên, NSC vẫn cổ vũ và gửi lời khen khích lệ tinh thần đến các cá nhân đã cố gắng tiếp thu và chỉnh sửa."
     },
     {
-      "title": "Kết nối sinh viên các khối ngành Khoa học Tự nhiên"
+      "title": "TUYỂN THÀNH VIÊN NSC - CLB KHOA HỌC TỰ NHIÊN NĂM HỌC 2026 - 2027",
+      "note": "Vậy là buổi phỏng vấn tuyển thành viên NSC - CLB Khoa học Tự nhiên đã chính thức khép lại! Sáng ngày 6.9 vừa qua, căn phòng phỏng vấn đã bùng nổ năng lượng nhờ sự xuất hiện của các bạn sinh viên thế hệ mới vô cùng tài năng và đầy nhiệt huyết."
+    },
+    {
+      "title": "LỚP HỌC STEM NSC: KHI KHOA HỌC KHƠI NGUỒN ƯỚC MƠ NƠI ĐẠI NGÀN",
+      "note": "Ai bảo khoa học là khô khan? Tại mảnh đất Trà Đốc đầy nắng gió, CLB Khoa học Tự nhiên đã mang đến một không gian trải nghiệm vô cùng đặc biệt. Không có bảng đen, không có những công thức phức tạp, lớp học STEM của tụi mình đã biến những kiến thức lý thuyết thành những tiếng \"Ồ\", tiếng \"Wow\" kinh ngạc và những nụ cười rạng rỡ của các em nhỏ vùng cao."
+    },
+    {
+      "title": "CHẠM NẮNG HẠ 2 - MANG THƯƠNG LÊN NGÀN",
+      "note": "Tiếp nối hành trình gieo mầm yêu thương, CLB Khoa học Tự nhiên chính thức khởi động chiến dịch: CHẠM NẮNG HẠ 2 – MANG THƯƠNG LÊN NGÀN tại Thôn 3b, xã Trà Đốc, TP.Đà Nẵng từ ngày 16/05 đến ngày 17/05/2026."
     }
   ],
   "faq": [
@@ -62,5 +73,19 @@
     "clb-nghiep-vu-su-pham"
   ],
   "sourceNote": "CLB trực thuộc Hội Sinh viên Trường Đại học Sư phạm – Đại học Đà Nẵng.",
-  "updatedAt": "2026-12-06"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-khoa-hoc-tu-nhien/01.webp",
+    "/banners/clb-khoa-hoc-tu-nhien/02.webp",
+    "/banners/clb-khoa-hoc-tu-nhien/03.webp",
+    "/banners/clb-khoa-hoc-tu-nhien/04.webp",
+    "/banners/clb-khoa-hoc-tu-nhien/05.webp",
+    "/banners/clb-khoa-hoc-tu-nhien/06.webp"
+  ],
+  "foundedDate": "20/09/2024",
+  "leader": "Trần Văn Bích Thảo",
+  "joinConditions": [
+    "Là mái nhà của những sinh viên yêu thích giáo dục – khoa học – sáng tạo, nơi tuổi trẻ được thỏa sức trải nghiệm, gắn kết và tỏa sáng.",
+    "Với sứ mệnh “Thổi đam mê - Bùng sức trẻ”, NSC không chỉ mang đến kiến thức chuyên môn, mà còn là hành trình rèn luyện kỹ năng, vun đắp đam mê và lan tỏa giá trị cộng đồng."
+  ]
 }

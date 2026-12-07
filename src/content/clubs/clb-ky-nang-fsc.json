@@ -17,10 +17,10 @@
   "color": "#1E3A8A",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
-  "schedule": "Theo lịch thông báo trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "schedule": "Thứ Sáu hằng tuần · 19:00 · Một lần mỗi tuần",
+  "location": "Phòng HUB, tòa B2, Trường Đại học Sư phạm – ĐHĐN (theo thông báo sinh hoạt tháng 9/2026). Địa điểm có thể thay đổi theo từng chương trình.",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Mở cho sinh viên tất cả các khoa, không đòi hỏi kinh nghiệm trước.",
+  "requirements": "Sinh viên có mong muốn rèn luyện kỹ năng, phát triển bản thân",
   "suitableFor": [
     "Bạn muốn rèn kỹ năng thuyết trình, quản lý thời gian và làm việc nhóm",
     "Bạn muốn mở rộng mối quan hệ với sinh viên nhiều ngành khác nhau"
@@ -31,13 +31,24 @@
   ],
   "activities": [
     {
-      "title": "Chuyên đề kỹ năng mềm theo chủ đề thiết thực cho sinh viên"
+      "title": "Chuỗi sinh hoạt 1C – 4T",
+      "note": "Chuỗi hoạt động định hướng phát triển bản thân, tạo điều kiện để sinh viên học tập, giao lưu và thực hành các kỹ năng cần thiết."
     },
     {
-      "title": "Thực hành thuyết trình, phản biện và làm việc theo nhóm nhỏ"
+      "title": "Vòng tròn kết nối",
+      "note": "Tổ chức ngày 18/09/2026 tại phòng HUB, tòa B2. Thành viên cùng chia sẻ câu chuyện, thực hành kỹ năng giao tiếp, lắng nghe chủ động và thấu hiểu."
     },
     {
-      "title": "Tổ chức các hoạt động kết nối và chia sẻ kinh nghiệm học tập"
+      "title": "Nhặt lại khoảnh khắc – Mùa 2",
+      "note": "Chương trình phối hợp cùng các câu lạc bộ và tổ chức khác, khuyến khích sinh viên chia sẻ những câu chuyện, kỷ niệm và trải nghiệm cá nhân, lan tỏa sự đồng cảm."
+    },
+    {
+      "title": "Hoạt động dã ngoại và teambuilding",
+      "note": "Tạo cơ hội để thành viên giao lưu, tăng tinh thần đoàn kết và khả năng phối hợp nhóm."
+    },
+    {
+      "title": "Hoạt động thiện nguyện",
+      "note": "Tham gia các chương trình hướng đến cộng đồng, chia sẻ và giúp đỡ những hoàn cảnh khó khăn."
     }
   ],
   "faq": [
@@ -60,5 +71,18 @@
     "clb-sinh-vien-5-tot",
     "clb-tieng-anh-ecec"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-ky-nang-fsc/01.webp",
+    "/banners/clb-ky-nang-fsc/02.webp",
+    "/banners/clb-ky-nang-fsc/03.webp",
+    "/banners/clb-ky-nang-fsc/04.webp",
+    "/banners/clb-ky-nang-fsc/05.webp"
+  ],
+  "leader": "Trần Thị Lan Hương",
+  "joinConditions": [
+    "Sinh viên có mong muốn rèn luyện kỹ năng, phát triển bản thân",
+    "Mong muốn giao lưu, học hỏi và tham gia các hoạt động tập thể",
+    "Sinh viên quan tâm (theo thông báo tuyển thành viên K26 mở rộng đối tượng đăng ký)"
+  ]
 }

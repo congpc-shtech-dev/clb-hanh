@@ -18,10 +18,10 @@
   "color": "#0F6B66",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
-  "schedule": "Theo lịch thông báo trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng & thực địa",
+  "schedule": "Thứ 5 · 19h · hàng tuần",
+  "location": "Sân bóng chuyền Trường ĐH Sư Phạm",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Không bắt buộc học chuyên ngành Du lịch.",
+  "requirements": "Sinh viên trường ĐH Sư Phạm",
   "suitableFor": [
     "Bạn thích đi trải nghiệm, tìm hiểu văn hóa và ẩm thực địa phương",
     "Bạn muốn luyện nói trước đám đông, hoạt náo và tổ chức sự kiện"
@@ -32,14 +32,12 @@
   ],
   "activities": [
     {
-      "title": "Thực hành thuyết minh và kỹ năng hoạt náo",
-      "note": "Theo chủ đề tuyến điểm"
+      "title": "Thiết kế báo tường online - Nét bút tri ân",
+      "note": "Mỗi trang báo là một câu chuyện, mỗi nét bút là một lời cảm ơn, mỗi tác phẩm là một món quà tinh thần gửi gắm tình cảm, lòng biết ơn đến thầy cô"
     },
     {
-      "title": "Lên kế hoạch và khảo sát điểm đến quanh Đà Nẵng"
-    },
-    {
-      "title": "Kết nối sinh viên yêu thích ngành dịch vụ – du lịch"
+      "title": "Running man 6",
+      "note": "4 đội chơi - 4 màu sắc - 4 tinh thần chiến đấu với những thử thách bất ngờ đang chờ đợi"
     }
   ],
   "faq": [
@@ -62,5 +60,17 @@
     "clb-lich-su-van-hoa",
     "clb-tieng-anh-ecec"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-du-lich/01.webp",
+    "/banners/clb-du-lich/02.webp",
+    "/banners/clb-du-lich/03.webp",
+    "/banners/clb-du-lich/04.webp",
+    "/banners/clb-du-lich/05.webp"
+  ],
+  "foundedDate": "30/03/2019",
+  "leader": "Trần Hoài Linh",
+  "joinConditions": [
+    "Sinh viên trường ĐH Sư Phạm"
+  ]
 }

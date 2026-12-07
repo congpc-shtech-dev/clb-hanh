@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { HeroTypedTitle } from "@/components/HeroTypedTitle";
 import { RegisterSteps } from "@/components/RegisterSteps";
 import { SearchFilter } from "@/components/SearchFilter";
 import { getClubSummaries } from "@/lib/clubs";
@@ -22,7 +23,7 @@ export default function HomePage() {
     <main id="main-content">
       <section className="hero">
         <div className="container">
-          <h1 className="hero__title">Tìm câu lạc bộ hợp với bạn.</h1>
+          <HeroTypedTitle text={"TÌM CÂU LẠC BỘ, ĐỘI NHÓM\nPHÙ HỢP VỚI BẠN"} />
           <p className="hero__lead">
             Xem thông tin, điều kiện và kênh đăng ký chính thức của {clubs.length} CLB, đội,
             nhóm tại Trường Đại học Sư phạm – Đại học Đà Nẵng ở một nơi.

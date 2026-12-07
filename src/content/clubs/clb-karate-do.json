@@ -17,10 +17,10 @@
   "beginnerFriendly": true,
   "isNew": true,
   "timeCommitment": "vua",
-  "schedule": "Theo lịch tập thông báo trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "schedule": "Thứ 3 · 18h30 · Hàng tuần | Thứ 5 · 18h30 · Hàng tuần",
+  "location": "Sảnh nhà đa năng C2",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Mở cho người mới bắt đầu chưa từng tập Karate.",
+  "requirements": "Bạn đang tìm kiếm một hoạt động mới cho những năm tháng đại học?",
   "suitableFor": [
     "Bạn muốn rèn thể lực, phản xạ nhanh và sự tập trung qua võ thuật",
     "Bạn muốn đồng hành cùng một CLB thể thao mới thành lập từ những khóa đầu"
@@ -31,13 +31,18 @@
   ],
   "activities": [
     {
-      "title": "Tập kỹ thuật cơ bản (Kihon), bài quyền (Kata) và thể lực nền"
+      "title": "Buổi tập đầu tiên chào đón các thành viên K26 đến với CLB Karate-Do"
     },
     {
-      "title": "Rèn kỹ năng tự vệ và phản xạ an toàn trong tập luyện"
+      "title": "TRAO YÊU THƯƠNG – NHẬN NỤ CƯỜI",
+      "note": "Câu lạc bộ Karate Trường Đại học Sư phạm đã tổ chức hoạt động thiện nguyện đầy ý nghĩa tại một số khu vực trên địa bàn thành phố Đà Nẵng. Với mong muốn sẻ chia và lan tỏa những giá trị tốt đẹp đến cộng đồng, các thành viên của câu lạc bộ đã cùng nhau chuẩn bị những phần bánh và sữa để trao tận tay những hoàn cảnh khó khăn trên đường phố."
     },
     {
-      "title": "Giao lưu võ thuật cùng các đơn vị trực thuộc Hội Sinh viên"
+      "title": "BUỔI TẬP KHAI XUÂN ĐẦU NĂM 2026",
+      "note": "Đây không chỉ là buổi tập đầu tiên của năm mới mà còn là dịp để toàn thể thành viên gặp gỡ, khởi động lại tinh thần rèn luyện, tái tạo năng lượng và cùng nhau đặt mục tiêu chinh phục những thử thách phía trước."
+    },
+    {
+      "title": "KÝ ỨC THANH XUÂN – HÀNH TRÌNH 1 NĂM CỦA CLB VÕ KARATE – DO TRƯỜNG ĐẠI HỌC SƯ PHẠM – ĐẠI HỌC ĐÀ NẴNG"
     }
   ],
   "faq": [
@@ -61,5 +66,19 @@
     "clb-bong-chuyen-ued"
   ],
   "sourceNote": "CLB trực thuộc Hội Sinh viên Trường Đại học Sư phạm – Đại học Đà Nẵng.",
-  "updatedAt": "2026-12-06"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-karate-do/01.webp",
+    "/banners/clb-karate-do/02.webp",
+    "/banners/clb-karate-do/03.webp",
+    "/banners/clb-karate-do/04.webp",
+    "/banners/clb-karate-do/05.webp"
+  ],
+  "foundedDate": "19/10/2025",
+  "leader": "Nguyễn Như Hoàng Yến",
+  "joinConditions": [
+    "Bạn đang tìm kiếm một hoạt động mới cho những năm tháng đại học?",
+    "Bạn muốn thử sức với võ thuật nhưng chưa biết bắt đầu từ đâu?",
+    "Hay đơn giản là muốn tìm thêm một tập thể để cùng nhau tập luyện và tạo nên những kỷ niệm đáng nhớ?"
+  ]
 }

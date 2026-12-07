@@ -17,10 +17,10 @@
   "color": "#374151",
   "beginnerFriendly": true,
   "timeCommitment": "it",
-  "schedule": "Theo lịch sinh hoạt thông báo trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "schedule": "Thứ 5 · 19h · hàng tuần",
+  "location": "Phòng 101 - A1 Trường ĐH Sư Phạm",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Biết sơ luật đi quân hoặc muốn học từ đầu đều được chào đón.",
+  "requirements": "Đam mê cờ vua",
   "suitableFor": [
     "Bạn thích trò chơi trí tuệ, rèn sự tập trung và kiên nhẫn",
     "Bạn muốn giao lưu đấu cờ trực tiếp thay vì chỉ chơi một mình trên máy"
@@ -31,13 +31,12 @@
   ],
   "activities": [
     {
-      "title": "Đấu cờ giao hữu trực tiếp và phân tích nước đi sau ván"
+      "title": "Gặp gỡ những mảnh ghép",
+      "note": "Gặp gỡ, làm quen và gắn kết với những gương mặt mới của CLB"
     },
     {
-      "title": "Chia sẻ kiến thức khai cuộc, chiến thuật và tàn cuộc cơ bản"
-    },
-    {
-      "title": "Tổ chức và tham dự các giải cờ vua sinh viên"
+      "title": "Giải cờ vua mở rộng 2025",
+      "note": "CLB cờ vua sư phạm tạo ra một sân chơi lành mạnh, bổ ích cho những bạn yêu thích cờ vua"
     }
   ],
   "faq": [
@@ -60,5 +59,18 @@
     "clb-khoa-hoc-tu-nhien",
     "clb-cau-long-ued"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-co-vua-ued/01.webp",
+    "/banners/clb-co-vua-ued/02.webp",
+    "/banners/clb-co-vua-ued/03.webp",
+    "/banners/clb-co-vua-ued/04.webp",
+    "/banners/clb-co-vua-ued/05.webp"
+  ],
+  "foundedDate": "Năm 2022",
+  "leader": "Võ Bá Tuấn",
+  "joinConditions": [
+    "Đam mê cờ vua",
+    "Sinh viên các trường đại học trên địa bàn thành phố Đà Nẵng"
+  ]
 }

@@ -18,10 +18,10 @@
   "color": "#2B507E",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
-  "schedule": "Theo phân công ca trực và lịch sinh hoạt trên Fanpage",
-  "location": "Khu Ký túc xá ĐH Sư phạm Đà Nẵng",
+  "schedule": "Công bố nội bộ · Công bố nội bộ · Theo kế hoạch và phân công của Đội.",
+  "location": "Ký túc xá UED – Trường Đại học Sư phạm – Đại học Đà Nẵng.",
   "fee": "Miễn phí",
-  "requirements": "Ưu tiên sinh viên ở nội trú, có tinh thần trách nhiệm.",
+  "requirements": "Là sinh viên đang ở nội trú tại Ký túc xá UED.",
   "suitableFor": [
     "Bạn đang ở ký túc xá và muốn đóng góp cho môi trường sống chung",
     "Bạn muốn rèn kỹ năng phối hợp, xử lý tình huống và giao tiếp cộng đồng"
@@ -32,13 +32,24 @@
   ],
   "activities": [
     {
-      "title": "Đón tiếp và hướng dẫn tân sinh viên làm thủ tục vào ký túc xá"
+      "title": "Chủ nhật xanh",
+      "note": "Tổ chức vệ sinh khu vực chung, hành lang, sân Ký túc xá; vận động sinh viên giữ gìn môi trường sống sạch đẹp."
     },
     {
-      "title": "Hỗ trợ giữ gìn vệ sinh, an ninh và nếp sống văn minh"
+      "title": "Thực hành 5S",
+      "note": "Hướng dẫn sàng lọc, sắp xếp, vệ sinh và duy trì không gian sinh hoạt ngăn nắp."
     },
     {
-      "title": "Phối hợp tổ chức hoạt động giao lưu cho sinh viên nội trú"
+      "title": "Phát thanh nội bộ",
+      "note": "Truyền tải thông tin, thông báo và nội dung tuyên truyền đến sinh viên nội trú."
+    },
+    {
+      "title": "Giải bóng chuyền truyền thống KTX",
+      "note": "Tạo sân chơi thể thao, tăng cường giao lưu và gắn kết sinh viên."
+    },
+    {
+      "title": "Hỗ trợ công tác tự quản",
+      "note": "Phối hợp tuyên truyền nội quy, giữ gìn an ninh trật tự và hỗ trợ các hoạt động tại Ký túc xá."
     }
   ],
   "faq": [
@@ -61,5 +72,22 @@
     "clb-tuyen-truyen-phap-luat-ued",
     "clb-dks"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/doi-tu-quan-ky-tuc-xa/01.webp",
+    "/banners/doi-tu-quan-ky-tuc-xa/02.webp",
+    "/banners/doi-tu-quan-ky-tuc-xa/03.webp",
+    "/banners/doi-tu-quan-ky-tuc-xa/04.webp",
+    "/banners/doi-tu-quan-ky-tuc-xa/05.webp",
+    "/banners/doi-tu-quan-ky-tuc-xa/06.webp"
+  ],
+  "foundedDate": "16/04/2009",
+  "leader": "Dương Trung Hiếu",
+  "joinConditions": [
+    "Là sinh viên đang ở nội trú tại Ký túc xá UED.",
+    "Có ý thức chấp hành nội quy, quy định Ký túc xá.",
+    "Có tinh thần trách nhiệm, kỷ luật và tự giác.",
+    "Nhiệt tình tham gia các hoạt động tập thể.",
+    "Có khả năng giao tiếp, phối hợp và hỗ trợ sinh viên nội trú."
+  ]
 }

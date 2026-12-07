@@ -16,10 +16,10 @@
   "color": "#1E40AF",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
-  "schedule": "Theo lịch tập thông báo trên Fanpage",
-  "location": "Sân tập khuôn viên ĐH Sư phạm Đà Nẵng",
+  "schedule": "Thứ 2,4,6 · 18h15 · hàng tuần",
+  "location": "khoa giáo dục thể chât - Đại học Đà Nẵng",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Chưa từng học võ vẫn bắt đầu từ đai nhập môn được.",
+  "requirements": "Có đủ sức khỏe để tham gia các hoạt động thể chất, yêu thích võ thuật.",
   "suitableFor": [
     "Bạn muốn tăng sức bền, độ dẻo dai và học kỹ năng tự vệ cơ bản",
     "Bạn thích môi trường tập luyện có kỷ luật và đồng đội cùng cổ vũ"
@@ -59,5 +59,18 @@
     "clb-karate-do",
     "clb-aerobic-shine-your-life"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-vovinam-ued/01.webp",
+    "/banners/clb-vovinam-ued/02.webp",
+    "/banners/clb-vovinam-ued/03.webp",
+    "/banners/clb-vovinam-ued/04.webp",
+    "/banners/clb-vovinam-ued/05.webp",
+    "/banners/clb-vovinam-ued/06.webp"
+  ],
+  "foundedDate": "23/03/2023",
+  "leader": "Ngọc Thủy",
+  "joinConditions": [
+    "Có đủ sức khỏe để tham gia các hoạt động thể chất, yêu thích võ thuật."
+  ]
 }

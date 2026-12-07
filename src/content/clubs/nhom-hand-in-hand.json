@@ -16,10 +16,10 @@
   "color": "#9D174D",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
-  "schedule": "Theo lịch sinh hoạt và chương trình trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng & các điểm tình nguyện",
+  "schedule": "Thứ 7 · 19:00 · Hàng tuần",
+  "location": "Sảnh C3, Trường Đại học Sư phạm – Đại học Đà Nẵng",
   "fee": "Không thu phí thành viên; đóng góp hoạt động theo khả năng",
-  "requirements": "Nhiệt tình, có trách nhiệm và tôn trọng nguyên tắc nhóm.",
+  "requirements": "Sinh viên hoặc người đi làm có tinh thần nhiệt tình, yêu thích hoạt động tình nguyện, thiện nguyện.",
   "suitableFor": [
     "Bạn tìm một tập thể tình nguyện gắn bó, hoạt động lâu năm và bài bản",
     "Bạn muốn học cách tổ chức chương trình cộng đồng từ khâu chuẩn bị đến thực hiện"
@@ -30,13 +30,16 @@
   ],
   "activities": [
     {
-      "title": "Chương trình thiện nguyện định kỳ hỗ trợ học sinh và hộ khó khăn"
+      "title": "Các chuyến tình nguyện thường niên",
+      "note": "Mỗi năm tổ chức 3 chuyến tình nguyện lớn, gồm 2 chuyến ngắn ngày 3 ngày 2 đêm (dịp 30/4–1/5 và Tình nguyện Tết), 1 chuyến dài ngày 10 ngày 9 đêm (Tình nguyện Hè), chương trình Trung thu cho em, chương trình Đêm Ấm và các chương trình tình nguyện khác."
     },
     {
-      "title": "Hoạt động gây quỹ cộng đồng trong khuôn viên trường"
+      "title": "Các chương trình gây quỹ",
+      "note": "Tổ chức múa lân gây quỹ, bán hoa gây quỹ, bán bánh kẹo và đồ handmade gây quỹ, gom ve chai gây quỹ và các hoạt động gây quỹ khác."
     },
     {
-      "title": "Sinh hoạt gắn kết và tập huấn kỹ năng tình nguyện viên"
+      "title": "Hoạt động gắn kết hội viên",
+      "note": "Tổ chức picnic, giải bóng đá Hand In Hand Cup, sinh nhật Nhóm và các buổi sinh hoạt kỹ năng."
     }
   ],
   "faq": [
@@ -60,5 +63,27 @@
     "clb-dia-ly-moi-truong"
   ],
   "sourceNote": "Nhóm trực thuộc Hội Sinh viên Trường với gần hai thập kỷ hoạt động thiện nguyện (theo UEDNews).",
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/nhom-hand-in-hand/01.webp",
+    "/banners/nhom-hand-in-hand/02.webp",
+    "/banners/nhom-hand-in-hand/03.webp",
+    "/banners/nhom-hand-in-hand/04.webp",
+    "/banners/nhom-hand-in-hand/05.webp",
+    "/banners/nhom-hand-in-hand/06.webp",
+    "/banners/nhom-hand-in-hand/07.webp",
+    "/banners/nhom-hand-in-hand/08.webp",
+    "/banners/nhom-hand-in-hand/09.webp"
+  ],
+  "foundedDate": "25/11/2006",
+  "leader": "Phạm Văn Chiến",
+  "motto": "Hãy cống hiến mà không đòi hỏi",
+  "slogan": "Không có gì khó khăn hơn là đối mặt và vượt qua chính bản thân mình",
+  "joinConditions": [
+    "Sinh viên hoặc người đi làm có tinh thần nhiệt tình, yêu thích hoạt động tình nguyện, thiện nguyện.",
+    "Có lòng nhân ái, sẵn sàng sẻ chia và đóng góp cho cộng đồng.",
+    "Có tinh thần trách nhiệm, đoàn kết và chủ động trong hoạt động tập thể.",
+    "Sẵn sàng tham gia các chương trình, hoạt động thiện nguyện và sinh hoạt định kỳ.",
+    "Không nhất thiết phải có kinh nghiệm tình nguyện trước đó; tinh thần học hỏi và mong muốn cống hiến là điều quan trọng."
+  ]
 }

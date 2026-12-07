@@ -122,6 +122,7 @@ export function SearchFilter({ clubs, pageSize }: SearchFilterProps) {
   const [typedCount, setTypedCount] = useState(() =>
     searchParams.get("q") ? PLACEHOLDER_TARGET.length : 0
   );
+  const [dotCount, setDotCount] = useState(0);
 
   // Intro animation: magnifying orb -> symmetric two-sided expand -> typewriter placeholder
   useEffect(() => {
@@ -180,6 +181,29 @@ export function SearchFilter({ clubs, pageSize }: SearchFilterProps) {
     setIntroStage("done");
     setTypedCount(PLACEHOLDER_TARGET.length);
   }
+
+  // Subtle blinking ellipsis dots at the end of the placeholder after typing finishes
+  useEffect(() => {
+    if (introStage !== "done" || query.length > 0) {
+      setDotCount(0);
+      return;
+    }
+
+    const prefersReduced =
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (prefersReduced) {
+      setDotCount(3);
+      return;
+    }
+
+    const timer = window.setInterval(() => {
+      if (document.hidden) return;
+      setDotCount((prev) => (prev + 1) % 4);
+    }, 520);
+
+    return () => window.clearInterval(timer);
+  }, [introStage, query]);
 
   const indexedClubs = useMemo(
     () =>
@@ -328,7 +352,7 @@ export function SearchFilter({ clubs, pageSize }: SearchFilterProps) {
   const showRunningSanta = introStage === "typing" || introStage === "done";
   const animatedPlaceholder =
     introStage === "done"
-      ? PLACEHOLDER_TARGET
+      ? `${PLACEHOLDER_TARGET}${".".repeat(dotCount)}`
       : introStage === "typing"
         ? `${PLACEHOLDER_TARGET.slice(0, typedCount)}|`
         : "";

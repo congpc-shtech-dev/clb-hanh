@@ -18,10 +18,10 @@
   "color": "#166534",
   "beginnerFriendly": true,
   "timeCommitment": "it",
-  "schedule": "Theo lịch thông báo trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "schedule": "Thứ 6 · 19h00 · Hàng tuần",
+  "location": "Sảnh C2",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Không yêu cầu kiến thức nền chuyên sâu.",
+  "requirements": "Có tinh thần tình nguyện, trách nhiệm, kiên trì, hòa đồng",
   "suitableFor": [
     "Bạn yêu thiên nhiên, quan tâm đến môi trường và biến đổi khí hậu",
     "Bạn muốn tham gia hoạt động ngoài trời kết hợp học hỏi thực tế"
@@ -32,15 +32,20 @@
   ],
   "activities": [
     {
-      "title": "Sinh hoạt chuyên đề về địa lý và môi trường",
-      "note": "Định kỳ theo học kỳ"
+      "title": "SUẤT ĂN YÊU THƯƠNG – KHI YÊU THƯƠNG ĐƯỢC TRAO ĐI",
+      "note": "Những suất ăn nhỏ đã được câu lạc bộ trao tận tay những người lao động nghèo, những mảnh đời còn nhiều khó khăn trên những tuyến đường của thành phố. Và điều ở lại sau cùng không chỉ là những phần quà đã được trao đi, mà còn là những nụ cười, những ánh mắt và thật nhiều sự tử tế mà chúng ta đã cùng nhau tạo nên."
     },
     {
-      "title": "Chiến dịch thu gom rác, trồng cây xanh",
-      "note": "Phối hợp cùng Đoàn – Hội"
+      "title": "TRI ÂN THẾ HỆ ĐI TRƯỚC - TIẾP BƯỚC TƯƠNG LAI",
+      "note": "Nhân kỷ niệm Ngày Thương binh - Liệt sĩ 27/07, CLB Địa lý - Môi trường đã có mặt tại Nghĩa trang liệt sĩ phường Hải Vân để thắp nén tâm hương, kính cẩn nghiêng mình trước hương linh các thế hệ cha anh đã ngã xuống vì độc lập, tự do của Tổ quốc."
     },
     {
-      "title": "Giao lưu, tham quan thực tế hệ sinh thái địa phương"
+      "title": "CÔNG TRÌNH THANH NIÊN – KHI SỨC TRẺ TẠO NÊN DIỆN MẠO MỚI CHO ĐIỂM TRƯỜNG",
+      "note": "Tại điểm trường Tiểu học & THCS Trần Quý Cáp, sức trẻ của chiến dịch \"Gieo Mầm Xuân 2026\" đã được cụ thể hóa bằng những công trình thiết thực, nhằm mang đến không gian học tập rạng rỡ, tiện nghi cho các em nhỏ. Mỗi hạng mục hoàn thành đều là thành quả của sự nhiệt huyết và tinh thần xung kích của tuổi trẻ."
+    },
+    {
+      "title": "TÔ ĐIỂM MÁI ẤM – GẮN KẾT YÊU THƯƠNG NƠI VÙNG CAO",
+      "note": "Những ngày qua tại thôn Mậu Long, chuyến xe \"Gieo Mầm Xuân 2026\" đã mang theo nhiều hơn những phần quà vật chất. Chúng mình đã cùng nhau thực hiện một nhiệm vụ đặc biệt: Sửa chữa, sơn mới và trang trí nhà cửa cho các hộ gia đình neo đơn tại địa phương."
     }
   ],
   "faq": [
@@ -63,5 +68,17 @@
     "clb-khoa-hoc-tu-nhien",
     "doi-cong-tac-xa-hoi"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-dia-ly-moi-truong/01.webp",
+    "/banners/clb-dia-ly-moi-truong/02.webp",
+    "/banners/clb-dia-ly-moi-truong/03.webp",
+    "/banners/clb-dia-ly-moi-truong/04.webp",
+    "/banners/clb-dia-ly-moi-truong/05.webp"
+  ],
+  "foundedDate": "02/02/2012",
+  "leader": "Huỳnh Bá Vương – 25CDDL",
+  "joinConditions": [
+    "Có tinh thần tình nguyện, trách nhiệm, kiên trì, hòa đồng"
+  ]
 }

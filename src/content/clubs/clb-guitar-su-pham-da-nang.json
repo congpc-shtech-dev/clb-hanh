@@ -17,10 +17,10 @@
   "color": "#9A3412",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
-  "schedule": "Theo lịch thông báo trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "schedule": "Chủ nhật · 16h30 · Hàng tuần",
+  "location": "Tòa C3",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Mới tập cầm đàn hoặc thích hát acoustic đều có thể tìm hiểu đợt tuyển.",
+  "requirements": "Các bạn không cần phải là quái kiệt guitar, chỉ cần là những người đam mê âm nhạc. CLB là nơi giao lưu, kết bạn và cháy hết mình.",
   "suitableFor": [
     "Bạn yêu tiếng đàn guitar, thích hát acoustic và muốn tìm bạn chơi nhạc cùng",
     "Bạn muốn rèn kỹ thuật đệm hát hoặc tự tin hơn khi biểu diễn trước đám đông"
@@ -31,13 +31,18 @@
   ],
   "activities": [
     {
-      "title": "Sinh hoạt tập đàn, ghép nhạc và chia sẻ kỹ thuật cơ bản"
+      "title": "HÀNH TRÌNH LAN TOẢ “GIAI ĐIỆU YÊU THƯƠNG”",
+      "note": "Có những chuyến đi tuy không dài nhưng lại để lại thật nhiều cảm xúc và những kỷ niệm đáng nhớ. Và hành trình thiện nguyện tại Làng Trẻ SOS Đà Nẵng vừa qua chính là như thế! Ngày 15/11 vừa qua, CLB Guitar Sư phạm Đà Nẵng đã có dịp gặp gỡ, giao lưu và cùng các em nhỏ trải qua những khoảnh khắc thật vui vẻ, ấm áp. Từ những món quà nhỏ, những lời ca tiếng hát đến những nụ cười hồn nhiên, tất cả đã góp phần tạo nên một buổi chiều đầy ý nghĩa và yêu thương."
     },
     {
-      "title": "Tổ chức đêm nhạc acoustic giao lưu cho sinh viên UED"
+      "title": "CLB tổ chức đêm nhạc Back to school – VANG 2026"
     },
     {
-      "title": "Biểu diễn góp mặt tại các chương trình văn nghệ của trường"
+      "title": "MỘT ĐÊM NHẠC NHỎ – MỘT Ý NGHĨA LỚN",
+      "note": "Vào TỐI THỨ 7, ngày 3/10/2026 - CLB Guitar UED sẽ mang những giai điệu quen thuộc xuống PHỐ ĐI BỘ BẠCH ĐẰNG để tổ chức một mini show nho nhỏ. Không sân khấu hoành tráng, không ánh đèn cầu kỳ — chỉ có những tiếng đàn, tiếng hát và thật nhiều năng lượng của tuổi trẻ. Và đặc biệt hơn, mini show lần này được thực hiện với mục đích gây quỹ cho hoạt động thiện nguyện sắp tới của CLB. Mỗi bài hát được cất lên, mỗi sự ủng hộ của mọi người đều sẽ góp thêm một phần nhỏ để những món quà yêu thương có thể được gửi đến các em nhỏ."
+    },
+    {
+      "title": "Buổi casting những tâm hồn yêu âm nhạc"
     }
   ],
   "faq": [
@@ -60,5 +65,16 @@
     "clb-van-hoc-ued",
     "clb-aerobic-shine-your-life"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-guitar-su-pham-da-nang/01.webp",
+    "/banners/clb-guitar-su-pham-da-nang/02.webp",
+    "/banners/clb-guitar-su-pham-da-nang/03.webp",
+    "/banners/clb-guitar-su-pham-da-nang/04.webp"
+  ],
+  "foundedDate": "17/11/2009",
+  "leader": "Nguyễn Ngọc Anh Thy",
+  "joinConditions": [
+    "Các bạn không cần phải là quái kiệt guitar, chỉ cần là những người đam mê âm nhạc. CLB là nơi giao lưu, kết bạn và cháy hết mình."
+  ]
 }

@@ -7,6 +7,12 @@
   initial-value: 0deg;
 }
 
+@property --prism-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
 :root {
   color-scheme: light;
 

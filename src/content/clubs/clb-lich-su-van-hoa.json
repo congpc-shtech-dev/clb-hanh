@@ -16,10 +16,10 @@
   "color": "#9A4D08",
   "beginnerFriendly": true,
   "timeCommitment": "it",
-  "schedule": "Theo lịch thông báo trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "schedule": "Thứ Ba hằng tuần · Buổi tối (chưa xác định được giờ cụ thể) · Một lần mỗi tuần",
+  "location": "Trường Đại học Sư phạm – ĐHĐN. Chưa tìm thấy thông tin xác nhận phòng sinh hoạt cố định.",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Không cần thuộc nhiều mốc sử, chỉ cần có hứng thú tìm hiểu.",
+  "requirements": "Sinh viên yêu thích lịch sử, văn hóa Việt Nam và thế giới",
   "suitableFor": [
     "Bạn thích đọc, thảo luận về lịch sử, di tích và văn hóa địa phương",
     "Bạn muốn có nhóm bạn cùng trao đổi góc nhìn học thuật nhẹ nhàng"
@@ -30,13 +30,24 @@
   ],
   "activities": [
     {
-      "title": "Sinh hoạt chuyên đề lịch sử và văn hóa vùng miền"
+      "title": "Sinh hoạt tìm hiểu lịch sử và văn hóa",
+      "note": "Tổ chức các buổi sinh hoạt theo chủ đề về lịch sử, văn hóa các vùng miền và những vấn đề liên quan đến đời sống xã hội. Hình thức gồm đố vui, trò chơi kiến thức và rung chuông vàng."
     },
     {
-      "title": "Tham quan bảo tàng, di tích lịch sử tại Đà Nẵng"
+      "title": "Trung thu cho em",
+      "note": "Chương trình thiện nguyện được tổ chức tại thôn Tân Hợi, xã Đại Sơn, huyện Đại Lộc vào tháng 9/2019. CLB trao 85 suất quà và tổ chức hoạt động vui chơi cho học sinh có hoàn cảnh khó khăn."
     },
     {
-      "title": "Cuộc thi tìm hiểu kiến thức lịch sử dành cho sinh viên"
+      "title": "Thu gom ve chai gây quỹ từ thiện",
+      "note": "Thành viên thu gom chai nhựa, lon nước tại ký túc xá để tạo nguồn kinh phí thực hiện chương trình Noel cho em tại Bệnh viện Ung bướu Đà Nẵng."
+    },
+    {
+      "title": "Tình nguyện tại các vùng cao Quảng Nam",
+      "note": "Tham gia hỗ trợ người dân làm đường, vệ sinh trường lớp và trao quà cho học sinh, trẻ em có hoàn cảnh khó khăn."
+    },
+    {
+      "title": "Bảo vệ môi trường",
+      "note": "Phối hợp với CLB Hòa nhập xanh tổ chức nhặt rác, vệ sinh môi trường tại bãi biển và khu vực bán đảo Sơn Trà."
     }
   ],
   "faq": [
@@ -59,5 +70,19 @@
     "clb-du-lich",
     "clb-sach-va-tuoi-tre-ued"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-lich-su-van-hoa/01.webp",
+    "/banners/clb-lich-su-van-hoa/02.webp",
+    "/banners/clb-lich-su-van-hoa/03.webp",
+    "/banners/clb-lich-su-van-hoa/04.webp",
+    "/banners/clb-lich-su-van-hoa/05.webp"
+  ],
+  "foundedDate": "Năm 2018",
+  "leader": "Nguyễn Thành Đạt",
+  "joinConditions": [
+    "Sinh viên yêu thích lịch sử, văn hóa Việt Nam và thế giới",
+    "Có tinh thần học hỏi, mong muốn giao lưu",
+    "Mong muốn tham gia hoạt động học thuật và tình nguyện"
+  ]
 }

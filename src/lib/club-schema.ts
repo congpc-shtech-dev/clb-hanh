@@ -24,6 +24,18 @@ export const clubSchema = z.object({
     .string()
     .regex(/^\/clubs\/[a-z0-9-]+\.(jpg|jpeg|png|webp)$/, "Đường dẫn ảnh phải nằm trong /clubs/")
     .optional(),
+  banners: z
+    .array(
+      z
+        .string()
+        .regex(/^\/banners\/[a-z0-9-]+\/[a-z0-9-]+\.(jpg|jpeg|png|webp)$/, "Đường dẫn banner phải nằm trong /banners/<slug>/")
+    )
+    .optional(),
+  foundedDate: z.string().min(2).optional(),
+  leader: z.string().min(2).optional(),
+  motto: z.string().min(2).optional(),
+  slogan: z.string().min(2).optional(),
+  joinConditions: z.array(z.string().min(3)).optional(),
   tagline: z.string().min(6).max(80),
   about: z.string().min(20),
   category: z.array(categoryEnum).min(1),
@@ -53,8 +65,8 @@ export const clubSchema = z.object({
         note: z.string().optional(),
       })
     )
-    .min(3)
-    .max(5),
+    .min(2)
+    .max(10),
   faq: z
     .array(
       z.object({

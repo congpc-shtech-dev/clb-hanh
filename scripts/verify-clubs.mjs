@@ -54,6 +54,13 @@ for (const file of files) {
       errors.push(`${file}: image "${data.image}" not found at ${imgDiskPath}`);
     }
   }
+
+  for (const banner of data.banners || []) {
+    const bannerDiskPath = path.join(process.cwd(), "public", banner.replace(/^\//, ""));
+    if (!fs.existsSync(bannerDiskPath)) {
+      errors.push(`${file}: banner "${banner}" not found at ${bannerDiskPath}`);
+    }
+  }
 }
 
 for (const file of files) {

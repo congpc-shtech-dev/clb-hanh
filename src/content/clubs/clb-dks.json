@@ -16,10 +16,10 @@
   "color": "#B91C1C",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
-  "schedule": "Theo lịch thông báo trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "schedule": "Thứ 4 · 18h30 · hàng tuần",
+  "location": "Sân bóng chuyền (nhà đa năng C2) Trường ĐH Sư Phạm",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Không yêu cầu kinh nghiệm tổ chức sự kiện trước đó.",
+  "requirements": "Sinh viên trường ĐH Sư Phạm đam mê trải nghiệm, khám phá",
   "suitableFor": [
     "Bạn muốn vượt qua sự rụt rè và năng động hơn trong tập thể",
     "Bạn thích tham gia tổ chức trò chơi, sự kiện và làm việc nhóm"
@@ -30,13 +30,16 @@
   ],
   "activities": [
     {
-      "title": "Sinh hoạt rèn kỹ năng giao tiếp và làm việc nhóm"
+      "title": "Dạ Vũ Điểm Hẹn 2026 - Nhịp Bước Ánh Sao",
+      "note": "Đêm hội với những giai điệu ngọt ngào và những bước chân khiêu vũ mềm mại giữa không gian lung linh"
     },
     {
-      "title": "Thực hành hoạt náo và tổ chức trò chơi lớn"
+      "title": "Hành trình trò chơi lớn 2026: \"Về với Ngũ Hành Sơn - Khám phá di sản\"",
+      "note": "Hành trình tái hiện không gian văn hoá \"Về với Ngũ Hành Sơn - Khám phá di sản\" với những thử thách thú vị và khám phá các giá trị lịch sử, văn hoá địa phương"
     },
     {
-      "title": "Đồng hành các hoạt động ngoại khóa cùng sinh viên UED"
+      "title": "DKS SKILL 2026",
+      "note": "Cuộc đua giải mã đầy kịch tính với 3 cấp độ đang chờ đợi người chinh phục"
     }
   ],
   "faq": [
@@ -59,5 +62,17 @@
     "clb-sinh-vien-5-tot",
     "doi-cong-tac-xa-hoi"
   ],
-  "updatedAt": "2026-12-06"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-dks/01.webp",
+    "/banners/clb-dks/02.webp",
+    "/banners/clb-dks/03.webp",
+    "/banners/clb-dks/04.webp",
+    "/banners/clb-dks/05.webp"
+  ],
+  "foundedDate": "25/08/2007",
+  "leader": "Phan Minh Tiến",
+  "joinConditions": [
+    "Sinh viên trường ĐH Sư Phạm đam mê trải nghiệm, khám phá"
+  ]
 }

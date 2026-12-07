@@ -19,10 +19,10 @@
   "color": "#7E22CE",
   "beginnerFriendly": true,
   "timeCommitment": "it",
-  "schedule": "Theo lịch thông báo trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "schedule": "Thứ Ba · 19h00 · Hằng tuần",
+  "location": "Phòng B3 - 101 hoặc B3 - 304",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Không yêu cầu đã từng có tác phẩm xuất bản.",
+  "requirements": "Đối tượng: Sinh viên đang học tập trên địa bàn thành phố Đà Nẵng (ưu tiên sinh viên Trường Đại học Sư phạm – ĐHĐN, không giới hạn khoa hay chuyên ngành).",
   "suitableFor": [
     "Bạn thích đọc truyện, thơ hoặc viết nhật ký, tản văn",
     "Bạn muốn lắng nghe góc nhìn mới về các tác phẩm văn học"
@@ -62,5 +62,18 @@
     "clb-viet-chu-dep",
     "clb-lich-su-van-hoa"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-van-hoc-ued/01.webp",
+    "/banners/clb-van-hoc-ued/02.webp",
+    "/banners/clb-van-hoc-ued/03.webp",
+    "/banners/clb-van-hoc-ued/04.webp",
+    "/banners/clb-van-hoc-ued/05.webp"
+  ],
+  "foundedDate": "16/10/2021",
+  "leader": "Phan Văn Đông - 24 CVH",
+  "joinConditions": [
+    "Đối tượng: Sinh viên đang học tập trên địa bàn thành phố Đà Nẵng (ưu tiên sinh viên Trường Đại học Sư phạm – ĐHĐN, không giới hạn khoa hay chuyên ngành).",
+    "Yêu cầu năng lực: Không bắt buộc phải viết giỏi, có kiến thức sâu rộng về văn chương hay có bảng thành tích nổi bật. Câu lạc bộ chỉ yêu cầu có niềm yêu thích đọc sách, cảm xúc với văn thơ và tinh thần trách nhiệm với hoạt động chung."
+  ]
 }

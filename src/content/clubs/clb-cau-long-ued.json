@@ -17,10 +17,10 @@
   "color": "#047857",
   "beginnerFriendly": true,
   "timeCommitment": "it",
-  "schedule": "Theo lịch sân thông báo trên Fanpage",
-  "location": "Sân cầu lông khu vực ĐH Sư phạm Đà Nẵng",
+  "schedule": "Thứ 2 · 17:30 · Hàng tuần | Thứ 4 · 17:30 · Hàng tuần | Thứ 6 · 17:30 · Hàng tuần",
+  "location": "Nhà đa năng (tòa C2) Trường ĐHSP - Đại học Đà Nẵng",
   "fee": "Chia tiền sân/cầu công khai theo buổi hoặc theo tháng",
-  "requirements": "Mới biết cầm vợt đánh cơ bản vẫn tham gia được.",
+  "requirements": "Tất cả sinh viên trường ĐHSP Đà Nẵng",
   "suitableFor": [
     "Bạn muốn vận động nhẹ đến vừa mà không cần tập theo đội hình quá đông",
     "Bạn muốn tìm bạn đánh cầu đều đặn để cải thiện kỹ thuật và thể lực"
@@ -31,13 +31,11 @@
   ],
   "activities": [
     {
-      "title": "Khởi động, tập di chuyển và kỹ thuật phông – bỏ nhỏ cơ bản"
+      "title": "UED Badminton Championships - Season 4"
     },
     {
-      "title": "Đánh giao hữu đơn và đôi phân cặp theo trình độ"
-    },
-    {
-      "title": "Tổ chức giải cầu lông giao lưu cho sinh viên UED"
+      "title": "Giải cầu lông các câu lạc bộ quận Liên Chiểu mở rộng năm 2022",
+      "note": "Tham gia giải cầu lông các câu lạc bộ quận Liên Chiểu mở rộng năm 2022"
     }
   ],
   "faq": [
@@ -60,5 +58,16 @@
     "clb-aerobic-shine-your-life",
     "clb-co-vua-ued"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-cau-long-ued/01.webp",
+    "/banners/clb-cau-long-ued/02.webp",
+    "/banners/clb-cau-long-ued/03.webp",
+    "/banners/clb-cau-long-ued/04.webp"
+  ],
+  "foundedDate": "14/02/2022",
+  "leader": "Nguyễn Trà Giang",
+  "joinConditions": [
+    "Tất cả sinh viên trường ĐHSP Đà Nẵng"
+  ]
 }

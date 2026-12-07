@@ -17,10 +17,10 @@
   "color": "#881337",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
-  "schedule": "Theo lịch tập thông báo trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "schedule": "Thứ 2 · 17h30 · hàng tuần | Thứ 4 · 17h30 · hàng tuần",
+  "location": "Trường ĐH Sư Phạm",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Yêu thích nhảy múa; chưa từng học nhảy bài bản vẫn có thể ứng tuyển.",
+  "requirements": "Sinh viên trường đại học sư phạm đam mê nhảy múa",
   "suitableFor": [
     "Bạn thích nhảy hiện đại, cảm nhạc và muốn tự tin giải phóng hình thể",
     "Bạn thích không khí tập luyện sôi nổi cùng tập thể để lên sân khấu"
@@ -61,5 +61,17 @@
     "clb-dks"
   ],
   "sourceNote": "Xếp vào nhóm Nghệ thuật theo tên Fanpage chính thức (Dance club).",
-  "updatedAt": "2026-12-06"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-diw/01.webp",
+    "/banners/clb-diw/02.webp",
+    "/banners/clb-diw/03.webp",
+    "/banners/clb-diw/04.webp",
+    "/banners/clb-diw/05.webp"
+  ],
+  "foundedDate": "17/05/2022",
+  "leader": "Ngô Thị Kiều Liên",
+  "joinConditions": [
+    "Sinh viên trường đại học sư phạm đam mê nhảy múa"
+  ]
 }

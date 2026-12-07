@@ -18,10 +18,10 @@
   "color": "#334155",
   "beginnerFriendly": true,
   "timeCommitment": "it",
-  "schedule": "Theo lịch thông báo trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "schedule": "Thứ Sáu · 18h00 · Hằng tuần",
+  "location": "Phòng B3-301 (thường tổ chức tại các giảng đường trong trường, dùng cho các buổi sinh hoạt, gặp mặt đầu năm)",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Không bắt buộc học ngành Luật hay Giáo dục công dân.",
+  "requirements": "Đối tượng: Là sinh viên đang theo học tại Khoa Luật và Khoa học Chính trị (Trường Đại học Sư phạm – Đại học Đà Nẵng).",
   "suitableFor": [
     "Bạn muốn hiểu rõ các tình huống pháp lý thiết thực trong đời sống",
     "Bạn thích tranh biện, phân tích tình huống hoặc làm truyền thông giáo dục"
@@ -61,5 +61,20 @@
     "doi-tu-quan-ky-tuc-xa",
     "clb-nghiep-vu-su-pham"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-tuyen-truyen-phap-luat-ued/01.webp",
+    "/banners/clb-tuyen-truyen-phap-luat-ued/02.webp",
+    "/banners/clb-tuyen-truyen-phap-luat-ued/03.webp",
+    "/banners/clb-tuyen-truyen-phap-luat-ued/04.webp",
+    "/banners/clb-tuyen-truyen-phap-luat-ued/05.webp"
+  ],
+  "foundedDate": "09/01/2025",
+  "leader": "Hồ Trí Thuận - lớp sinh hoạt: 25SPL",
+  "joinConditions": [
+    "Đối tượng: Là sinh viên đang theo học tại Khoa Luật và Khoa học Chính trị (Trường Đại học Sư phạm – Đại học Đà Nẵng).",
+    "Sở thích và định hướng: Yêu thích và có tinh thần chủ động tìm hiểu về pháp luật.",
+    "Thái độ hoạt động: Có tinh thần trách nhiệm, nhiệt huyết và chủ động tham gia các hoạt động, dự án tuyên truyền của CLB.",
+    "Quy trình xét tuyển: Ứng viên cần điền đơn đăng ký online trong đợt tuyển quân (thường tổ chức vào đầu năm học mới, khoảng tháng 9) và vượt qua vòng phỏng vấn trực tiếp cùng Ban Chủ nhiệm."
+  ]
 }

@@ -18,10 +18,10 @@
   "color": "#A21CAF",
   "beginnerFriendly": true,
   "timeCommitment": "it",
-  "schedule": "Theo lịch tập thông báo trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "schedule": "Linh hoạt theo lịch rảnh của các thành viên",
+  "location": "Linh hoạt theo từng tuần",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Không yêu cầu độ dẻo sẵn hay kinh nghiệm biểu diễn.",
+  "requirements": "Là sinh viên đang học tập tại trường Đại học Sư phạm - Đại học Đà Nẵng",
   "suitableFor": [
     "Bạn muốn vận động theo nhạc để tăng sức bền và xả stress sau giờ học",
     "Bạn thích bầu không khí tập luyện vui vẻ, đều nhịp cùng tập thể"
@@ -32,13 +32,16 @@
   ],
   "activities": [
     {
-      "title": "Buổi tập aerobic theo nhạc từ mức cơ bản đến nâng cao"
+      "title": "Xuân tình nguyện 2027",
+      "note": "Tổ chức hoạt động “Xuân tình nguyện 2027”"
     },
     {
-      "title": "Dàn dựng bài đồng diễn thể dục nhịp điệu theo nhóm"
+      "title": "Trung thu cho em 2026",
+      "note": "Tổ chức chương trình “Trung thu cho em 2026”"
     },
     {
-      "title": "Biểu diễn góp mặt tại hội thao và sự kiện sinh viên"
+      "title": "Team building 2026 - Be brave, be diferent",
+      "note": "Tổ chức và tham gia chương trình “Team building 2026 - Be brave, be diferent”"
     }
   ],
   "faq": [
@@ -61,5 +64,16 @@
     "clb-cau-long-ued",
     "clb-guitar-su-pham-da-nang"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-aerobic-shine-your-life/01.webp",
+    "/banners/clb-aerobic-shine-your-life/02.webp",
+    "/banners/clb-aerobic-shine-your-life/03.webp",
+    "/banners/clb-aerobic-shine-your-life/04.webp"
+  ],
+  "foundedDate": "04/12/2019",
+  "leader": "Võ Ngọc Bảo Trâm",
+  "joinConditions": [
+    "Là sinh viên đang học tập tại trường Đại học Sư phạm - Đại học Đà Nẵng"
+  ]
 }

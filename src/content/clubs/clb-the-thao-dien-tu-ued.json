@@ -18,10 +18,10 @@
   "color": "#5B21B6",
   "beginnerFriendly": true,
   "timeCommitment": "it",
-  "schedule": "Theo lịch giải đấu và sinh hoạt trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng & trực tuyến",
+  "schedule": "Không cố định; đa phần sinh hoạt online, riêng tháng 3–5 tổ chức 2 lần/tháng.",
+  "location": "Linh hoạt tại quán cà phê, sinh hoạt trực tuyến hoặc địa điểm tổ chức các giải đấu của CLB.",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Không cần rank cao nếu bạn tham gia mảng tổ chức, truyền thông hoặc giao lưu.",
+  "requirements": "Chỉ cần có đam mê với Esports, hòa đồng, trách nhiệm và muốn đồng hành cùng tập thể.",
   "suitableFor": [
     "Bạn yêu thích esports và muốn tìm đồng đội thi đấu văn minh cùng trường",
     "Bạn thích tổ chức giải đấu, làm truyền thông, thiết kế hoặc bình luận game"
@@ -32,13 +32,20 @@
   ],
   "activities": [
     {
-      "title": "Tổ chức các giải đấu giao lưu esports cho sinh viên UED"
+      "title": "Giải đấu nội bộ & Giao lưu sinh viên (UED Esports Cup / Giải Tứ Phương Đại Chiến)",
+      "note": "Tổ chức các giải đấu định kỳ hàng tuần và theo mùa giải cho các bộ môn như Liên Quân Mobile, Liên Minh Huyền Thoại."
     },
     {
-      "title": "Thành lập đội tuyển giao hữu và tham dự giải sinh viên khu vực"
+      "title": "Thi đấu giao hữu liên trường & Giải sinh viên toàn quốc",
+      "note": "Đại diện sinh viên ĐH Sư phạm Đà Nẵng tranh tài tại các giải cấp ĐH Đà Nẵng, giao lưu với các trường bạn (ĐH Bách Khoa, FPT Polytechnic) và giải thể thao điện tử sinh viên toàn quốc (FanG Campus Championship)."
     },
     {
-      "title": "Học hỏi kỹ năng vận hành giải đấu, media và bình luận trận đấu"
+      "title": "Workshop & Sự kiện cộng đồng Esports",
+      "note": "Phối hợp cùng các đơn vị, nhà phát hành tổ chức hội thảo định hướng nghề nghiệp ngành game, giao lưu tuyển thủ chuyên nghiệp (GAM Taki) và tuyên truyền kỹ năng an toàn an ninh mạng."
+    },
+    {
+      "title": "Hoạt động ngoại khóa & Tình nguyện",
+      "note": "Kết hợp giao lưu gắn kết thành viên (sinh nhật CLB, teambuilding) cùng các hoạt động tình nguyện, hưởng ứng phong trào Đoàn – Hội của nhà trường."
     }
   ],
   "faq": [
@@ -61,5 +68,16 @@
     "clb-dks",
     "clb-khoi-nghiep-doi-moi-sang-tao-ued"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-the-thao-dien-tu-ued/01.webp",
+    "/banners/clb-the-thao-dien-tu-ued/02.webp",
+    "/banners/clb-the-thao-dien-tu-ued/03.webp",
+    "/banners/clb-the-thao-dien-tu-ued/04.webp"
+  ],
+  "foundedDate": "25/05/2022",
+  "leader": "Tống Khánh Vy",
+  "joinConditions": [
+    "Chỉ cần có đam mê với Esports, hòa đồng, trách nhiệm và muốn đồng hành cùng tập thể."
+  ]
 }

@@ -2,6 +2,7 @@ import type { CSSProperties } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ClubBannerSlider } from "@/components/ClubBannerSlider";
 import { ClubFacts } from "@/components/ClubFacts";
 import { ClubLogo3D } from "@/components/ClubLogo3D";
 import { ClubRow } from "@/components/ClubRow";
@@ -164,16 +165,45 @@ export default async function ClubDetailPage({ params }: ClubPageProps) {
           </div>
         </section>
 
+        {club.banners && club.banners.length > 0 ? (
+          <ClubBannerSlider banners={club.banners} clubName={club.name} />
+        ) : null}
+
         <ClubFacts club={club} />
 
         <div className="detail-stack">
           <section className="detail-section glass-card" aria-labelledby="about-heading">
             <h2 id="about-heading">Về CLB</h2>
             <p>{club.about}</p>
+            {club.motto || club.slogan ? (
+              <div className="club-motto-box">
+                {club.motto ? (
+                  <p>
+                    <strong>Tôn chỉ:</strong> “{club.motto}”
+                  </p>
+                ) : null}
+                {club.slogan ? (
+                  <p>
+                    <strong>Slogan:</strong> “{club.slogan}”
+                  </p>
+                ) : null}
+              </div>
+            ) : null}
             <p style={{ color: "var(--ink-soft)" }}>
               Mức thời gian dự kiến: {TIME_COMMITMENT_LABELS[club.timeCommitment]}.
             </p>
           </section>
+
+          {club.joinConditions && club.joinConditions.length > 0 ? (
+            <section className="detail-section glass-card" aria-labelledby="conditions-heading">
+              <h2 id="conditions-heading">Điều kiện tham gia</h2>
+              <ul className="plain-list">
+                {club.joinConditions.map((cond) => (
+                  <li key={cond}>{cond}</li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
 
           <section className="detail-section glass-card" aria-labelledby="activities-heading">
             <h2 id="activities-heading">Hoạt động tiêu biểu</h2>

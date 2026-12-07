@@ -18,10 +18,10 @@
   "color": "#2540D9",
   "beginnerFriendly": true,
   "timeCommitment": "it",
-  "schedule": "Theo lịch thông báo trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "schedule": "Chủ yếu tối thứ 4 · 19:30 · 3 lần/tháng",
+  "location": "Linh hoạt offline và online xen kẽ (theo dõi thông báo trên Fanpage trước mỗi buổi sinh hoạt).",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Không yêu cầu trình độ đầu vào cao.",
+  "requirements": "Cộng đồng mở: sinh viên có thể tham gia tự do các buổi sinh hoạt theo thông báo trên Fanpage.",
   "suitableFor": [
     "Bạn muốn tập nói tiếng Anh đều đặn nhưng còn ngại phát âm sai",
     "Bạn cần một nhóm bạn cùng thực hành giao tiếp thực tế"
@@ -32,14 +32,16 @@
   ],
   "activities": [
     {
-      "title": "Thảo luận tiếng Anh theo chủ đề gần gũi",
-      "note": "Chia nhóm nhỏ"
+      "title": "Sinh hoạt chuyên đề & Rèn luyện kỹ năng giao tiếp hàng tuần",
+      "note": "Linh hoạt giữa buổi học thuật trực tuyến (chia sẻ ngữ pháp, luyện đề) và buổi gặp mặt trực tiếp (trò chơi ngôn ngữ, thực hành nói tiếng Anh theo chủ đề) giúp rèn phản xạ tự nhiên."
     },
     {
-      "title": "Trò chơi mở rộng từ vựng và phản xạ nhanh"
+      "title": "Chuỗi Workshop & Talkshow kỹ năng",
+      "note": "Mời diễn giả, giảng viên chia sẻ bí quyết học ngoại ngữ, kỹ năng mềm và cơ hội nghề nghiệp qua tiếng Anh (Talkshow “More than a language: Unlocking opportunities through English”, Workshop “Yêu tiếng Anh - Tiếng Anh sẽ yêu lại mình”)."
     },
     {
-      "title": "Sự kiện giao lưu ngoại ngữ cùng sinh viên toàn trường"
+      "title": "Lớp học tình nguyện Tri thức cho em",
+      "note": "Hoạt động cộng đồng tiêu biểu của CLB, nơi thành viên trực tiếp đứng lớp dạy tiếng Anh miễn phí và tổ chức sân chơi cho trẻ em, học sinh có hoàn cảnh khó khăn."
     }
   ],
   "faq": [
@@ -62,5 +64,17 @@
     "clb-ky-nang-fsc",
     "clb-du-lich"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-tieng-anh-ecec/01.webp",
+    "/banners/clb-tieng-anh-ecec/02.webp",
+    "/banners/clb-tieng-anh-ecec/03.webp",
+    "/banners/clb-tieng-anh-ecec/04.webp"
+  ],
+  "foundedDate": "04/01/2010",
+  "leader": "Nguyễn Huỳnh Nhật Hậu",
+  "joinConditions": [
+    "Cộng đồng mở: sinh viên có thể tham gia tự do các buổi sinh hoạt theo thông báo trên Fanpage.",
+    "Thành viên chính thức: đăng ký qua link tuyển thành viên (không cần phỏng vấn), được phân ban đúng sở thích và thế mạnh; tân sinh viên lỡ đợt đăng ký có thể nhắn trực tiếp Fanpage để được hỗ trợ."
+  ]
 }

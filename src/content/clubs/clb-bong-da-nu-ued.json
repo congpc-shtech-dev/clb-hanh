@@ -16,10 +16,10 @@
   "color": "#15803D",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
-  "schedule": "Theo lịch sân thông báo trên Fanpage",
-  "location": "Sân bóng đá khu vực ĐH Sư phạm Đà Nẵng",
+  "schedule": "Linh hoạt theo lịch rảnh của thành viên",
+  "location": "Sân bóng đá trường ĐHSP Đà Nẵng",
   "fee": "Chia tiền sân/quỹ đội công khai theo thông báo CLB",
-  "requirements": "Nữ sinh viên yêu thích vận động; mới tập đá bóng vẫn tham gia được.",
+  "requirements": "Tất cả nữ sinh yêu thích bóng đá",
   "suitableFor": [
     "Bạn là nữ sinh viên thích chạy sân, giải tỏa căng thẳng cùng đồng đội",
     "Bạn muốn học kỹ thuật chuyền, đỡ bóng và thi đấu giao hữu"
@@ -59,5 +59,16 @@
     "clb-cau-long-ued",
     "clb-trong-tai-ued"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-bong-da-nu-ued/01.webp",
+    "/banners/clb-bong-da-nu-ued/02.webp",
+    "/banners/clb-bong-da-nu-ued/03.webp",
+    "/banners/clb-bong-da-nu-ued/04.webp"
+  ],
+  "foundedDate": "12/12/2022",
+  "leader": "Bùi Ngô Diệu Ly",
+  "joinConditions": [
+    "Tất cả nữ sinh yêu thích bóng đá"
+  ]
 }

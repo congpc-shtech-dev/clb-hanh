@@ -18,10 +18,10 @@
   "color": "#0F766E",
   "beginnerFriendly": true,
   "timeCommitment": "it",
-  "schedule": "Theo lịch thông báo trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "schedule": "Thứ 6 · 18h · Liên hệ fanpage của CLB.",
+  "location": "Toà B3",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Chưa từng đạt danh hiệu Sinh viên 5 Tốt vẫn tham gia được.",
+  "requirements": "CLB hướng đến sinh viên có mong muốn phấn đấu, rèn luyện và lan tỏa phong trào Sinh viên 5 Tốt.",
   "suitableFor": [
     "Bạn muốn đặt mục tiêu rõ ràng cho năm học từ năm nhất",
     "Bạn muốn hiểu các tiêu chí Sinh viên 5 Tốt và cách chuẩn bị hồ sơ"
@@ -32,13 +32,12 @@
   ],
   "activities": [
     {
-      "title": "Chia sẻ kinh nghiệm đạt 5 tiêu chí Sinh viên 5 Tốt"
+      "title": "Chiến dịch tình nguyện “Trạm Yêu Thương 2026”",
+      "note": "Tổ chức trao tặng những phần quà đến lao công, bảo vệ và những người lao động thầm lặng trên các tuyến phố đêm tại Đà Nẵng, lan tỏa tinh thần sẻ chia và yêu thương."
     },
     {
-      "title": "Tọa đàm học tập, nghiên cứu khoa học và hội nhập"
-    },
-    {
-      "title": "Phối hợp hoạt động tình nguyện, rèn luyện thể lực cùng Hội Sinh viên"
+      "title": "Ngày hội giao lưu sinh viên Quốc tế chào đón năm mới",
+      "note": "Tổ chức giao lưu văn hóa giữa sinh viên Việt Nam và quốc tế thông qua trò chơi dân gian, gian hàng ẩm thực và các hoạt động trải nghiệm Tết truyền thống."
     }
   ],
   "faq": [
@@ -61,5 +60,16 @@
     "clb-nghiep-vu-su-pham",
     "clb-tuyen-truyen-phap-luat-ued"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-sinh-vien-5-tot/01.webp",
+    "/banners/clb-sinh-vien-5-tot/02.webp",
+    "/banners/clb-sinh-vien-5-tot/03.webp",
+    "/banners/clb-sinh-vien-5-tot/04.webp"
+  ],
+  "foundedDate": "05/12/2019",
+  "leader": "Đặng Phạm Ngọc Lan",
+  "joinConditions": [
+    "CLB hướng đến sinh viên có mong muốn phấn đấu, rèn luyện và lan tỏa phong trào Sinh viên 5 Tốt."
+  ]
 }

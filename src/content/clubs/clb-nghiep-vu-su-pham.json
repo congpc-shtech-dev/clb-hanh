@@ -18,10 +18,10 @@
   "color": "#1D4ED8",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
-  "schedule": "Theo lịch thông báo trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "schedule": "Thứ 4 · 18h30 · Liên hệ fanpage của CLB.",
+  "location": "Tòa B3",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Sinh viên năm nhất chưa từng đứng lớp vẫn tham gia được.",
+  "requirements": "Tất cả sinh viên có mong muốn tham gia, học hỏi, trải nghiệm và đồng hành cùng CLB Nghiệp vụ Sư phạm.",
   "suitableFor": [
     "Bạn theo học các ngành sư phạm và muốn luyện tay nghề từ sớm",
     "Bạn muốn cải thiện khả năng trình bày, giải thích mạch lạc"
@@ -32,13 +32,12 @@
   ],
   "activities": [
     {
-      "title": "Thực hành giảng thử và nhận góp ý trực tiếp"
+      "title": "Cuộc thi thiết kế poster “Từ phấn trắng đến màu cờ”",
+      "note": "Sân chơi sáng tạo dành cho sinh viên, nhằm tôn vinh hình ảnh người thầy, mái trường và tình yêu quê hương, đất nước qua nghệ thuật thiết kế poster."
     },
     {
-      "title": "Thảo luận xử lý tình huống lớp học thực tế"
-    },
-    {
-      "title": "Chuẩn bị và đồng hành các hội thi nghiệp vụ sư phạm"
+      "title": "Chương trình tình nguyện “Chạm Nắng Hạ – Gieo mùa yêu thương” 2025",
+      "note": "Tổ chức trao quà cho người dân khó khăn, giao lưu, vui chơi và hỗ trợ trẻ em tại xã Quế Xuân 2, huyện Quế Sơn, Quảng Nam."
     }
   ],
   "faq": [
@@ -61,5 +60,16 @@
     "clb-ky-nang-fsc",
     "clb-sinh-vien-5-tot"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-nghiep-vu-su-pham/01.webp",
+    "/banners/clb-nghiep-vu-su-pham/02.webp",
+    "/banners/clb-nghiep-vu-su-pham/03.webp",
+    "/banners/clb-nghiep-vu-su-pham/04.webp"
+  ],
+  "foundedDate": "25/04/2021",
+  "leader": "Trần Thị Anh Thư",
+  "joinConditions": [
+    "Tất cả sinh viên có mong muốn tham gia, học hỏi, trải nghiệm và đồng hành cùng CLB Nghiệp vụ Sư phạm."
+  ]
 }

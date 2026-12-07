@@ -16,10 +16,10 @@
   "color": "#C2410C",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
-  "schedule": "Theo lịch tập sân thông báo trên Fanpage",
-  "location": "Sân bóng chuyền ĐH Sư phạm Đà Nẵng",
+  "schedule": "Linh hoạt",
+  "location": "Sân bóng chuyền Trường Đại học Sư phạm - Đại học Đà Nẵng",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Không yêu cầu chiều cao nổi bật, chỉ cần chịu khó luyện tập.",
+  "requirements": "Sinh viên đang học tại Trường ĐHSP - ĐHĐN nói riêng và các trường đại học lân cận nói chung",
   "suitableFor": [
     "Bạn thích môn thể thao đồng đội sôi nổi và muốn rèn phản xạ",
     "Bạn muốn duy trì thói quen vận động buổi chiều cùng bạn bè"
@@ -30,13 +30,12 @@
   ],
   "activities": [
     {
-      "title": "Tập kỹ thuật đệm, phát bóng và phối hợp vị trí trên sân"
+      "title": "Giải bóng chuyền các câu lạc bộ thành phố Đà Nẵng năm 2025",
+      "note": "Tham gia giải bóng chuyền các câu lạc bộ thành phố Đà Nẵng năm 2025"
     },
     {
-      "title": "Đánh tập nội bộ và giao hữu với các đơn vị bạn"
-    },
-    {
-      "title": "Tham gia các giải bóng chuyền sinh viên cấp trường và đại học"
+      "title": "Giải bóng chuyền Truyền thông Thanh niên Đà Nẵng lần thứ III tranh cup “Quang Army”",
+      "note": "Tham gia giải bóng chuyền Truyền thông Thanh niên Đà Nẵng lần thứ III tranh cup “Quang Army”"
     }
   ],
   "faq": [
@@ -59,5 +58,17 @@
     "clb-bong-da-nu-ued",
     "clb-trong-tai-ued"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-bong-chuyen-ued/01.webp",
+    "/banners/clb-bong-chuyen-ued/02.webp",
+    "/banners/clb-bong-chuyen-ued/03.webp",
+    "/banners/clb-bong-chuyen-ued/04.webp"
+  ],
+  "foundedDate": "09/04/2021",
+  "leader": "Nguyễn Thị Thu Hiền",
+  "joinConditions": [
+    "Sinh viên đang học tại Trường ĐHSP - ĐHĐN nói riêng và các trường đại học lân cận nói chung",
+    "Có niềm đam mê và tinh thần nhiệt huyết với bộ môn bóng chuyền"
+  ]
 }

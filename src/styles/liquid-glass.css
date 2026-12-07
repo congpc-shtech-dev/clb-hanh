@@ -820,6 +820,558 @@ html[data-theme="dark"] .step-item {
   padding-left: var(--s-5, 1.25rem);
 }
 
+/* Rich 6-cell facts bar (3 cols x 2 rows on Desktop, 2 cols on iPad, 1 col on Mobile) */
+.facts-bar--rich {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.facts-bar--rich .facts-bar__cell:nth-child(3n + 1) {
+  border-left: 0;
+}
+
+.facts-bar--rich .facts-bar__cell:nth-child(n + 4) {
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 960px) {
+  .facts-bar--rich {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .facts-bar--rich .facts-bar__cell:nth-child(3n + 1) {
+    border-left: 1px solid var(--line);
+  }
+
+  .facts-bar--rich .facts-bar__cell:nth-child(odd) {
+    border-left: 0;
+  }
+
+  .facts-bar--rich .facts-bar__cell:nth-child(n + 3) {
+    border-top: 1px solid var(--line);
+  }
+}
+
+@media (max-width: 480px) {
+  .facts-bar--rich {
+    grid-template-columns: 1fr;
+  }
+}
+
+.club-motto-box {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 0.85rem 1.1rem;
+  border-radius: 14px;
+  border-left: 3px solid var(--club);
+  background: var(--club-soft);
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+
+.club-motto-box p {
+  margin: 0;
+}
+
+/* Chromatic Prism Liquid Glass Banner Carousel on /clb/[slug] */
+.prism-banner {
+  margin-bottom: var(--s-8);
+}
+
+.prism-banner__frame {
+  position: relative;
+  padding: 2.5px;
+  border-radius: 26px;
+  background: conic-gradient(
+    from var(--prism-angle),
+    color-mix(in srgb, var(--club-led) 82%, white) 0deg,
+    rgb(56 189 248 / 0.78) 72deg,
+    rgb(167 139 250 / 0.75) 144deg,
+    rgb(244 114 182 / 0.72) 216deg,
+    rgb(250 204 21 / 0.68) 288deg,
+    color-mix(in srgb, var(--club-led) 82%, white) 360deg
+  );
+  box-shadow:
+    0 18px 46px rgb(15 23 42 / 0.16),
+    0 0 28px color-mix(in srgb, var(--club-led) 18%, transparent);
+  animation: m-prism-orbit 12s linear infinite;
+}
+
+html[data-theme="dark"] .prism-banner__frame {
+  box-shadow:
+    0 22px 54px rgb(0 0 0 / 0.56),
+    0 0 36px color-mix(in srgb, var(--club-led) 28%, transparent);
+}
+
+.prism-banner__viewport {
+  position: relative;
+  width: 100%;
+  height: clamp(240px, 46vw, 490px);
+  border-radius: 23.5px;
+  overflow: hidden;
+  background: #0F172A;
+  isolation: isolate;
+  outline: none;
+  box-shadow:
+    inset 1px 1px 0 rgb(255 255 255 / 0.42),
+    inset -1px -1px 0 rgb(255 255 255 / 0.14);
+}
+
+.prism-banner__viewport:focus-visible {
+  box-shadow: 0 0 0 3px var(--brand);
+}
+
+.prism-banner__slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(1.06) translate3d(3.5%, 0, 0);
+  filter: brightness(1.08) saturate(1.15);
+  transition:
+    opacity 760ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 920ms cubic-bezier(0.22, 1, 0.36, 1),
+    filter 760ms ease;
+  z-index: 1;
+}
+
+.prism-banner__viewport--prev .prism-banner__slide {
+  transform: scale(1.06) translate3d(-3.5%, 0, 0);
+}
+
+.prism-banner__slide.is-active {
+  opacity: 1;
+  pointer-events: auto;
+  transform: scale(1) translate3d(0, 0, 0);
+  filter: brightness(1) saturate(1);
+  z-index: 2;
+}
+
+.prism-banner__backdrop {
+  position: absolute;
+  inset: -10%;
+  width: 120%;
+  height: 120%;
+  object-fit: cover;
+  filter: blur(26px) saturate(1.4) brightness(0.58);
+  transform: scale(1.06);
+}
+
+.prism-banner__zoom-trigger {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.prism-banner__img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center center;
+  display: block;
+  filter: drop-shadow(0 10px 28px rgb(0 0 0 / 0.42));
+}
+
+/* Prismatic glass refraction facets & specular light layers */
+.prism-banner__facets {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      128deg,
+      rgb(255 255 255 / 0.22) 0%,
+      rgb(125 211 252 / 0.08) 14%,
+      transparent 30%,
+      transparent 72%,
+      rgb(196 181 253 / 0.1) 86%,
+      rgb(244 114 182 / 0.14) 100%
+    ),
+    linear-gradient(180deg, rgb(15 23 42 / 0.28) 0%, transparent 26%, transparent 74%, rgb(15 23 42 / 0.46) 100%);
+  box-shadow:
+    inset 1.5px 1.5px 0 rgb(255 255 255 / 0.45),
+    inset -1.5px -1.5px 0 rgb(125 211 252 / 0.28);
+  border-radius: inherit;
+}
+
+.prism-banner__glare {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 280ms ease;
+  background: radial-gradient(
+    320px circle at var(--bx, 50%) var(--by, 50%),
+    rgb(255 255 255 / 0.24) 0%,
+    rgb(56 189 248 / 0.12) 32%,
+    rgb(244 114 182 / 0.08) 58%,
+    transparent 76%
+  );
+  mix-blend-mode: screen;
+}
+
+.prism-banner:hover .prism-banner__glare {
+  opacity: 1;
+}
+
+.prism-banner__sweep {
+  position: absolute;
+  inset: -20% -60%;
+  z-index: 4;
+  pointer-events: none;
+  background: linear-gradient(
+    112deg,
+    transparent 26%,
+    rgb(56 189 248 / 0.22) 39%,
+    rgb(255 255 255 / 0.48) 49%,
+    rgb(192 132 252 / 0.26) 56%,
+    rgb(250 204 21 / 0.18) 63%,
+    transparent 75%
+  );
+  mix-blend-mode: screen;
+  animation: m-prism-sweep 900ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Floating Liquid Glass HUD controls */
+.prism-banner__top-hud {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  right: 14px;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.prism-banner__badge,
+.prism-banner__expand,
+.prism-banner__nav,
+.prism-banner__dots,
+.prism-lightbox__caption,
+.prism-lightbox__close {
+  pointer-events: auto;
+  border: 1px solid rgb(255 255 255 / 0.32);
+  background: rgb(15 23 42 / 0.48);
+  color: #FFFFFF;
+  -webkit-backdrop-filter: blur(14px) saturate(180%);
+  backdrop-filter: blur(14px) saturate(180%);
+  box-shadow:
+    inset 1px 1px 0 rgb(255 255 255 / 0.32),
+    0 6px 18px rgb(0 0 0 / 0.28);
+}
+
+.prism-banner__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0.38rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.prism-banner__dot-live {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--club-led);
+  box-shadow: 0 0 10px var(--club-led);
+}
+
+.prism-banner__counter {
+  padding-left: 6px;
+  border-left: 1px solid rgb(255 255 255 / 0.28);
+  font-variant-numeric: tabular-nums;
+  opacity: 0.92;
+}
+
+.prism-banner__expand {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 0.35rem 0.78rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 160ms ease, background-color 160ms ease, border-color 160ms ease;
+}
+
+.prism-banner__expand:hover {
+  background: rgb(15 23 42 / 0.72);
+  border-color: rgb(255 255 255 / 0.54);
+  transform: scale(1.04);
+}
+
+/* Fullscreen Lightbox Modal */
+.prism-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: rgb(6 10 20 / 0.88);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  backdrop-filter: blur(18px) saturate(140%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  animation: m-lightbox-in 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes m-lightbox-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.prism-lightbox__top {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  right: 16px;
+  z-index: 122;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  pointer-events: none;
+}
+
+.prism-lightbox__caption {
+  padding: 0.45rem 0.95rem;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.prism-lightbox__close {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 160ms ease, background-color 160ms ease;
+}
+
+.prism-lightbox__close:hover {
+  background: rgb(239 68 68 / 0.72);
+  transform: scale(1.06);
+}
+
+.prism-lightbox__stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 96vw;
+  max-height: 86vh;
+}
+
+.prism-lightbox__img {
+  max-width: min(92vw, 1280px);
+  max-height: 84vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 16px;
+  border: 1px solid rgb(255 255 255 / 0.24);
+  box-shadow: 0 28px 72px rgb(0 0 0 / 0.65);
+  display: block;
+}
+
+.prism-lightbox__nav--prev {
+  left: 8px;
+}
+
+.prism-lightbox__nav--next {
+  right: 8px;
+}
+
+.prism-banner__nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease;
+}
+
+.prism-banner__nav--prev {
+  left: 14px;
+}
+
+.prism-banner__nav--next {
+  right: 14px;
+}
+
+.prism-banner__nav:hover {
+  background: rgb(15 23 42 / 0.72);
+  border-color: rgb(255 255 255 / 0.56);
+  transform: translateY(-50%) scale(1.08);
+}
+
+.prism-banner__nav:active {
+  transform: translateY(-50%) scale(0.95);
+}
+
+.prism-banner__dots {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  max-width: calc(100% - 28px);
+}
+
+.prism-banner__dot {
+  position: relative;
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.42);
+  cursor: pointer;
+  overflow: hidden;
+  transition: width 260ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease;
+}
+
+.prism-banner__dot:hover {
+  background: rgb(255 255 255 / 0.72);
+}
+
+.prism-banner__dot.is-active {
+  width: 30px;
+  background: rgb(255 255 255 / 0.28);
+}
+
+.prism-banner__dot-fill {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: #FFFFFF;
+  transform-origin: left center;
+  transform: scaleX(1);
+}
+
+.prism-banner__dot-fill.is-running {
+  animation: m-prism-progress 4200ms linear forwards;
+}
+
+@keyframes m-prism-orbit {
+  to {
+    --prism-angle: 360deg;
+  }
+}
+
+@keyframes m-prism-sweep {
+  0% {
+    transform: translateX(-55%);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateX(65%);
+    opacity: 0;
+  }
+}
+
+@keyframes m-prism-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (max-width: 640px) {
+  .prism-banner__frame {
+    border-radius: 20px;
+  }
+
+  .prism-banner__viewport {
+    height: clamp(220px, 60vw, 320px);
+    border-radius: 17.5px;
+  }
+
+  .prism-banner__top-hud {
+    top: 10px;
+    left: 10px;
+    right: 10px;
+  }
+
+  .prism-banner__badge {
+    font-size: 0.75rem;
+    padding: 0.3rem 0.68rem;
+    gap: 6px;
+  }
+
+  .prism-banner__expand {
+    padding: 0.3rem 0.55rem;
+  }
+
+  .prism-banner__expand-text {
+    display: none;
+  }
+
+  .prism-banner__nav {
+    width: 38px;
+    height: 38px;
+  }
+
+  .prism-banner__nav--prev {
+    left: 8px;
+  }
+
+  .prism-banner__nav--next {
+    right: 8px;
+  }
+
+  .prism-banner__dots {
+    bottom: 10px;
+    padding: 5px 8px;
+  }
+}
+
 .glass-card .activity-list,
 .glass-card .faq-list,
 .glass-card .plain-list {
@@ -2139,6 +2691,10 @@ html[data-theme="dark"] .btn--feedback:hover {
   .search-santa__arm-front,
   .search-santa__sack,
   .search-santa__pom,
+  .prism-banner__frame,
+  .prism-banner__slide,
+  .prism-banner__sweep,
+  .prism-banner__dot-fill,
   .site-header__bar .site-nav__link,
   .mobile-tabbar,
   .mobile-tabbar__link,

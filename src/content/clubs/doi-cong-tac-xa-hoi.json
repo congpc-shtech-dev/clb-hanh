@@ -16,10 +16,10 @@
   "color": "#BE123C",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
-  "schedule": "Theo lịch sinh hoạt và chiến dịch trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng & các điểm thiện nguyện",
+  "schedule": "Thứ 5 · 19h00 · Hàng tuần",
+  "location": "Sảnh c3",
   "fee": "Không thu phí đầu vào; chi phí chuyến đi công khai theo từng chương trình",
-  "requirements": "Không yêu cầu kinh nghiệm tình nguyện trước đó.",
+  "requirements": "Có tinh thần tình nguyện, trách nhiệm, kiên trì, hòa đồng",
   "suitableFor": [
     "Bạn muốn đóng góp thời gian, sức trẻ cho các hoạt động vì cộng đồng",
     "Bạn muốn rèn kỹ năng tổ chức, vận động và sống gắn bó với đồng đội"
@@ -59,5 +59,17 @@
     "doi-sinh-vien-tinh-nguyen-quoc-te-ued",
     "clb-dia-ly-moi-truong"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/doi-cong-tac-xa-hoi/01.webp",
+    "/banners/doi-cong-tac-xa-hoi/02.webp",
+    "/banners/doi-cong-tac-xa-hoi/03.webp",
+    "/banners/doi-cong-tac-xa-hoi/04.webp",
+    "/banners/doi-cong-tac-xa-hoi/05.webp"
+  ],
+  "foundedDate": "22/02/2002",
+  "leader": "Hiên Dũng",
+  "joinConditions": [
+    "Có tinh thần tình nguyện, trách nhiệm, kiên trì, hòa đồng"
+  ]
 }

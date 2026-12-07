@@ -18,10 +18,10 @@
   "color": "#115E59",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
-  "schedule": "Theo lịch sự kiện và sinh hoạt trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng & các điểm giao lưu",
+  "schedule": "Liên hệ fanpage của Đội. · Liên hệ fanpage của Đội. · Liên hệ fanpage của Đội.",
+  "location": "Liên hệ fanpage của Đội.",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Không bắt buộc nói ngoại ngữ lưu loát ngay từ đầu, ưu tiên sự chủ động.",
+  "requirements": "Là sinh viên Trường Đại học Sư phạm – Đại học Đà Nẵng.",
   "suitableFor": [
     "Bạn thích giao lưu văn hóa, hỗ trợ bạn bè quốc tế và tham gia sự kiện",
     "Bạn muốn kết hợp hoạt động tình nguyện với thực hành ngoại ngữ"
@@ -32,13 +32,16 @@
   ],
   "activities": [
     {
-      "title": "Hỗ trợ đón tiếp và đồng hành cùng sinh viên quốc tế tại UED"
+      "title": "Giao lưu văn hóa quốc tế",
+      "note": "Kết nối sinh viên UED với sinh viên quốc tế, tạo cơ hội tìm hiểu văn hóa và phong tục các quốc gia."
     },
     {
-      "title": "Tham gia các chương trình giao lưu văn hóa và tình nguyện cộng đồng"
+      "title": "Hỗ trợ sinh viên quốc tế",
+      "note": "Hỗ trợ sinh viên quốc tế trong quá trình học tập, sinh hoạt và hòa nhập tại Trường."
     },
     {
-      "title": "Tập huấn kỹ năng lễ tân, phiên dịch cơ bản và tổ chức sự kiện"
+      "title": "Hỗ trợ chương trình hội nhập",
+      "note": "Phối hợp tổ chức, hỗ trợ các hoạt động giao lưu, trao đổi và hội nhập quốc tế."
     }
   ],
   "faq": [
@@ -61,5 +64,19 @@
     "doi-cong-tac-xa-hoi",
     "nhom-hand-in-hand"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/doi-sinh-vien-tinh-nguyen-quoc-te-ued/01.webp",
+    "/banners/doi-sinh-vien-tinh-nguyen-quoc-te-ued/02.webp",
+    "/banners/doi-sinh-vien-tinh-nguyen-quoc-te-ued/03.webp",
+    "/banners/doi-sinh-vien-tinh-nguyen-quoc-te-ued/04.webp"
+  ],
+  "foundedDate": "Năm 2025",
+  "leader": "Đặng Vũ Quỳnh Như",
+  "joinConditions": [
+    "Là sinh viên Trường Đại học Sư phạm – Đại học Đà Nẵng.",
+    "Ưu tiên sinh viên có kinh nghiệm hoạt động xã hội, tình nguyện.",
+    "Có khả năng giao tiếp bằng ngoại ngữ như tiếng Anh, Lào, Trung Quốc, Thái Lan, Hàn Quốc hoặc ngôn ngữ khác.",
+    "Ưu tiên sinh viên có ngành học gần với quan hệ quốc tế hoặc từng tham gia các CLB, Đội, Nhóm ngoại ngữ."
+  ]
 }

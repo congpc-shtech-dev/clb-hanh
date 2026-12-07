@@ -18,10 +18,10 @@
   "color": "#4338CA",
   "beginnerFriendly": true,
   "timeCommitment": "vua",
-  "schedule": "Theo lịch thông báo trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "schedule": "Chưa tìm thấy thông tin cố định · Chưa tìm thấy thông tin cố định · Chưa tìm thấy thông tin cố định",
+  "location": "Chưa có thông tin công khai xác nhận phòng sinh hoạt cố định. CLB có liên hệ hoạt động với Trung tâm Đổi mới sáng tạo và Hỗ trợ Khởi nghiệp UED.",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Chưa cần có sẵn dự án khởi nghiệp.",
+  "requirements": "Sinh viên có mong muốn phát triển ý tưởng",
   "suitableFor": [
     "Bạn thích đặt câu hỏi, tìm cách làm mới và thử nghiệm ý tưởng",
     "Bạn muốn học cách lập kế hoạch, trình bày dự án và làm việc nhóm"
@@ -32,13 +32,20 @@
   ],
   "activities": [
     {
-      "title": "Khơi gợi ý tưởng và lập nhóm triển khai dự án nhỏ"
+      "title": "Lễ ra mắt CLB Khởi nghiệp và Đổi mới sáng tạo UED",
+      "note": "Tổ chức ngày 17/5/2025 tại Hội trường Hữu Nghị, Trường Đại học Sư phạm – ĐHĐN, đánh dấu sự hình thành chính thức của CLB."
     },
     {
-      "title": "Tập trình bày dự án (pitching) và nhận góp ý"
+      "title": "Diễn đàn Khởi nghiệp, Đổi mới sáng tạo và Chuyển đổi số 2025",
+      "note": "Tạo cơ hội để sinh viên gặp gỡ chuyên gia, doanh nhân, tìm hiểu kinh nghiệm xây dựng mô hình kinh doanh và phát triển ý tưởng."
     },
     {
-      "title": "Tham gia các cuộc thi ý tưởng khởi nghiệp sinh viên"
+      "title": "Chương trình chia sẻ “Khởi nghiệp vượt ngàn chông gai: Từ Zero đến Heroes”",
+      "note": "Sinh viên được tiếp cận kinh nghiệm thực tế từ những người hoạt động trong lĩnh vực khởi nghiệp."
+    },
+    {
+      "title": "Tuyển thành viên CLB năm 2026",
+      "note": "Mở rộng đội ngũ sinh viên, tạo môi trường kết nối, phát triển tư duy sáng tạo và hiện thực hóa ý tưởng."
     }
   ],
   "faq": [
@@ -62,5 +69,18 @@
     "clb-khoa-hoc-tu-nhien",
     "clb-the-thao-dien-tu-ued"
   ],
-  "updatedAt": "2026-12-06"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-khoi-nghiep-doi-moi-sang-tao-ued/01.webp",
+    "/banners/clb-khoi-nghiep-doi-moi-sang-tao-ued/02.webp",
+    "/banners/clb-khoi-nghiep-doi-moi-sang-tao-ued/03.webp",
+    "/banners/clb-khoi-nghiep-doi-moi-sang-tao-ued/04.webp"
+  ],
+  "foundedDate": "17/05/2025",
+  "leader": "Trần Thị Quỳnh Như",
+  "joinConditions": [
+    "Sinh viên có mong muốn phát triển ý tưởng",
+    "Yêu thích khởi nghiệp, đổi mới sáng tạo",
+    "Mong muốn tham gia các dự án thực tiễn (theo thông báo tuyển thành viên năm 2026)"
+  ]
 }

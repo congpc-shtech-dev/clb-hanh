@@ -18,10 +18,10 @@
   "color": "#854D0E",
   "beginnerFriendly": true,
   "timeCommitment": "it",
-  "schedule": "Theo lịch thông báo trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "schedule": "Chủ nhật · 17h00 · Hằng tuần",
+  "location": "Phòng B3 - 102",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Chữ hiện tại chưa đều vẫn bắt đầu luyện từ cơ bản được.",
+  "requirements": "Đối tượng: Là sinh viên đang học tập tại Trường Đại học Sư phạm – Đại học Đà Nẵng (không giới hạn khoa hay ngành học).",
   "suitableFor": [
     "Bạn muốn cải thiện chữ viết bảng và chữ viết tay rõ ràng hơn",
     "Bạn thích một hoạt động chậm rãi, tập trung và thư giãn sau giờ học"
@@ -61,5 +61,18 @@
     "clb-van-hoc-ued",
     "clb-sach-va-tuoi-tre-ued"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-viet-chu-dep/01.webp",
+    "/banners/clb-viet-chu-dep/02.webp",
+    "/banners/clb-viet-chu-dep/03.webp",
+    "/banners/clb-viet-chu-dep/04.webp",
+    "/banners/clb-viet-chu-dep/05.webp"
+  ],
+  "foundedDate": "01/12/2017",
+  "leader": "Phan Minh Ân",
+  "joinConditions": [
+    "Đối tượng: Là sinh viên đang học tập tại Trường Đại học Sư phạm – Đại học Đà Nẵng (không giới hạn khoa hay ngành học).",
+    "Yêu cầu năng lực: Không bắt buộc phải viết chữ đẹp sẵn; chỉ cần có niềm yêu thích với nét chữ, mong muốn rèn luyện kỹ năng viết chữ, trình bày bảng và nhiệt huyết với các hoạt động cộng đồng."
+  ]
 }

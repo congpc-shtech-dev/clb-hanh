@@ -17,10 +17,10 @@
   "color": "#475569",
   "beginnerFriendly": true,
   "timeCommitment": "it",
-  "schedule": "Theo lịch thông báo trên Fanpage",
-  "location": "Sân thể thao ĐH Sư phạm Đà Nẵng",
+  "schedule": "Tập huấn định kỳ hàng năm và theo lịch điều hành từng giải đấu",
+  "location": "Phòng B3-301, Trường Đại học Sư phạm – Đại học Đà Nẵng",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Yêu thích thể thao, trung thực và sẵn sàng học luật thi đấu.",
+  "requirements": "Đam mê thể thao và công tác trọng tài, hòa đồng, trách nhiệm và muốn đồng hành cùng tập thể.",
   "suitableFor": [
     "Bạn thích theo dõi các môn thể thao và muốn hiểu sâu luật chơi chính thống",
     "Bạn muốn rèn sự bình tĩnh, dứt khoát và tác phong công bằng trên sân"
@@ -31,13 +31,20 @@
   ],
   "activities": [
     {
-      "title": "Tìm hiểu và cập nhật luật thi đấu các môn thể thao sinh viên"
+      "title": "Điều hành Giải Cầu lông FPT Felympic 2026",
+      "note": "Đội ngũ trọng tài của CLB trực tiếp đảm nhận vai trò giám sát, bắt lỗi và điều hành các trận đấu tại giải đấu sinh viên quy mô lớn khu vực Đà Nẵng, đảm bảo tính công bằng và đúng luật."
     },
     {
-      "title": "Thực hành động tác hiệu lệnh, bấm giờ và ghi biên bản trận đấu"
+      "title": "Đồng hành cùng Giải Bóng đá Sinh viên 2026",
+      "note": "Tham gia công tác chuyên môn và hỗ trợ ban tổ chức vận hành giải đấu bóng đá sinh viên trong năm 2026."
     },
     {
-      "title": "Hỗ trợ điều hành giải đấu thể thao cấp khoa và cấp trường"
+      "title": "Hỗ trợ chuyên môn các giải thể thao cấp trường",
+      "note": "Phối hợp cùng Đoàn Thanh niên – Hội Sinh viên và các Liên chi đoàn tại Trường Đại học Sư phạm – ĐHĐN để điều hành các hội thao, giải đấu phong trào nội bộ."
+    },
+    {
+      "title": "Điều hành Giải Pickleball Khối thi đua các trường ĐH tại TP. Đà Nẵng 2026",
+      "note": "Đảm nhận nhiệm vụ điều hành và hỗ trợ công tác trọng tài xuyên suốt giải đấu."
     }
   ],
   "faq": [
@@ -61,5 +68,14 @@
     "clb-bong-da-nu-ued",
     "clb-cau-long-ued"
   ],
-  "updatedAt": "2026-12-06"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-trong-tai-ued/01.webp",
+    "/banners/clb-trong-tai-ued/02.webp",
+    "/banners/clb-trong-tai-ued/03.webp"
+  ],
+  "leader": "Đoàn Nhật Quang",
+  "joinConditions": [
+    "Đam mê thể thao và công tác trọng tài, hòa đồng, trách nhiệm và muốn đồng hành cùng tập thể."
+  ]
 }

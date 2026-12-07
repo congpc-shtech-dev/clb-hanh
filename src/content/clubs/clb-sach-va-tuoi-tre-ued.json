@@ -18,10 +18,10 @@
   "color": "#B4341F",
   "beginnerFriendly": true,
   "timeCommitment": "it",
-  "schedule": "Theo lịch thông báo trên Fanpage",
-  "location": "Khuôn viên ĐH Sư phạm Đà Nẵng",
+  "schedule": "Thứ 7 · 19h · Liên hệ fanpage của CLB.",
+  "location": "Toà B3",
   "fee": "Xác nhận trực tiếp khi đăng ký",
-  "requirements": "Không yêu cầu tốc độ đọc hay số lượng sách đã đọc.",
+  "requirements": "Có mong muốn được học hỏi, sáng tạo, kết nối với những người bạn cùng đam mê và góp sức xây dựng một môi trường năng động, nhiệt huyết.",
   "suitableFor": [
     "Bạn muốn duy trì thói quen đọc sách đều đặn mỗi tháng",
     "Bạn thích trao đổi, giới thiệu sách hay với bạn bè cùng trường"
@@ -32,13 +32,16 @@
   ],
   "activities": [
     {
-      "title": "Sinh hoạt giới thiệu và bình luận sách theo tháng"
+      "title": "Chiến dịch quyên góp sách “Trao trang sách – Trao lại niềm tin”",
+      "note": "Vận động quyên góp sách nhằm trao tặng các cơ sở cai nghiện tại Đà Nẵng, lan tỏa tri thức, niềm tin và tinh thần sẻ chia đến cộng đồng."
     },
     {
-      "title": "Hoạt động đổi sách và xây dựng tủ sách sinh viên"
+      "title": "Dự án “Giáo trình 0 đồng” 2026",
+      "note": "Kết nối sinh viên có giáo trình, tài liệu học tập còn sử dụng tốt với những sinh viên có nhu cầu, góp phần chia sẻ tri thức và tiết kiệm chi phí học tập."
     },
     {
-      "title": "Ngày hội văn hóa đọc tại trường"
+      "title": "Cuộc thi Review sách Đối thoại cùng trang sách",
+      "note": "Được tổ chức trong khuôn khổ Tuần lễ Sách 2025, khuyến khích sinh viên đọc, cảm nhận và chia sẻ những cuốn sách có giá trị."
     }
   ],
   "faq": [
@@ -61,5 +64,16 @@
     "clb-lich-su-van-hoa",
     "clb-sinh-vien-5-tot"
   ],
-  "updatedAt": "2026-03-18"
+  "updatedAt": "2026-12-07",
+  "banners": [
+    "/banners/clb-sach-va-tuoi-tre-ued/01.webp",
+    "/banners/clb-sach-va-tuoi-tre-ued/02.webp",
+    "/banners/clb-sach-va-tuoi-tre-ued/03.webp",
+    "/banners/clb-sach-va-tuoi-tre-ued/04.webp"
+  ],
+  "foundedDate": "20/04/2024",
+  "leader": "Đặng Yến Thy",
+  "joinConditions": [
+    "Có mong muốn được học hỏi, sáng tạo, kết nối với những người bạn cùng đam mê và góp sức xây dựng một môi trường năng động, nhiệt huyết."
+  ]
 }
