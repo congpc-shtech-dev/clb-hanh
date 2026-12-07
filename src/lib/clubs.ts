@@ -13,6 +13,10 @@ export type ClubQuizItem = Pick<
   | "name"
   | "image"
   | "tagline"
+  | "about"
+  | "activities"
+  | "schedule"
+  | "register"
   | "color"
   | "category"
   | "tags"
@@ -91,6 +95,10 @@ export function getClubQuizItems(): ClubQuizItem[] {
     name: club.name,
     image: club.image,
     tagline: club.tagline,
+    about: club.about,
+    activities: club.activities,
+    schedule: club.schedule,
+    register: club.register,
     color: club.color,
     category: club.category,
     tags: club.tags,
